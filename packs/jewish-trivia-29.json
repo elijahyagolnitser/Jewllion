@@ -1,0 +1,2984 @@
+{
+  "title": "Jewllion - Pack 29",
+  "description": "20 Kislev 5787",
+  "seconds": 35,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Name a title of human civil or military authority explicitly used in the Torah.",
+      "prompt_he": "ציינו תואר של סמכות אזרחית או צבאית אנושית המשמש במפורש בתורה.",
+      "category": "Tanakh",
+      "question_type": "defined_group",
+      "difficulty": "easy",
+      "provenance": "ai_draft",
+      "answers": [
+        {
+          "text": "Melech",
+          "tier": "surface",
+          "aliases": [
+            "מלך",
+            "מלכים",
+            "king",
+            "monarch",
+            "melekh",
+            "melachim",
+            "Paroh",
+            "Pharaoh",
+            "פרעה"
+          ],
+          "note": "King: Bereishis 14:1 names several kings. Pharaoh, the Egyptian royal title, is grouped here rather than scored as another rank.",
+          "note_he": "מלך: בראשית יד, א מונה כמה מלכים. פרעה, התואר המלכותי המצרי, מאוחד כאן ואינו דרגת סמכות נוספת לצורכי הניקוד."
+        },
+        {
+          "text": "Nasi",
+          "tier": "surface",
+          "aliases": [
+            "נשיא",
+            "נשיאים",
+            "prince",
+            "tribal prince",
+            "tribal chief",
+            "nassi",
+            "nasi shevet",
+            "נשיא שבט",
+            "nesiim",
+            "chieftain"
+          ],
+          "note": "Tribal prince or chief: Bamidbar 7:2 calls the tribal leaders nesi'im. Not the names of the individual officeholders.",
+          "note_he": "נשיא שבט: במדבר ז, ב מכנה את ראשי השבטים נשיאים. התשובה היא סוג התואר, ולא שמו של נושא המשרה."
+        },
+        {
+          "text": "Sar",
+          "tier": "surface",
+          "aliases": [
+            "שר",
+            "שרים",
+            "minister",
+            "commander",
+            "captain",
+            "sar tzava",
+            "שר צבא",
+            "army commander",
+            "chief officer",
+            "שרי אלפים",
+            "שרי מאות",
+            "שרי חמשים",
+            "שרי עשרות",
+            "sarei alafim",
+            "commander of thousands",
+            "שר המשקים",
+            "שר הטבחים",
+            "chief cupbearer",
+            "captain of the guard"
+          ],
+          "note": "Officer or commander: Devarim 1:15 lists commanders of thousands, hundreds, fifties and tens. Departmental sar titles and unit sizes share this answer.",
+          "note_he": "שר או מפקד: דברים א, טו מונה שרי אלפים, מאות, חמישים ועשרות. תפקידי שר במחלקות שונות וגדלים שונים של יחידות מאוחדים לתשובה זו."
+        },
+        {
+          "text": "Aluf",
+          "tier": "familiar",
+          "aliases": [
+            "אלוף",
+            "אלופים",
+            "alluf",
+            "aloof",
+            "duke",
+            "Edomite duke",
+            "Edomite chief",
+            "aluph",
+            "אלופי אדום"
+          ],
+          "note": "Edomite chief: Bereishis 36:15-19 explicitly uses aluf. These are political/clan chiefs, not a modern military rank.",
+          "note_he": "אלוף: בראשית לו, טו-יט משתמש בתואר זה לראשי אדום. מדובר בראשי שבטים או יחידות שלטון, ולא בדרגה הצבאית המודרנית."
+        },
+        {
+          "text": "Shofet",
+          "tier": "surface",
+          "aliases": [
+            "שופט",
+            "שופטים",
+            "judge",
+            "judges",
+            "shofetim",
+            "shoftim",
+            "shophet"
+          ],
+          "note": "Judge: Devarim 16:18 commands the appointment of shoftim in the towns. This is a human judicial office.",
+          "note_he": "שופט: דברים טז, יח מצווה למנות שופטים בערים. זוהי משרה שיפוטית אנושית."
+        },
+        {
+          "text": "Shoter",
+          "tier": "familiar",
+          "aliases": [
+            "שוטר",
+            "שוטרים",
+            "enforcement officer",
+            "police officer",
+            "policeman",
+            "shoteir",
+            "shoterim",
+            "shotrim",
+            "ממונה אכיפה"
+          ],
+          "note": "Administrative or enforcement officer: Devarim 16:18 pairs shotrim with judges. Shemos 5:6 distinguishes them from the nogsim.",
+          "note_he": "שוטר: דברים טז, יח מצמיד שוטרים לשופטים. בשמות ה, ו מובחנים השוטרים מן הנוגשים; אין הכרח שזהו שוטר במובנו המודרני."
+        },
+        {
+          "text": "Moshel",
+          "tier": "familiar",
+          "aliases": [
+            "מושל",
+            "שליט",
+            "governor",
+            "ruler",
+            "mosheil",
+            "shalit",
+            "shallit",
+            "מושלים",
+            "שליטים"
+          ],
+          "note": "Yosef is called moshel over Egypt in Bereishis 45:8 and shalit in 42:6. These synonymous ruler/governor descriptions are grouped.",
+          "note_he": "יוסף מכונה מושל בכל ארץ מצרים בבראשית מה, ח ושליט בבראשית מב, ו. כינויי השלטון הקרובים מושל ושליט מאוחדים."
+        },
+        {
+          "text": "Rosh",
+          "tier": "uncommon",
+          "aliases": [
+            "ראש",
+            "ראשים",
+            "head",
+            "leader",
+            "headman",
+            "rosh haam",
+            "ראש העם",
+            "rosh shevet",
+            "ראש שבט",
+            "heads",
+            "leadership head"
+          ],
+          "note": "Leader or head: Bamidbar 14:4 proposes appointing a rosh; Devarim 1:15 appoints men as heads over the people. Not an anatomical head.",
+          "note_he": "ראש במובן מנהיג: במדבר יד, ד מציע העם למנות ראש, ובדברים א, טו ממונים אנשים לראשים על העם. אין הכוונה לאיבר בגוף."
+        },
+        {
+          "text": "Zaken",
+          "tier": "uncommon",
+          "aliases": [
+            "זקן",
+            "זקנים",
+            "elder",
+            "elders",
+            "zaqen",
+            "zakenim",
+            "zekenim",
+            "זקני ישראל",
+            "זקני העיר",
+            "civic elder"
+          ],
+          "note": "Governing elder, not merely an old person: Devarim 21:2-6 assigns the elders judicial and civic duties.",
+          "note_he": "זקן כבעל סמכות, ולא כל אדם מבוגר: דברים כא, ב-ו מטיל על הזקנים תפקידים שיפוטיים וציבוריים."
+        },
+        {
+          "text": "Pakid",
+          "tier": "obscure",
+          "aliases": [
+            "פקיד",
+            "פקידים",
+            "commissioner",
+            "commissioners",
+            "appointed official",
+            "paqid",
+            "pekid",
+            "pekidim",
+            "פקידי הארץ",
+            "regional commissioner"
+          ],
+          "note": "Commissioner: Bereishis 41:34 proposes that Pharaoh appoint pekidim over the land to administer the grain collection.",
+          "note_he": "פקיד: בבראשית מא, לד מוצע שפרעה יפקיד פקידים על הארץ לצורך ארגון איסוף התבואה."
+        },
+        {
+          "text": "Noges",
+          "tier": "uncommon",
+          "aliases": [
+            "נוגש",
+            "נוגשים",
+            "taskmaster",
+            "taskmasters",
+            "nogesh",
+            "nogsim",
+            "nogshim",
+            "נגש",
+            "נוגשי מצרים",
+            "Egyptian taskmaster"
+          ],
+          "note": "Taskmaster exercising state coercion: Shemos 5:6 addresses Pharaoh's nogsim and distinguishes them from the shotrim.",
+          "note_he": "נוגש מטעם השלטון: שמות ה, ו פונה לנוגשים של פרעה ומבדיל בינם לבין השוטרים."
+        },
+        {
+          "text": "Mechokek",
+          "tier": "pearl",
+          "aliases": [
+            "מחוקק",
+            "מחקק",
+            "lawgiver",
+            "legislator",
+            "mechokeik",
+            "mehokek",
+            "mehoqeq",
+            "mechoqeq",
+            "law giver"
+          ],
+          "note": "Lawgiver/ruler: Devarim 33:21 speaks of the portion of a mechokek, traditionally Moshe's burial place. Bereishis 49:10 also uses the term, with a ruler/staff translation dispute.",
+          "note_he": "מחוקק: דברים לג, כא מזכיר חלקת מחוקק, המתפרשת במסורת כמקום קבורת משה. המונח מופיע גם בבראשית מט, י, ושם נחלקו בתרגומו כשליט או כמטה שלטון."
+        },
+        {
+          "text": "Adon",
+          "tier": "uncommon",
+          "aliases": [
+            "אדון",
+            "אדוני הארץ",
+            "lord",
+            "lord of the land",
+            "adon haaretz",
+            "gevir",
+            "גביר",
+            "master",
+            "overlord",
+            "אדון הארץ"
+          ],
+          "note": "Lord: Bereishis 42:30 calls Egypt's governor adonei ha'aretz. Gevir in 27:29,37 is grouped as a synonymous lord/master title; household employment alone is insufficient.",
+          "note_he": "אדון: בבראשית מב, ל מכונה מושל מצרים אדוני הארץ. גביר שבבראשית כז, כט ולז מאוחד כתואר קרוב של מרות; תפקיד במשק בית בלבד אינו מספיק."
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "prompt": "Name a person who commands an armed force in Neviim.",
+      "prompt_he": "ציינו אדם המפקד על כוח לוחם בנביאים.",
+      "category": "Tanakh",
+      "question_type": "person_by_role",
+      "difficulty": "easy",
+      "provenance": "ai_draft",
+      "answers": [
+        {
+          "text": "Yehoshua",
+          "tier": "surface",
+          "aliases": [
+            "יהושע",
+            "יהושע בן נון",
+            "Joshua",
+            "Yehoshua bin Nun",
+            "Yehoshua ben Nun",
+            "Yehoshua bin Noon",
+            "Joshua son of Nun"
+          ],
+          "note": "Yehoshua 10:7: Yehoshua takes the fighting men up from Gilgal. His command is explicit in the campaign narrative.",
+          "note_he": "יהושע י, ז: יהושע עולה מן הגלגל עם אנשי המלחמה. פיקודו מפורש בסיפור המערכה."
+        },
+        {
+          "text": "Osniel ben Kenaz",
+          "tier": "familiar",
+          "aliases": [
+            "עתניאל",
+            "עתניאל בן קנז",
+            "Othniel",
+            "Othniel son of Kenaz",
+            "Otniel",
+            "Otniel ben Kenaz",
+            "Osniel",
+            "Othniel ben Kenaz"
+          ],
+          "note": "Shoftim 3:10: Osniel judges Israel and goes out to war, and Kushan Rishasayim is delivered into his hand.",
+          "note_he": "שופטים ג, י: עתניאל שופט את ישראל ויוצא למלחמה, וכושן רשעתיים נמסר בידו."
+        },
+        {
+          "text": "Ehud ben Gera",
+          "tier": "familiar",
+          "aliases": [
+            "אהוד",
+            "אהוד בן גרא",
+            "Ehud",
+            "Ehud son of Gera",
+            "Eihud",
+            "Ehoud",
+            "Ehud ben Geira"
+          ],
+          "note": "Shoftim 3:27-28: Ehud blows the shofar, leads the Israelites down, and orders them to follow him to seize the crossings.",
+          "note_he": "שופטים ג, כז-כח: אהוד תוקע בשופר, הולך לפני ישראל ומורה להם לרדוף אחריו וללכוד את מעברות הירדן."
+        },
+        {
+          "text": "Barak ben Avinoam",
+          "tier": "surface",
+          "aliases": [
+            "ברק",
+            "ברק בן אבינעם",
+            "Barak",
+            "Barak son of Abinoam",
+            "Baraq"
+          ],
+          "note": "Shoftim 4:6-10: Barak summons Zevulun and Naftali and leads ten thousand men. Devorah's prophetic direction does not erase his military command.",
+          "note_he": "שופטים ד, ו-י: ברק מזעיק את זבולון ונפתלי ומוביל עשרת אלפים איש. ההוראה הנבואית של דבורה אינה מבטלת את פיקודו הצבאי."
+        },
+        {
+          "text": "Devorah",
+          "tier": "familiar",
+          "aliases": [
+            "דבורה",
+            "דבורה הנביאה",
+            "Deborah",
+            "Devorah HaNeviah",
+            "Dvora",
+            "Devora",
+            "Dvorah",
+            "Deborah the prophetess"
+          ],
+          "note": "Shoftim 4:6-7,14: Devorah directs Barak to deploy ten thousand men and orders the attack. She qualifies through explicit operational direction, not simply through being a prophetess or judge.",
+          "note_he": "שופטים ד, ו-ז ויד: דבורה מורה לברק להניע עשרת אלפים איש ומצווה להתחיל בהתקפה. היא נכללת מכוח הוראות מבצעיות מפורשות ולא רק משום שהיא נביאה או שופטת."
+        },
+        {
+          "text": "Sisera",
+          "tier": "surface",
+          "aliases": [
+            "סיסרא",
+            "סיסרה",
+            "Sisra",
+            "Sissera",
+            "Sisero"
+          ],
+          "note": "Shoftim 4:2 explicitly calls Sisera the commander of Yavin's army; 4:13 describes his chariot mobilization.",
+          "note_he": "שופטים ד, ב מכנה את סיסרא שר צבאו של יבין; בפסוק יג מתוארת הזעקת רכבו ואנשיו."
+        },
+        {
+          "text": "Gidon",
+          "tier": "surface",
+          "aliases": [
+            "גדעון",
+            "ירבעל",
+            "Gideon",
+            "Gid'on",
+            "Gidyon",
+            "Yerubaal",
+            "Jerubbaal",
+            "Gideon son of Joash",
+            "Gidon ben Yoash"
+          ],
+          "note": "Shoftim 7:16-18: Gidon divides his three hundred men into companies and gives their battle instructions. Yerubaal is the same person.",
+          "note_he": "שופטים ז, טז-יח: גדעון מחלק את שלוש מאות אנשיו לראשים ונותן הוראות לקרב. ירובעל הוא אותו אדם."
+        },
+        {
+          "text": "Orev",
+          "tier": "uncommon",
+          "aliases": [
+            "עורב",
+            "Oreb",
+            "Oreiv",
+            "Orev the Midianite",
+            "Orev MiMidyan",
+            "עורב המדיני"
+          ],
+          "note": "Shoftim 7:25 calls Orev and Zeev the two commanders of Midyan. Their explicit military title establishes eligibility.",
+          "note_he": "שופטים ז, כה מכנה את עורב וזאב שני שרי מדין. התואר הצבאי המפורש מקנה להם זכאות."
+        },
+        {
+          "text": "Zeev",
+          "tier": "uncommon",
+          "aliases": [
+            "זאב",
+            "Zeeb",
+            "Ze'ev",
+            "Zeev the Midianite",
+            "Zeev MiMidyan",
+            "זאב המדיני"
+          ],
+          "note": "Shoftim 7:25 names Zeev as one of Midyan's two commanders, captured and killed after Gidon's victory.",
+          "note_he": "שופטים ז, כה מונה את זאב בין שני שרי מדין, שנלכדו ונהרגו בעקבות ניצחון גדעון."
+        },
+        {
+          "text": "Avimelech ben Yerubaal",
+          "tier": "familiar",
+          "aliases": [
+            "אבימלך",
+            "אבימלך בן ירבעל",
+            "Abimelech",
+            "Avimelech",
+            "Abimelek",
+            "Avimelekh",
+            "Abimelech son of Jerubbaal"
+          ],
+          "note": "Shoftim 9:34: Avimelech divides his force into four companies for an ambush outside Shechem. This is Gidon's son, not the king in Bereishis.",
+          "note_he": "שופטים ט, לד: אבימלך מחלק את אנשיו לארבעה ראשים למארב ליד שכם. זהו בן גדעון, ולא המלך שבספר בראשית."
+        },
+        {
+          "text": "Gaal ben Eved",
+          "tier": "obscure",
+          "aliases": [
+            "געל",
+            "געל בן עבד",
+            "Gaal",
+            "Ga'al",
+            "Gaal son of Ebed",
+            "Gaal ben Ebed"
+          ],
+          "note": "Shoftim 9:39: Gaal goes out at the head of Shechem's citizens and fights Avimelech.",
+          "note_he": "שופטים ט, לט: געל יוצא לפני בעלי שכם ונלחם באבימלך; זהו פיקוד על כוח ממשי ולא מלוכה משוערת."
+        },
+        {
+          "text": "Yiftach",
+          "tier": "surface",
+          "aliases": [
+            "יפתח",
+            "יפתח הגלעדי",
+            "Jephthah",
+            "Yiftach HaGiladi",
+            "Yiftah",
+            "Yiphtach",
+            "Yiftach of Gilead",
+            "Jephthah the Gileadite"
+          ],
+          "note": "Shoftim 11:6,11,32: Yiftach is appointed katzin and head, and leads the campaign against Ammon.",
+          "note_he": "שופטים יא, ו, יא ולב: יפתח מתמנה לקצין ולראש ומנהל את המערכה נגד עמון."
+        },
+        {
+          "text": "Shaul",
+          "tier": "surface",
+          "aliases": [
+            "שאול",
+            "שאול המלך",
+            "Saul",
+            "King Saul",
+            "Shaul HaMelech",
+            "Sha'ul"
+          ],
+          "note": "I Shmuel 11:11: Shaul places the army in three companies and attacks Ammon at dawn.",
+          "note_he": "שמואל א יא, יא: שאול שם את העם בשלושה ראשים ותוקף את עמון באשמורת הבוקר."
+        },
+        {
+          "text": "Yonasan ben Shaul",
+          "tier": "familiar",
+          "aliases": [
+            "יונתן",
+            "יהונתן",
+            "יונתן בן שאול",
+            "יהונתן בן שאול",
+            "Jonathan",
+            "Jonathan son of Saul",
+            "Yonatan",
+            "Yehonatan",
+            "Yonason",
+            "Yehonasan",
+            "Yonatan ben Shaul"
+          ],
+          "note": "I Shmuel 13:2 places one thousand men under Yonasan at Givas Binyamin. Not merely eligibility as an individual warrior.",
+          "note_he": "שמואל א יג, ב מציב אלף איש עם יונתן בגבעת בנימין. הזכאות נובעת מפיקוד על יחידה, ולא רק מגבורה אישית."
+        },
+        {
+          "text": "David",
+          "tier": "surface",
+          "aliases": [
+            "דוד",
+            "דוד המלך",
+            "דויד",
+            "King David",
+            "Dovid",
+            "David HaMelech",
+            "Dovid Hamelech",
+            "David ben Yishai"
+          ],
+          "note": "I Shmuel 22:2: David becomes commander over approximately four hundred men who gather to him.",
+          "note_he": "שמואל א כב, ב: דוד נעשה שר על כארבע מאות האיש המתקבצים אליו."
+        },
+        {
+          "text": "Avner ben Ner",
+          "tier": "surface",
+          "aliases": [
+            "אבנר",
+            "אבנר בן נר",
+            "אבינר",
+            "אבינר בן נר",
+            "Abner",
+            "Avner",
+            "Abner son of Ner",
+            "Avner ben Neir",
+            "Aviner"
+          ],
+          "note": "I Shmuel 14:50 explicitly identifies Avner ben Ner as Shaul's army commander.",
+          "note_he": "שמואל א יד, נ מזהה במפורש את אבנר בן נר כשר צבאו של שאול."
+        },
+        {
+          "text": "Yoav ben Tzeruyah",
+          "tier": "surface",
+          "aliases": [
+            "יואב",
+            "יואב בן צרויה",
+            "Joab",
+            "Yoav",
+            "Yoav ben Tzruya",
+            "Yoav ben Tzeruya",
+            "Yoav ben Tseruyah",
+            "Joab son of Zeruiah"
+          ],
+          "note": "II Shmuel 10:7-10: Yoav commands the campaign and divides the force between himself and Avishai.",
+          "note_he": "שמואל ב י, ז-י: יואב מפקד על המערכה ומחלק את הכוח בינו לבין אבישי."
+        },
+        {
+          "text": "Avishai ben Tzeruyah",
+          "tier": "familiar",
+          "aliases": [
+            "אבישי",
+            "אבישי בן צרויה",
+            "Abishai",
+            "Avishai",
+            "Avishay",
+            "Avishai ben Tzruya",
+            "Avishai ben Tseruyah",
+            "Abishai son of Zeruiah"
+          ],
+          "note": "II Shmuel 10:10 puts part of the army under Avishai; 18:2 assigns him one of David's three divisions.",
+          "note_he": "שמואל ב י, י מוסר חלק מן הצבא בידי אבישי; יח, ב מוסר לו שליש מצבאו של דוד."
+        },
+        {
+          "text": "Amasa ben Yeser",
+          "tier": "uncommon",
+          "aliases": [
+            "עמשא",
+            "עמשא בן יתר",
+            "עמשא בן יתרא",
+            "Amasa",
+            "Amasa ben Yeter",
+            "Amasa ben Yether",
+            "Amasa son of Jether",
+            "Amasa ben Yitra",
+            "Amasa son of Ithra"
+          ],
+          "note": "II Shmuel 17:25: Avshalom appoints Amasa over the army in Yoav's place. Yitra/Ithra is the father's name form used in that verse.",
+          "note_he": "שמואל ב יז, כה: אבשלום ממנה את עמשא על הצבא במקום יואב. יתרא הוא נוסח שם האב בפסוק זה."
+        },
+        {
+          "text": "Avshalom",
+          "tier": "familiar",
+          "aliases": [
+            "אבשלום",
+            "Absalom",
+            "Avsholom",
+            "Absholom",
+            "Avshalom ben David",
+            "אבשלום בן דוד"
+          ],
+          "note": "II Shmuel 17:11,14,24: Avshalom adopts the plan for a mass army with himself in the field, then crosses the Yarden with the force. Amasa is his appointed army commander (17:25).",
+          "note_he": "שמואל ב יז, יא, יד וכד: אבשלום מקבל את תוכנית גיוס הצבא כשפניו הולכים בקרב, ובהמשך חוצה עם הכוח את הירדן. עמשא הוא שר הצבא שמינה (יז, כה)."
+        },
+        {
+          "text": "Ittai HaGiti",
+          "tier": "uncommon",
+          "aliases": [
+            "אתי",
+            "איתי",
+            "אתי הגתי",
+            "איתי הגתי",
+            "Ittai",
+            "Itai",
+            "Ittai the Gittite",
+            "Itai Hagiti",
+            "Ittai of Gath",
+            "Ittai MiGat"
+          ],
+          "note": "II Shmuel 18:2: one third of David's fighting force is put under Ittai HaGiti.",
+          "note_he": "שמואל ב יח, ב: שליש מכוחו הלוחם של דוד נמסר בידי אתי הגתי."
+        },
+        {
+          "text": "Sheva ben Bichri",
+          "tier": "uncommon",
+          "aliases": [
+            "שבע",
+            "שבע בן בכרי",
+            "Sheba",
+            "Sheba son of Bichri",
+            "Sheva ben Bikhri",
+            "Sheba ben Bichri"
+          ],
+          "note": "II Shmuel 20:1-2: Sheva sounds the shofar for revolt, and the men of Israel leave David and follow him.",
+          "note_he": "שמואל ב כ, א-ב: שבע תוקע בשופר למרד, ואנשי ישראל עולים מאחרי דוד אחריו."
+        },
+        {
+          "text": "Benayahu ben Yehoyada",
+          "tier": "familiar",
+          "aliases": [
+            "בניהו",
+            "בניהו בן יהוידע",
+            "Benaiah",
+            "Benayahu",
+            "Benaiah son of Jehoiada",
+            "Benaya",
+            "Benaiahu"
+          ],
+          "note": "II Shmuel 20:23 puts Benayahu over the Keresi and Pelesi; I Melachim 2:35 makes him commander of the army.",
+          "note_he": "שמואל ב כ, כג מציב את בניהו על הכרתי והפלתי; מלכים א ב, לה ממנה אותו על הצבא."
+        },
+        {
+          "text": "Hadadezer",
+          "tier": "uncommon",
+          "aliases": [
+            "הדדעזר",
+            "הדרעזר",
+            "Hadad Ezer",
+            "Hadar Ezer",
+            "Hadarezer",
+            "Hadadezer of Zobah",
+            "Hadadezer MiTzovah"
+          ],
+          "note": "II Shmuel 10:16: Hadadezer mobilizes the Arameans beyond the river and sends them under his commander Shovach.",
+          "note_he": "שמואל ב י, טז: הדדעזר מוציא את ארם שמעבר לנהר, ושובך שר צבאו הולך לפניהם."
+        },
+        {
+          "text": "Shovach",
+          "tier": "obscure",
+          "aliases": [
+            "שובך",
+            "שופך",
+            "Shobach",
+            "Shobakh",
+            "Shovakh",
+            "Shophach",
+            "Shofach",
+            "Shovach sar tzava"
+          ],
+          "note": "II Shmuel 10:16,18 explicitly identifies Shovach as Hadadezer's army commander. Shofach is the parallel Divrei HaYamim name form.",
+          "note_he": "שמואל ב י, טז ויח מזהה במפורש את שובך כשר צבא הדדעזר. שופך הוא נוסח השם במקבילה שבדברי הימים."
+        },
+        {
+          "text": "Rezon ben Elyada",
+          "tier": "pearl",
+          "aliases": [
+            "רזון",
+            "רזון בן אלידע",
+            "Rezon",
+            "Rezon son of Eliada",
+            "Rezon ben Eliada"
+          ],
+          "note": "I Melachim 11:23-24: Rezon ben Elyada gathers men and becomes sar gedud, commander of an armed band, before his group settles in Damascus. An easily overlooked explicit commander.",
+          "note_he": "מלכים א יא, כג-כד: רזון בן אלידע אוסף אנשים ונעשה שר גדוד, לפני שאנשיו מתיישבים בדמשק. זהו מפקד מפורש שקל לפספס."
+        },
+        {
+          "text": "Rechavam",
+          "tier": "familiar",
+          "aliases": [
+            "רחבעם",
+            "Rehoboam",
+            "Rechovam",
+            "Rehavam",
+            "Rechavam HaMelech",
+            "King Rehoboam"
+          ],
+          "note": "I Melachim 12:21: Rechavam assembles 180,000 selected fighters for a war to recover the kingdom; prophecy then stops the campaign.",
+          "note_he": "מלכים א יב, כא: רחבעם מקהיל מאה ושמונים אלף לוחמים להשבת המלוכה. נבואה עוצרת אחר כך את המערכה."
+        },
+        {
+          "text": "Omri",
+          "tier": "familiar",
+          "aliases": [
+            "עמרי",
+            "Omri sar tzava",
+            "עמרי שר הצבא"
+          ],
+          "note": "I Melachim 16:16 explicitly calls Omri commander of the army before the soldiers proclaim him king.",
+          "note_he": "מלכים א טז, טז מכנה את עמרי שר צבא לפני שהחיילים ממליכים אותו."
+        },
+        {
+          "text": "Zimri",
+          "tier": "uncommon",
+          "aliases": [
+            "זמרי",
+            "Zimri sar hamachatzis",
+            "Zimri of Israel",
+            "זמרי מלך ישראל",
+            "Zimri MiYisrael"
+          ],
+          "note": "I Melachim 16:9: Zimri commands half the chariot force. This is the future king, not the Zimri in Bamidbar.",
+          "note_he": "מלכים א טז, ט: זמרי הוא שר מחצית הרכב. זהו המלך העתידי, ולא זמרי שבספר במדבר."
+        },
+        {
+          "text": "Ben Hadad",
+          "tier": "familiar",
+          "aliases": [
+            "בן הדד",
+            "בן הדד מלך ארם",
+            "Benhadad",
+            "Ben Hadad of Aram",
+            "Ben Hadad MeAram",
+            "Benhadad king of Syria"
+          ],
+          "note": "I Melachim 20:1: Ben Hadad gathers his entire force, supported by thirty-two kings, and besieges Shomron.",
+          "note_he": "מלכים א כ, א: בן הדד אוסף את כל חילו, עם שלושים ושניים מלכים, וצר על שומרון."
+        },
+        {
+          "text": "Achav",
+          "tier": "familiar",
+          "aliases": [
+            "אחאב",
+            "Ahab",
+            "Achav HaMelech",
+            "Achab",
+            "Ahav",
+            "King Ahab"
+          ],
+          "note": "I Melachim 20:14-15,21: Achav is told to open the battle, musters the troops, and personally leads the successful attack.",
+          "note_he": "מלכים א כ, יד-טו וכא: אחאב נצטווה לאסור את המלחמה, פוקד את הכוח ויוצא להכות את האויב."
+        },
+        {
+          "text": "Yehoram ben Achav",
+          "tier": "uncommon",
+          "aliases": [
+            "יהורם בן אחאב",
+            "יורם בן אחאב",
+            "יהורם מלך ישראל",
+            "יורם מלך ישראל",
+            "Joram of Israel",
+            "Jehoram of Israel",
+            "Yehoram MeYisrael",
+            "Yehoram",
+            "Yoram",
+            "Joram",
+            "Jehoram",
+            "יורם",
+            "יהורם"
+          ],
+          "note": "II Melachim 3:6-9: Yehoram musters all Israel and leads the allied campaign against Moav. This is Achav's son, the king of Israel, not Yehoram king of Yehudah.",
+          "note_he": "מלכים ב ג, ו-ט: יהורם פוקד את כל ישראל ויוצא בראש המערכה המשותפת נגד מואב. זהו בן אחאב מלך ישראל, ולא יהורם מלך יהודה."
+        },
+        {
+          "text": "Yehoshafat",
+          "tier": "familiar",
+          "aliases": [
+            "יהושפט",
+            "Jehoshaphat",
+            "Yehoshaphat",
+            "Yehoshofot",
+            "Yehoshafat HaMelech",
+            "King Jehoshaphat"
+          ],
+          "note": "II Melachim 3:7-9: Yehoshafat commits his troops and horses to the Moav campaign, proposes the route, and marches with the allied force. His active military direction, not kingship alone, qualifies.",
+          "note_he": "מלכים ב ג, ז-ט: יהושפט מעמיד את עמו וסוסיו למערכה נגד מואב, קובע את דרך המסע ויוצא עם הכוח המשותף. הזכאות נובעת מהכוונה צבאית פעילה ולא מהמלוכה לבדה."
+        },
+        {
+          "text": "Naaman",
+          "tier": "surface",
+          "aliases": [
+            "נעמן",
+            "Na'aman",
+            "Naman",
+            "Naaman HaArami",
+            "Naaman the Syrian",
+            "Naaman of Aram",
+            "Naaman MeAram",
+            "נעמן הארמי"
+          ],
+          "note": "II Melachim 5:1 explicitly calls Naaman the commander of the king of Aram's army.",
+          "note_he": "מלכים ב ה, א מכנה במפורש את נעמן שר צבא מלך ארם."
+        },
+        {
+          "text": "Yehu",
+          "tier": "familiar",
+          "aliases": [
+            "יהוא",
+            "Jehu",
+            "Yehu ben Nimshi",
+            "Jehu son of Jehoshaphat",
+            "Yehu ben Yehoshafat",
+            "יהוא בן יהושפט"
+          ],
+          "note": "II Melachim 9:5-6 places Yehu among the army commanders and singles him out for anointing. Not merely a king assumed to command.",
+          "note_he": "מלכים ב ט, ה-ו מציב את יהוא בין שרי החיל ובוחר בו למשיחה. הזכאות אינה נשענת רק על מלכותו."
+        },
+        {
+          "text": "Yehoyada HaKohen",
+          "tier": "uncommon",
+          "aliases": [
+            "יהוידע",
+            "יהוידע הכהן",
+            "Jehoiada",
+            "Yehoyada",
+            "Yehoyada the priest",
+            "Jehoiada the priest"
+          ],
+          "note": "II Melachim 11:4-9: Yehoyada gives the captains and armed guards precise orders for securing and protecting the king.",
+          "note_he": "מלכים ב יא, ד-ט: יהוידע נותן לשרי המאות ולמשמר החמוש הוראות מפורטות לאבטחת המלך."
+        },
+        {
+          "text": "Tartan",
+          "tier": "obscure",
+          "aliases": [
+            "תרתן",
+            "Tartanu",
+            "Tartan HaAshuri",
+            "Assyrian Tartan",
+            "תרתן האשורי"
+          ],
+          "note": "Yeshayahu 20:1: the Tartan, sent by Sargon, fights and captures Ashdod. This is an Assyrian office-title identifying a commander, not a personal birth name.",
+          "note_he": "ישעיה כ, א: תרתן, שנשלח בידי סרגון, נלחם באשדוד ולוכד אותה. זהו תואר אשורי המזהה מפקד, ולא שם פרטי מלידה."
+        },
+        {
+          "text": "Rav Saris",
+          "tier": "obscure",
+          "aliases": [
+            "רב סריס",
+            "רבסריס",
+            "Rab-saris",
+            "Rabsaris",
+            "Rav Saris HaAshuri",
+            "Assyrian Rabsaris"
+          ],
+          "note": "II Melachim 18:17: Rav Saris is one of the three Assyrian officials dispatched together with a large force to Yerushalayim. Office-title; joint expedition leadership.",
+          "note_he": "מלכים ב יח, יז: רב סריס הוא אחד משלושת האישים האשוריים הנשלחים עם חיל כבד לירושלים. זהו תואר משרה, והפיקוד הוא במסגרת המשלחת המשותפת."
+        },
+        {
+          "text": "Ravshakeh",
+          "tier": "familiar",
+          "aliases": [
+            "רבשקה",
+            "רב שקה",
+            "Rabshakeh",
+            "Rab Shakeh",
+            "Rav Shakeh",
+            "Ravshaqeh",
+            "Ravshake",
+            "Ravshakeh HaAshuri"
+          ],
+          "note": "II Melachim 18:17: Ravshakeh is sent with the Assyrian force and its other senior officials, then acts as its spokesman. The name is an office-title.",
+          "note_he": "מלכים ב יח, יז: רבשקה נשלח עם החיל האשורי ויתר בכיריו ובהמשך משמש דוברו. הזיהוי הוא בתואר משרה."
+        },
+        {
+          "text": "Nevuzaradan",
+          "tier": "uncommon",
+          "aliases": [
+            "נבוזראדן",
+            "נבוזר אדן",
+            "Nebuzaradan",
+            "Nevuzaradon",
+            "Nebuzar Adan",
+            "Nebuzaradan captain of the guard",
+            "Nevuzaradan Rav HaTabachim"
+          ],
+          "note": "II Melachim 25:8 calls Nevuzaradan rav tabachim, commander of the royal guard; 25:10 describes his forces demolishing the city walls.",
+          "note_he": "מלכים ב כה, ח מכנה את נבוזראדן רב טבחים; בפסוק י מתואר החיל שעמו הורס את חומות העיר."
+        },
+        {
+          "text": "Nevuchadnetzar",
+          "tier": "familiar",
+          "aliases": [
+            "נבוכדנצר",
+            "נבוכדראצר",
+            "Nebuchadnezzar",
+            "Nebuchadrezzar",
+            "Nevuchadnezzar",
+            "Nevukhadnetzar",
+            "Nevuchadnetzer",
+            "Nebukadnezar"
+          ],
+          "note": "II Melachim 25:1: Nevuchadnetzar comes with his entire army, encamps against Yerushalayim, and conducts its siege.",
+          "note_he": "מלכים ב כה, א: נבוכדנצר בא עם כל חילו, חונה על ירושלים ומקים עליה מצור."
+        },
+        {
+          "text": "Sancheriv",
+          "tier": "familiar",
+          "aliases": [
+            "סנחריב",
+            "Sennacherib",
+            "Sanheriv",
+            "Sankheriv",
+            "Sancherib",
+            "Sancheriv HaAshuri"
+          ],
+          "note": "II Melachim 18:13,17: Sancheriv captures fortified Judean towns and sends the heavy force with its senior officers against Yerushalayim.",
+          "note_he": "מלכים ב יח, יג ויז: סנחריב לוכד ערים בצורות ביהודה ושולח חיל כבד ובכירים נגד ירושלים."
+        },
+        {
+          "text": "Shalmaneser",
+          "tier": "uncommon",
+          "aliases": [
+            "שלמנאסר",
+            "Shalmanesser",
+            "Shalmaneser HaChamishi",
+            "Shalmaneser V",
+            "Shalmaneser the fifth"
+          ],
+          "note": "II Melachim 18:9: Shalmaneser king of Assyria comes against Shomron and besieges it. His campaign command is narrated explicitly.",
+          "note_he": "מלכים ב יח, ט: שלמנאסר מלך אשור עולה על שומרון וצר עליה. פיקודו במערכה מתואר במפורש."
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "prompt": "Name something wisdom or Torah is compared to in Kesuvim.",
+      "prompt_he": "ציינו דבר שהחוכמה או התורה נמשלות אליו בכתובים.",
+      "category": "Tanakh",
+      "question_type": "attribute_or_action",
+      "difficulty": "easy",
+      "provenance": "ai_draft",
+      "answers": [
+        {
+          "text": "Zahav",
+          "tier": "surface",
+          "aliases": [
+            "זהב",
+            "פז",
+            "כתם",
+            "חרוץ",
+            "gold",
+            "fine gold",
+            "pure gold",
+            "refined gold",
+            "zahab",
+            "zahav tahor",
+            "paz",
+            "ketem",
+            "charutz",
+            "charuts",
+            "gold vessels",
+            "כלי פז",
+            "זהב טהור"
+          ],
+          "note": "Tehillim 19:11 calls Hashem's teachings more desirable than gold; Iyov 28:15-19 compares wisdom's value with several gold terms. Gold forms and vessels are grouped.",
+          "note_he": "תהילים יט, יא מתאר את דברי ה׳ כנחמדים מזהב; איוב כח, טו-יט משווה את ערך החוכמה לכמה שמות של זהב. סוגי הזהב וכליו מאוחדים."
+        },
+        {
+          "text": "Kesef",
+          "tier": "familiar",
+          "aliases": [
+            "כסף",
+            "silver",
+            "kessef"
+          ],
+          "note": "Mishlei 3:14 values wisdom's gain above silver; 2:4 compares seeking understanding to seeking silver and hidden treasure.",
+          "note_he": "משלי ג, יד מעדיף את סחר החוכמה על כסף; ב, ד מדמה את בקשת הבינה לחיפוש כסף ומטמונים."
+        },
+        {
+          "text": "Matmonim",
+          "tier": "uncommon",
+          "aliases": [
+            "מטמונים",
+            "מטמון",
+            "treasure",
+            "hidden treasure",
+            "buried treasure",
+            "treasures",
+            "matmon",
+            "אוצר",
+            "אוצר חבוי",
+            "אוצר מוסתר"
+          ],
+          "note": "Mishlei 2:4 compares seeking understanding to searching for hidden treasures. This is the concealed-treasure image, distinct from the particular metals and gems used for value comparisons.",
+          "note_he": "משלי ב, ד מדמה את חיפוש הבינה לחיפוש מטמונים. זהו דימוי האוצר המוסתר, הנבדל משמות המתכות והאבנים שבהשוואות הערך."
+        },
+        {
+          "text": "Peninim VeRamos",
+          "tier": "uncommon",
+          "aliases": [
+            "פנינים",
+            "ראמות",
+            "pearls",
+            "pearl",
+            "coral",
+            "corals",
+            "peninim",
+            "pninim",
+            "peninim veramot",
+            "ramot",
+            "ramos",
+            "ramoth",
+            "פנינה",
+            "אלמוגים",
+            "מרגליות"
+          ],
+          "note": "Mishlei 3:15 and Iyov 28:18 compare wisdom with peninim and ramot. Ancient identifications vary, including pearls/coral; potentially overlapping precious-material terms share this answer.",
+          "note_he": "משלי ג, טו ואיוב כח, יח משווים חוכמה לפנינים ולראמות. הזיהויים הקדומים משתנים, ובכללם פנינים או אלמוגים; המונחים שעשויים לחפוף מאוחדים כאן."
+        },
+        {
+          "text": "Devash",
+          "tier": "surface",
+          "aliases": [
+            "דבש",
+            "נופת צופים",
+            "honey",
+            "honeycomb",
+            "dvash",
+            "nofes tzufim",
+            "nofet tzufim",
+            "nofet",
+            "nofes",
+            "honey from the comb",
+            "Devash MeHaChalah",
+            "דבש ונופת צופים"
+          ],
+          "note": "Tehillim 19:11 describes the divine ordinances as sweeter than honey and honeycomb; 119:103 likewise compares divine words to honey.",
+          "note_he": "תהילים יט, יא מתאר את משפטי ה׳ כמתוקים מדבש ונופת צופים; גם קיט, קג משווה את אמרת ה׳ לדבש."
+        },
+        {
+          "text": "Etz Chayim",
+          "tier": "surface",
+          "aliases": [
+            "עץ חיים",
+            "עץ החיים",
+            "tree of life",
+            "etz chaim",
+            "eitz chaim",
+            "eitz chayim",
+            "ets hayim",
+            "etz hayim",
+            "tree",
+            "עץ",
+            "life-giving tree"
+          ],
+          "note": "Mishlei 3:18 calls wisdom a tree of life to those who hold fast to it.",
+          "note_he": "משלי ג, יח מכנה את החוכמה עץ חיים למחזיקים בה."
+        },
+        {
+          "text": "Or",
+          "tier": "surface",
+          "aliases": [
+            "אור",
+            "נר",
+            "light",
+            "lamp",
+            "illumination",
+            "ohr",
+            "ner",
+            "candle",
+            "torch",
+            "תורה אור",
+            "Torah or"
+          ],
+          "note": "Mishlei 6:23: the commandment is a lamp and Torah is light. Lamp/light formulations of this linked image share one answer.",
+          "note_he": "משלי ו, כג: נר מצווה ותורה אור. ניסוחי הנר והאור שבדימוי המשולב מאוחדים לתשובה אחת."
+        },
+        {
+          "text": "Mayim",
+          "tier": "familiar",
+          "aliases": [
+            "מים",
+            "מעין",
+            "מעיין",
+            "נחל",
+            "מקור חיים",
+            "water",
+            "spring",
+            "fountain",
+            "stream",
+            "deep waters",
+            "maim",
+            "mekor chayim",
+            "mekor chaim",
+            "nachal",
+            "מים עמוקים",
+            "מים חיים",
+            "נחל נובע",
+            "flowing stream",
+            "מקור חכמה"
+          ],
+          "note": "Mishlei 13:14 calls a sage's teaching a fountain of life; 18:4 describes deep waters, a flowing stream and a fountain of wisdom. Water images are grouped.",
+          "note_he": "משלי יג, יד מכנה תורת חכם מקור חיים; יח, ד מזכיר מים עמוקים, נחל נובע ומקור חוכמה. דימויי המים מאוחדים."
+        },
+        {
+          "text": "Lechem",
+          "tier": "familiar",
+          "aliases": [
+            "לחם",
+            "bread",
+            "lekhem",
+            "lachmi",
+            "לחמי",
+            "food of wisdom",
+            "wisdom's bread",
+            "Lechem HaChochmah",
+            "לחמה של חכמה"
+          ],
+          "note": "Mishlei 9:5: personified Wisdom invites the inexperienced to eat her bread. This is the metaphorical banquet, not ordinary bread elsewhere in Kesuvim.",
+          "note_he": "משלי ט, ה: החוכמה המואנשת מזמינה את הפתאים לאכול בלחמה. מדובר במשתה הדימויי ולא בלחם המוזכר במקום אחר."
+        },
+        {
+          "text": "Yayin",
+          "tier": "familiar",
+          "aliases": [
+            "יין",
+            "wine",
+            "yain",
+            "יין מסוך",
+            "mixed wine",
+            "mingled wine",
+            "wisdom's wine",
+            "יינה של חכמה"
+          ],
+          "note": "Mishlei 9:5: personified Wisdom offers the wine she has mixed as part of her invitation to learn.",
+          "note_he": "משלי ט, ה: החוכמה המואנשת מציעה לשתות ביין שמסכה כחלק מהזמנתה ללמוד."
+        },
+        {
+          "text": "Achot",
+          "tier": "uncommon",
+          "aliases": [
+            "אחות",
+            "אחותי",
+            "מודע",
+            "קרובה",
+            "sister",
+            "kinswoman",
+            "relative",
+            "achos",
+            "achoti",
+            "achosi",
+            "moda",
+            "moda bina",
+            "אחות וקרובה"
+          ],
+          "note": "Mishlei 7:4 says to call wisdom one's sister and understanding one's kinswoman. These overlapping family-intimacy images are grouped.",
+          "note_he": "משלי ז, ד אומר לקרוא לחוכמה אחות ולבינה מודע. דימויי הקרבה המשפחתית החופפים מאוחדים."
+        },
+        {
+          "text": "Livyas Chen",
+          "tier": "uncommon",
+          "aliases": [
+            "לווית חן",
+            "לוית חן",
+            "עטרה",
+            "עטרת",
+            "זר",
+            "garland",
+            "crown",
+            "wreath",
+            "chaplet",
+            "livyat chen",
+            "livyas chein",
+            "livyat hen",
+            "leviyat chen",
+            "ateres tiferes",
+            "ateret tiferet",
+            "עטרת תפארת",
+            "graceful wreath"
+          ],
+          "note": "Mishlei 1:8-9 compares parental instruction to a graceful head-garland; 4:9 uses a garland and splendid crown in wisdom's imagery. Head ornaments share this entry.",
+          "note_he": "משלי א, ח-ט מדמה את מוסר האב ותורת האם ללווית חן לראש; ד, ט מזכיר לווית חן ועטרת תפארת. עיטורי הראש מאוחדים כאן."
+        },
+        {
+          "text": "Anak",
+          "tier": "uncommon",
+          "aliases": [
+            "ענק",
+            "ענקים",
+            "מחרוזת",
+            "necklace",
+            "necklaces",
+            "neck ornament",
+            "chain",
+            "chains",
+            "anaq",
+            "anakim",
+            "ענקים לגרגרתיך",
+            "chains around the neck",
+            "Anak Shel HaTzavar",
+            "neck chains"
+          ],
+          "note": "Mishlei 1:8-9 compares parental instruction to ornaments or chains around the neck, alongside the distinct head-garland image.",
+          "note_he": "משלי א, ח-ט מדמה את מוסר האב ותורת האם לענקים לגרגרת, לצד הדימוי הנפרד של עיטור הראש."
+        },
+        {
+          "text": "Marpe",
+          "tier": "uncommon",
+          "aliases": [
+            "מרפא",
+            "רפואה",
+            "תרופה",
+            "medicine",
+            "healing",
+            "remedy",
+            "marpeh",
+            "marpei",
+            "refuah",
+            "medicine for the body",
+            "מרפא לבשר"
+          ],
+          "note": "Mishlei 4:20-22 describes the teacher's words themselves as healing for the whole body. This is the explicit healing metaphor, not every reward of study.",
+          "note_he": "משלי ד, כ-כב מתאר את דברי המורה עצמם כמרפא לכל הבשר. נכלל הדימוי המפורש למרפא, ולא כל שכר של לימוד."
+        },
+        {
+          "text": "Tzel",
+          "tier": "uncommon",
+          "aliases": [
+            "צל",
+            "מחסה",
+            "shelter",
+            "shade",
+            "shadow",
+            "protection",
+            "tseil",
+            "tzil",
+            "בצל החכמה",
+            "בצל החוכמה",
+            "sheltering shade"
+          ],
+          "note": "Koheles 7:12 places wisdom and money in parallel as protective shade. The shelter image is accepted; money itself belongs with silver.",
+          "note_he": "קהלת ז, יב מקביל את צל החוכמה לצל הכסף כמחסה. דימוי המחסה נכלל כאן; הכסף עצמו מאוחד בתשובת כסף."
+        },
+        {
+          "text": "Gevurah",
+          "tier": "uncommon",
+          "aliases": [
+            "גבורה",
+            "כוח",
+            "כח",
+            "strength",
+            "might",
+            "military strength",
+            "power",
+            "gevura",
+            "geburah",
+            "gevuroh"
+          ],
+          "note": "Koheles 9:16 explicitly says wisdom is better than might. Comparative value, not only a 'like' simile, is within this question's scope.",
+          "note_he": "קהלת ט, טז אומר במפורש שחוכמה טובה מגבורה. תחום השאלה כולל השוואת ערך, ולא רק דימוי בנוסח כמו."
+        },
+        {
+          "text": "Klei Kerav",
+          "tier": "uncommon",
+          "aliases": [
+            "כלי קרב",
+            "כלי מלחמה",
+            "נשק",
+            "weapons",
+            "weapons of war",
+            "weaponry",
+            "arms",
+            "klei krav",
+            "kle krav",
+            "kelei kerav",
+            "kelei krav",
+            "Klei HaMilchamah",
+            "כלי נשק",
+            "battle weapons"
+          ],
+          "note": "Koheles 9:18 explicitly says wisdom is better than weapons of war.",
+          "note_he": "קהלת ט, יח אומר במפורש שחוכמה טובה מכלי קרב."
+        },
+        {
+          "text": "Dorbonos",
+          "tier": "obscure",
+          "aliases": [
+            "דרבנות",
+            "דורבנות",
+            "דרבן",
+            "דורבן",
+            "goads",
+            "goad",
+            "ox goad",
+            "oxgoads",
+            "darbonot",
+            "dorbonot",
+            "darbonos",
+            "dorban",
+            "דרבונות"
+          ],
+          "note": "Koheles 12:11 compares the words of the wise to goads, tools that prod and guide an animal.",
+          "note_he": "קהלת יב, יא מדמה דברי חכמים לדרבנות, כלים הדוחפים ומכוונים בהמה."
+        },
+        {
+          "text": "Masmeros",
+          "tier": "pearl",
+          "aliases": [
+            "מסמרות",
+            "משמרות",
+            "מסמרים",
+            "מסמר",
+            "nails",
+            "nail",
+            "fixed nails",
+            "well-fastened nails",
+            "masmerot",
+            "masmerim",
+            "masmer",
+            "masmerot netuim",
+            "מסמרות נטועים",
+            "משמרות נטועים"
+          ],
+          "note": "Koheles 12:11 compares wise words to firmly planted nails, alongside goads. The verse's unusual spelling is משמרות; ordinary מסמרים is accepted for the image.",
+          "note_he": "קהלת יב, יא מדמה דברי חכמים למשמרות נטועים, לצד דרבנות. כתיב הפסוק הוא משמרות; גם מסמרים מתקבל כשם הדימוי."
+        },
+        {
+          "text": "Shoham",
+          "tier": "obscure",
+          "aliases": [
+            "שוהם",
+            "שהם",
+            "onyx",
+            "shoham stone",
+            "onyx stone"
+          ],
+          "note": "Iyov 28:16 says wisdom cannot be valued in precious shoham. Onyx is a conventional, not certain, identification of this ancient gem name.",
+          "note_he": "איוב כח, טז אומר שחוכמה לא תסולה בשוהם יקר. אוניקס הוא זיהוי מקובל אך לא ודאי של שם האבן הקדום."
+        },
+        {
+          "text": "Sapir",
+          "tier": "uncommon",
+          "aliases": [
+            "ספיר",
+            "sapphire",
+            "sappir",
+            "saphir",
+            "lapis lazuli",
+            "lapis",
+            "אבן ספיר"
+          ],
+          "note": "Iyov 28:16 compares wisdom's value with sapir. Sapphire is the familiar rendering; lapis lazuli is another major identification.",
+          "note_he": "איוב כח, טז משווה את ערך החוכמה לספיר. התרגום המקובל הוא ספיר, ולפיס לזולי הוא זיהוי מרכזי נוסף."
+        },
+        {
+          "text": "Zechuchis",
+          "tier": "obscure",
+          "aliases": [
+            "זכוכית",
+            "glass",
+            "zekhukhit",
+            "zechuchit",
+            "zchuchit",
+            "zekhuchit",
+            "zechukhit",
+            "zekhukhis"
+          ],
+          "note": "Iyov 28:17 says neither gold nor zechuchis can equal wisdom. Glass was a precious material in antiquity, not merely a modern commonplace.",
+          "note_he": "איוב כח, יז אומר שזהב וזכוכית אינם נערכים לחוכמה. זכוכית הייתה חומר יקר בעולם העתיק, ולא רק חפץ יומיומי כבימינו."
+        },
+        {
+          "text": "Gavish",
+          "tier": "obscure",
+          "aliases": [
+            "גביש",
+            "crystal",
+            "rock crystal",
+            "gabish",
+            "gavis",
+            "gavish stone"
+          ],
+          "note": "Iyov 28:18 names gavish among materials that cannot be compared with wisdom. Crystal is a conventional identification, not a secure mineral determination.",
+          "note_he": "איוב כח, יח מונה גביש בין חומרים שאינם נערכים לחוכמה. זיהויו כקריסטל מקובל, אך אינו זיהוי מינרלוגי ודאי."
+        },
+        {
+          "text": "Pitdah",
+          "tier": "obscure",
+          "aliases": [
+            "פטדה",
+            "פטדת כוש",
+            "topaz",
+            "Cushite topaz",
+            "Ethiopian topaz",
+            "pitda",
+            "pitdat kush",
+            "pitdas kush",
+            "pitdath cush",
+            "peridot"
+          ],
+          "note": "Iyov 28:19 says the pitdah of Kush cannot equal wisdom. Topaz is the traditional translation; the precise ancient gemstone identification is disputed.",
+          "note_he": "איוב כח, יט אומר שפטדת כוש אינה נערכת לחוכמה. טופז הוא תרגום מסורתי; זיהוי האבן הקדומה שנוי במחלוקת."
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "prompt": "Name a tractate of Mishnah in which Mitzrayim is mentioned by name.",
+      "prompt_he": "ציינו מסכת במשנה שבה מוזכרת מצרים בשמה.",
+      "category": "Mishnah",
+      "question_type": "sefer_by_collection_or_topic",
+      "difficulty": "easy",
+      "provenance": "ai_draft",
+      "answers": [
+        {
+          "text": "Berachos",
+          "tier": "surface",
+          "aliases": [
+            "ברכות",
+            "מסכת ברכות",
+            "Berachot",
+            "Berakhot",
+            "Berakhos",
+            "Brachot",
+            "Brachos",
+            "Maseches Berachos",
+            "Masechet Berakhot",
+            "Blessings"
+          ],
+          "note": "Mishnah Berachos 1:5 begins 'We mention the Exodus from Mitzrayim at night' and quotes the obligation to remember leaving Egypt.",
+          "note_he": "משנה ברכות א, ה פותחת בהזכרת יציאת מצרים בלילות ומצטטת את החיוב לזכור את יום היציאה מארץ מצרים."
+        },
+        {
+          "text": "Pesachim",
+          "tier": "surface",
+          "aliases": [
+            "פסחים",
+            "מסכת פסחים",
+            "Pesahim",
+            "Pesakhim",
+            "Psachim",
+            "Psochim",
+            "Maseches Pesachim",
+            "Masechet Pesachim",
+            "Passovers"
+          ],
+          "note": "Mishnah Pesachim 9:5 contrasts Pesach Mitzrayim with later Pesachim; 10:5 repeatedly names Mitzrayim in the Seder explanation.",
+          "note_he": "משנה פסחים ט, ה משווה בין פסח מצרים לפסח דורות; י, ה מזכירה את מצרים כמה פעמים בהסבר מצוות הסדר."
+        },
+        {
+          "text": "Avos",
+          "tier": "familiar",
+          "aliases": [
+            "אבות",
+            "פרקי אבות",
+            "מסכת אבות",
+            "Avot",
+            "Pirkei Avot",
+            "Pirkei Avos",
+            "Ethics of the Fathers",
+            "Fathers",
+            "Maseches Avos",
+            "Masechet Avot",
+            "Pirkei HaAvos"
+          ],
+          "note": "Mishnah Avos 5:4 names the ten miracles performed for our ancestors in Mitzrayim and the plagues there. This is within the five Mishnah chapters, not the appended sixth.",
+          "note_he": "משנה אבות ה, ד מזכירה עשרה ניסים שנעשו לאבותינו במצרים ואת המכות שם. זו משנה בחמשת הפרקים, ולא בפרק השישי הנספח."
+        },
+        {
+          "text": "Sheviis",
+          "tier": "uncommon",
+          "aliases": [
+            "שביעית",
+            "מסכת שביעית",
+            "Sheviit",
+            "Shevi'it",
+            "Shevi'is",
+            "Shviis",
+            "Shviit",
+            "Sheviyis",
+            "Maseches Sheviis",
+            "Masechet Sheviit",
+            "Seventh Year"
+          ],
+          "note": "Mishnah Sheviis 6:1 distinguishes territory held by those who came up from Bavel from that held by the olei Mitzrayim.",
+          "note_he": "משנה שביעית ו, א מבדילה בין תחום עולי בבל לתחום עולי מצרים לעניין דיני שביעית."
+        },
+        {
+          "text": "Nedarim",
+          "tier": "uncommon",
+          "aliases": [
+            "נדרים",
+            "מסכת נדרים",
+            "Nedorim",
+            "Maseches Nedarim",
+            "Masechet Nedarim",
+            "Vows"
+          ],
+          "note": "Mishnah Nedarim 3:2 gives the exaggerated vow of having seen as many people on the road as those who left Mitzrayim.",
+          "note_he": "משנה נדרים ג, ב מדגימה נדרי הבאי בטענה שראה בדרך כיוצאי מצרים."
+        },
+        {
+          "text": "Bava Basra",
+          "tier": "uncommon",
+          "aliases": [
+            "בבא בתרא",
+            "בבא בסרא",
+            "Bava Batra",
+            "Baba Batra",
+            "Baba Bathra",
+            "Bava Bathra",
+            "Bovo Basro",
+            "Last Gate",
+            "Maseches Bava Basra"
+          ],
+          "note": "Mishnah Bava Basra 8:3 explains the inheritance shares of Tzelafchad's daughters, including their father's share among the yotzei Mitzrayim.",
+          "note_he": "משנה בבא בתרא ח, ג מסבירה את חלקי בנות צלפחד בנחלה, ובהם חלק אביהן שהיה עם יוצאי מצרים."
+        },
+        {
+          "text": "Sanhedrin",
+          "tier": "uncommon",
+          "aliases": [
+            "סנהדרין",
+            "מסכת סנהדרין",
+            "Sanhedrin tractate",
+            "Maseches Sanhedrin",
+            "Masechet Sanhedrin"
+          ],
+          "note": "Mishnah Sanhedrin 10:1 quotes the words 'Every illness that I placed in Mitzrayim' in discussing reciting verses over a wound.",
+          "note_he": "משנה סנהדרין י, א מצטטת כל המחלה אשר שמתי במצרים במסגרת הדיון בלוחש על המכה."
+        },
+        {
+          "text": "Bava Metzia",
+          "tier": "obscure",
+          "aliases": [
+            "בבא מציעא",
+            "Baba Metzia",
+            "Bava Metsia",
+            "Bava Metzi'a",
+            "Baba Mezia",
+            "Bovo Metzio",
+            "Middle Gate",
+            "Maseches Bava Metzia"
+          ],
+          "note": "Mishnah Bava Metzia 4:10, Kaufmann-manuscript text, quotes 'for you were strangers in the land of Mitzrayim.' Many printed versions end the quotation earlier; eligibility is text-version dependent.",
+          "note_he": "משנה בבא מציעא ד, י בנוסח כתב יד קאופמן מצטטת כי גרים הייתם בארץ מצרים. בדפוסים רבים הציטוט מסתיים קודם; הזכאות תלויה בנוסח המשנה."
+        },
+        {
+          "text": "Yadayim",
+          "tier": "pearl",
+          "aliases": [
+            "ידיים",
+            "ידים",
+            "מסכת ידיים",
+            "מסכת ידים",
+            "Yadaim",
+            "Yodoyim",
+            "Hands",
+            "Maseches Yadayim",
+            "Masechet Yadayim"
+          ],
+          "note": "Mishnah Yadayim 4:3 repeatedly names Mitzrayim while debating poor tithe in Ammon and Moav during shemittah. Egypt supplies the comparison case, not an Exodus narrative.",
+          "note_he": "משנה ידיים ד, ג מזכירה את מצרים שוב ושוב בדיון במעשר עני בעמון ומואב בשביעית. מצרים משמשת מקרה להשוואה הלכתית, ולא סיפור יציאת מצרים."
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "prompt": "Name a sage who speaks with a non-Jew in a Bavli narrative.",
+      "prompt_he": "ציינו חכם המשוחח עם מי שאינו יהודי בסיפור בתלמוד הבבלי.",
+      "category": "Gemara",
+      "question_type": "attribute_or_action",
+      "difficulty": "easy",
+      "provenance": "ai_draft",
+      "answers": [
+        {
+          "text": "Hillel",
+          "tier": "surface",
+          "aliases": [
+            "הלל",
+            "הלל הזקן",
+            "Hillel HaZaken",
+            "Hillel the Elder",
+            "Hilel"
+          ],
+          "note": "Shabbos 31a records Hillel's exchanges with gentiles seeking conversion; they are not yet converts when they first address him.",
+          "note_he": "שבת לא ע״א מתאר שיחות של הלל עם נוכרים המבקשים להתגייר. בתחילת פנייתם אליו הם עדיין אינם גרים."
+        },
+        {
+          "text": "Shammai",
+          "tier": "surface",
+          "aliases": [
+            "שמאי",
+            "שמאי הזקן",
+            "Shamai",
+            "Shammai HaZaken",
+            "Shammai the Elder"
+          ],
+          "note": "Shabbos 31a records gentiles addressing Shammai about conversion, including learning only the Written Torah, and his responses before their conversion.",
+          "note_he": "שבת לא ע״א מתאר פניות של נוכרים לשמאי על גיור, ובהן בקשת לימוד תורה שבכתב בלבד, ואת תשובותיו לפני גיורם."
+        },
+        {
+          "text": "Rabbi Yehudah HaNasi",
+          "tier": "surface",
+          "aliases": [
+            "רבי יהודה הנשיא",
+            "רבי",
+            "רבנו הקדוש",
+            "יהודה הנשיא",
+            "Rebbi",
+            "Rabbi",
+            "Judah the Prince",
+            "Judah HaNasi",
+            "Rabbi Yehuda Hanasi",
+            "Yehudah HaNasi",
+            "Rabbeinu HaKadosh",
+            "Rebbe",
+            "רבינו הקדוש",
+            "Yehuda Hanasi"
+          ],
+          "note": "Sanhedrin 91a-b records Rabbi Yehudah HaNasi's dialogues with Antoninus about resurrection and the soul. Antoninus is the Roman ruler in these narratives.",
+          "note_he": "סנהדרין צא ע״א-ע״ב מתאר שיחות של רבי יהודה הנשיא עם אנטונינוס על תחיית המתים והנשמה. אנטונינוס מתואר בהן כשליט הרומי."
+        },
+        {
+          "text": "Rabbi Yehoshua ben Chananyah",
+          "tier": "surface",
+          "aliases": [
+            "רבי יהושע בן חנניה",
+            "רבי יהושע",
+            "יהושע בן חנניה",
+            "Rabbi Joshua",
+            "Rabbi Yehoshua",
+            "Joshua ben Hananiah",
+            "Yehoshua ben Chanania",
+            "Yehoshua ben Hananya",
+            "Rabbi Yehoshua ben Chananiah",
+            "Rabbi Joshua son of Hananiah",
+            "Yehoshua ben Chananiah"
+          ],
+          "note": "Berakhot 56a records the emperor asking Rabbi Yehoshua ben Chananyah to predict his dream. Bekhoros 8b-9a also records his exchanges with the Athenian sages.",
+          "note_he": "ברכות נו ע״א מתאר קיסר המבקש מרבי יהושע בן חנניה לצפות את חלומו. בכורות ח ע״ב-ט ע״א מתאר גם שיחות שלו עם חכמי אתונה."
+        },
+        {
+          "text": "Rabbi Akiva",
+          "tier": "surface",
+          "aliases": [
+            "רבי עקיבא",
+            "עקיבא",
+            "רבי עקיבה",
+            "עקיבה",
+            "Akiva",
+            "Akiba",
+            "Rabbi Akiba",
+            "Rabi Akiva",
+            "Rabbi Aqiva"
+          ],
+          "note": "Bava Basra 10a records Turnus Rufus asking Rabbi Akiva why God does not support the poor directly and Akiva's answer.",
+          "note_he": "בבא בתרא י ע״א מתאר את טורנוסרופוס שואל את רבי עקיבא מדוע ה׳ אינו מפרנס את העניים בעצמו ואת תשובת רבי עקיבא."
+        },
+        {
+          "text": "Rabban Gamliel",
+          "tier": "surface",
+          "aliases": [
+            "רבן גמליאל",
+            "גמליאל",
+            "Rabban Gamaliel",
+            "Gamliel",
+            "Gamaliel",
+            "Rabban Gamliel of Yavneh",
+            "Rabban Gamliel MiYavneh",
+            "רבן גמליאל דיבנה"
+          ],
+          "note": "Avodah Zarah 44b records Proklos ben Philosophos questioning Rabban Gamliel in Aphrodite's bathhouse and receiving a detailed answer.",
+          "note_he": "עבודה זרה מד ע״ב מתאר את פרוקלוס בן פלוספוס שואל את רבן גמליאל במרחץ של אפרודיטי ומקבל תשובה מפורטת."
+        },
+        {
+          "text": "Rabbi Eliezer ben Hurkanos",
+          "tier": "familiar",
+          "aliases": [
+            "רבי אליעזר",
+            "אליעזר בן הורקנוס",
+            "רבי אליעזר בן הורקנוס",
+            "Rabbi Eliezer",
+            "Eliezer ben Hyrcanus",
+            "Eliezer ben Hurcanus",
+            "Rabbi Eliezer ben Horkenus",
+            "Eliezer ben Hurkanos",
+            "Rabbi Eliezer HaGadol",
+            "רבי אליעזר הגדול"
+          ],
+          "note": "Avodah Zarah 16b: a Roman governor questions Rabbi Eliezer at trial; his answer 'I trust the Judge' is understood differently by the governor and the sage.",
+          "note_he": "עבודה זרה טז ע״ב: הגמון רומי חוקר את רבי אליעזר במשפט. ההגמון מבין את תשובתו נאמן עלי הדיין אחרת מכוונת החכם."
+        },
+        {
+          "text": "Rabbi Elazar ben Perata",
+          "tier": "uncommon",
+          "aliases": [
+            "רבי אלעזר בן פרטא",
+            "אלעזר בן פרטא",
+            "Rabbi Eleazar ben Perata",
+            "Elazar ben Perata",
+            "Rabbi Elazar ben Prata",
+            "Eleazar ben Perata",
+            "Elazar ben Prata",
+            "רבי אלעזר בן פרתא"
+          ],
+          "note": "Avodah Zarah 17b records Roman authorities questioning Rabbi Elazar ben Perata about teaching, alleged robbery and his title, and his replies.",
+          "note_he": "עבודה זרה יז ע״ב מתאר את השלטון הרומי חוקר את רבי אלעזר בן פרטא על לימודו, האשמות בשוד ותוארו, ואת תשובותיו."
+        },
+        {
+          "text": "Rabbi Chanina ben Teradyon",
+          "tier": "familiar",
+          "aliases": [
+            "רבי חנינא בן תרדיון",
+            "חנינא בן תרדיון",
+            "Chanina ben Teradyon",
+            "Rabbi Hanina ben Teradion",
+            "Hanina ben Teradyon",
+            "Chanina ben Tradyon",
+            "Rabbi Chanina ben Teradion",
+            "רבי חנניה בן תרדיון"
+          ],
+          "note": "Avodah Zarah 18a records Rabbi Chanina's exchange with his Roman executioner about hastening his death and a portion in the World to Come.",
+          "note_he": "עבודה זרה יח ע״א מתאר שיחה של רבי חנינא עם המוציא להורג הרומי על קיצור ייסוריו ועל חלק לעולם הבא."
+        },
+        {
+          "text": "Rabbi Meir",
+          "tier": "familiar",
+          "aliases": [
+            "רבי מאיר",
+            "מאיר",
+            "Meir",
+            "Reb Meir",
+            "Rabbi Mayer",
+            "Rabbi Me'ir",
+            "רבי מאיר בעל הנס"
+          ],
+          "note": "Avodah Zarah 18a: Rabbi Meir negotiates with a Roman guard to release his sister-in-law and teaches him to say 'God of Meir, answer me.'",
+          "note_he": "עבודה זרה יח ע״א: רבי מאיר נושא ונותן עם שומר רומי לשחרור גיסתו ומלמדו לומר אלהא דמאיר ענני."
+        },
+        {
+          "text": "Rabban Yochanan ben Zakkai",
+          "tier": "surface",
+          "aliases": [
+            "רבן יוחנן בן זכאי",
+            "יוחנן בן זכאי",
+            "Rabbi Yochanan ben Zakkai",
+            "Rabban Yohanan ben Zakkai",
+            "Yohanan ben Zakkai",
+            "Johanan ben Zakkai",
+            "Yochanan ben Zakai",
+            "Rabban Yochanan ben Zakai",
+            "ריבז",
+            "ריב״ז"
+          ],
+          "note": "Gittin 56a-b records Rabban Yochanan ben Zakkai's meeting and dialogue with Vespasian during the siege of Yerushalayim.",
+          "note_he": "גיטין נו ע״א-ע״ב מתאר את פגישת רבן יוחנן בן זכאי ואת שיחתו עם אספסיינוס בעת המצור על ירושלים."
+        },
+        {
+          "text": "Rabbi Reuven ben Istrobli",
+          "tier": "pearl",
+          "aliases": [
+            "רבי ראובן בן איסטרובלי",
+            "ראובן בן איסטרובלי",
+            "רבי ראובן בן איצטרובלי",
+            "ראובן בן איצטרובלי",
+            "Reuven ben Istrobli",
+            "Reuven ben Istrubli",
+            "Reuven ben Itztrobeli",
+            "Rabbi Reuben ben Istrobeli",
+            "Reuben ben Istrobeli",
+            "Reuven ben Istrobeli",
+            "Rabbi Reuven ben Itzterobeli"
+          ],
+          "note": "Meilah 17a: disguised as a Roman, Rabbi Reuven argues with the authorities that keeping Jews poor and weak serves Rome, persuading them to cancel anti-Jewish decrees until they discover his identity.",
+          "note_he": "מעילה יז ע״א: רבי ראובן, המחופש לרומי, משכנע את השלטון שביטול גזרותיו ישאיר את היהודים עניים וחלשים. הגזרות מבוטלות עד שמתגלה זהותו."
+        },
+        {
+          "text": "Reish Lakish",
+          "tier": "uncommon",
+          "aliases": [
+            "ריש לקיש",
+            "רבי שמעון בן לקיש",
+            "שמעון בן לקיש",
+            "Resh Lakish",
+            "Reish Lokish",
+            "Rabbi Shimon ben Lakish",
+            "Shimon ben Lakish",
+            "Simeon ben Lakish"
+          ],
+          "note": "Gittin 47a narrates Reish Lakish's sale of himself to the Ludai and his exchange with them about his last request before escaping.",
+          "note_he": "גיטין מז ע״א מתאר כיצד ריש לקיש מוכר עצמו ללודאים ומשוחח עמם על בקשתו האחרונה לפני שנחלץ מהם."
+        },
+        {
+          "text": "Rava",
+          "tier": "familiar",
+          "aliases": [
+            "רבא",
+            "Rovo",
+            "Raba",
+            "רבא בר יוסף",
+            "Rava bar Yosef"
+          ],
+          "note": "Avodah Zarah 65a records Rava's exchange with the gentile Bar Sheshach about worldly pleasures, royal fear and the World to Come.",
+          "note_he": "עבודה זרה סה ע״א מתאר שיחה של רבא עם בר שישך הנוכרי על הנאות העולם, אימת המלכות והעולם הבא."
+        },
+        {
+          "text": "Rabbi Shila",
+          "tier": "obscure",
+          "aliases": [
+            "רבי שילא",
+            "רב שילא",
+            "שילא",
+            "Shila",
+            "Rav Shila",
+            "Rav Sheila",
+            "Rabbi Sheila",
+            "Rav Shela",
+            "Rabbi Shilla"
+          ],
+          "note": "Berakhot 58a: Rabbi Shila is interrogated by the non-Jewish royal court after punishing a man, and explains his praise of royal authority.",
+          "note_he": "ברכות נח ע״א: רבי שילא נחקר בבית דין של המלכות הנוכרית לאחר שהלקה אדם, ומסביר את דברי השבח שלו לסמכות המלכות."
+        },
+        {
+          "text": "Shmuel",
+          "tier": "familiar",
+          "aliases": [
+            "שמואל",
+            "Samuel",
+            "Shemuel",
+            "Mar Shmuel",
+            "שמואל ירחינאה",
+            "Shmuel Yarchinaa"
+          ],
+          "note": "Berakhot 56a: Shapur asks Shmuel to predict his dream, and Shmuel tells him a scenario about Roman captivity.",
+          "note_he": "ברכות נו ע״א: שבור מלכא מבקש משמואל לצפות את חלומו, ושמואל מתאר לו תרחיש של שבי בידי הרומאים."
+        },
+        {
+          "text": "Rabbi Yochanan",
+          "tier": "familiar",
+          "aliases": [
+            "רבי יוחנן",
+            "יוחנן בר נפחא",
+            "Rabbi Yohanan",
+            "Rabbi Johanan",
+            "Yochanan bar Nappacha",
+            "Yochanan bar Nafcha",
+            "Rabbi Yochanan bar Nafcha",
+            "רבי יוחנן בר נפחא"
+          ],
+          "note": "Yoma 84a: Rabbi Yochanan discusses his dental illness and its treatment with a gentile matron physician. This is the Amora, not Rabban Yochanan ben Zakkai.",
+          "note_he": "יומא פד ע״א: רבי יוחנן משוחח עם מטרוניתא נוכרית המטפלת במחלת השיניים שלו. זהו האמורא, ולא רבן יוחנן בן זכאי."
+        },
+        {
+          "text": "Rabbah bar bar Chanah",
+          "tier": "uncommon",
+          "aliases": [
+            "רבה בר בר חנה",
+            "רבה בר בר חנא",
+            "Rabba bar bar Chana",
+            "Rabbah bar bar Hannah",
+            "Rabbah bar bar Hana",
+            "Rabbah bar bar Chana",
+            "Rabba bar bar Chanah",
+            "Rabbah bar bar Channah"
+          ],
+          "note": "Bava Basra 73b: Rabbah bar bar Chanah's traveling party questions an Arab guide who identifies routes and distances by smelling the earth.",
+          "note_he": "בבא בתרא עג ע״ב: חבורתו של רבה בר בר חנה משוחחת עם מורה דרך ערבי המזהה דרכים ומרחקים לפי ריח העפר."
+        },
+        {
+          "text": "Rabbi Elazar ben Shimon",
+          "tier": "uncommon",
+          "aliases": [
+            "רבי אלעזר בן שמעון",
+            "אלעזר בן שמעון",
+            "Rabbi Eleazar ben Shimon",
+            "Elazar ben Shimon",
+            "Elazar ben Shimon bar Yochai",
+            "Rabbi Elazar bar Shimon",
+            "רבי אלעזר ברבי שמעון"
+          ],
+          "note": "Bava Metzia 83b: Rabbi Elazar speaks with a royal police officer about identifying thieves and instructs him in an investigative method.",
+          "note_he": "בבא מציעא פג ע״ב: רבי אלעזר משוחח עם פקיד המלכות הלוכד גנבים ומדריך אותו בשיטת חקירה."
+        },
+        {
+          "text": "Rabbi Yishmael ben Yose",
+          "tier": "uncommon",
+          "aliases": [
+            "רבי ישמעאל ברבי יוסי",
+            "רבי ישמעאל בן יוסי",
+            "ישמעאל בן יוסי",
+            "Rabbi Ishmael ben Yose",
+            "Yishmael ben Yosi",
+            "Rabbi Yishmael berabbi Yosi",
+            "Rabbi Yishmael ben Yossi",
+            "Ishmael son of Yose",
+            "Yishmael ben Yose"
+          ],
+          "note": "Bava Metzia 84a: a Roman matron questions Rabbi Yishmael ben Yose and Rabbi Elazar ben Shimon; both answer her. Their response defends their children's legitimacy.",
+          "note_he": "בבא מציעא פד ע״א: מטרוניתא רומית פונה לרבי ישמעאל ברבי יוסי ולרבי אלעזר ברבי שמעון, ושניהם משיבים לה כדי למנוע לעז על ילדיהם."
+        },
+        {
+          "text": "Rabbi Yehudah ben Beseira",
+          "tier": "uncommon",
+          "aliases": [
+            "רבי יהודה בן בתירא",
+            "יהודה בן בתירא",
+            "Rabbi Judah ben Beteira",
+            "Yehuda ben Beteira",
+            "Rabbi Yehuda ben Beteira",
+            "Yehudah ben Beteira",
+            "Yehuda ben Betera",
+            "Yehudah ben Besaira",
+            "Judah ben Bathyra"
+          ],
+          "note": "Pesachim 3b: Rabbi Yehudah ben Beseira questions the gentile who boasts of eating the Korban Pesach, then tells him to request the tail fat.",
+          "note_he": "פסחים ג ע״ב: רבי יהודה בן בתירא משוחח עם הנוכרי המתרברב באכילת הפסח ומורה לו לבקש מן האליה."
+        },
+        {
+          "text": "Rabbi Tanchum",
+          "tier": "obscure",
+          "aliases": [
+            "רבי תנחום",
+            "תנחום",
+            "Rabbi Tanhum",
+            "Tanhum",
+            "Tanchum",
+            "Rabi Tanhum"
+          ],
+          "note": "Sanhedrin 39a: when Caesar proposes uniting the peoples, Rabbi Tanchum answers that the Romans should adopt circumcision. Caesar has him thrown to beasts, which do not harm him.",
+          "note_he": "סנהדרין לט ע״א: קיסר מציע לאחד את העמים, ורבי תנחום משיב שהרומאים יימולו. קיסר משליכו לחיות והן אינן פוגעות בו."
+        },
+        {
+          "text": "Rav Kahana",
+          "tier": "uncommon",
+          "aliases": [
+            "רב כהנא",
+            "כהנא",
+            "Kahana",
+            "Rav Kahane",
+            "Rabbi Kahana",
+            "רב כהנה"
+          ],
+          "note": "Kiddushin 40a: while selling baskets, Rav Kahana is propositioned by a gentile noblewoman and answers that he will go prepare himself, using the opportunity to escape.",
+          "note_he": "קידושין מ ע״א: בעת מכירת סלים רב כהנא משיב למטרוניתא נוכרית המבקשת לפתותו שהוא הולך להתקשט, ומנצל זאת להימלט."
+        },
+        {
+          "text": "Ameimar",
+          "tier": "obscure",
+          "aliases": [
+            "אמימר",
+            "Amemar",
+            "Ameymar",
+            "Amimar"
+          ],
+          "note": "Sanhedrin 39a records Ameimar's dialogue with a Zoroastrian priest about the supposed division of the human body between rival divine powers.",
+          "note_he": "סנהדרין לט ע״א מתאר שיחה של אמימר עם אמגושי על חלוקת גוף האדם, כביכול, בין שתי רשויות מתחרות."
+        },
+        {
+          "text": "Rav Ashi",
+          "tier": "uncommon",
+          "aliases": [
+            "רב אשי",
+            "אשי",
+            "Rav Ashe",
+            "Rabbi Ashi",
+            "Ashi"
+          ],
+          "note": "Bava Kamma 113b: a gentile challenges Rav Ashi about taking grapes from a vineyard, and Rav Ashi answers by explaining payment.",
+          "note_he": "בבא קמא קיג ע״ב: נוכרי שואל את רב אשי על נטילת ענבים מן הכרם, ורב אשי משיב לו בעניין תשלום."
+        },
+        {
+          "text": "Rabbi Tzadok",
+          "tier": "uncommon",
+          "aliases": [
+            "רבי צדוק",
+            "צדוק",
+            "Rabbi Zadok",
+            "Tzadok",
+            "Tsadok",
+            "Rabi Tzadok"
+          ],
+          "note": "Kiddushin 40a records Rabbi Tzadok's dialogue with a gentile noblewoman about food and his refusal to transgress, culminating in the heated-oven incident.",
+          "note_he": "קידושין מ ע״א מתאר שיחה של רבי צדוק עם מטרוניתא נוכרית על אוכל ועל סירובו לחטוא, המסתיימת במעשה התנור."
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "prompt": "Name a positive mitzvah fulfilled through speech.",
+      "prompt_he": "ציינו מצוות עשה שמקיימים בדיבור.",
+      "category": "Halacha",
+      "question_type": "defined_group",
+      "difficulty": "easy",
+      "provenance": "ai_draft",
+      "answers": [
+        {
+          "text": "Kriyas Shema",
+          "tier": "surface",
+          "aliases": [
+            "קריאת שמע",
+            "ק״ש",
+            "Shema",
+            "שמע",
+            "Kriat Shema",
+            "Keriat Shema",
+            "Krias Shema",
+            "reciting Shema",
+            "reading Shema",
+            "saying Shema",
+            "Kriyat Shma"
+          ],
+          "note": "Rambam, Hilchos Kriyas Shema 1:1,2:8: the Torah requires Shema morning and evening; articulating the words counts even if one did not hear one's own voice.",
+          "note_he": "רמב״ם הלכות קריאת שמע א, א; ב, ח: מצוות התורה לקרוא שמע ערב ובוקר. הוצאת המילים בשפתיים מועילה גם אם לא השמיע לאוזנו."
+        },
+        {
+          "text": "Tefillah",
+          "tier": "surface",
+          "aliases": [
+            "תפילה",
+            "תפלה",
+            "prayer",
+            "praying",
+            "tefila",
+            "tefilah",
+            "Amidah",
+            "Shemoneh Esrei",
+            "עמידה",
+            "שמונה עשרה",
+            "davening",
+            "tefillas amidah",
+            "saying the Amidah",
+            "Tefillas HaAmidah"
+          ],
+          "note": "Rambam, Hilchos Tefillah 1:1-2,5:9: prayer is a positive mitzvah with spoken words. Rambam counts daily prayer as Torah-level; Ramban disputes that general daily Torah obligation.",
+          "note_he": "רמב״ם הלכות תפילה א, א-ב; ה, ט: תפילה היא מצוות עשה הנאמרת בשפתיים. הרמב״ם מונה חיוב יומי מן התורה, והרמב״ן חולק על החיוב היומי הכללי מן התורה."
+        },
+        {
+          "text": "Birchas HaMazon",
+          "tier": "surface",
+          "aliases": [
+            "ברכת המזון",
+            "ברכת מזון",
+            "benching",
+            "bentching",
+            "grace after meals",
+            "Birkat Hamazon",
+            "Birkas Hamazon",
+            "birkas hamozon",
+            "birchas hamozon",
+            "ברכה אחר הסעודה",
+            "saying grace after a meal"
+          ],
+          "note": "Devarim 8:10; Shulchan Aruch OC 185:2: the after-meal blessing is Torah-level when its conditions apply and must be articulated, not merely thought.",
+          "note_he": "דברים ח, י; שולחן ערוך או״ח קפה, ב: ברכת המזון היא מן התורה בתנאיה, ויש להוציאה בשפתיים ולא להסתפק בהרהור."
+        },
+        {
+          "text": "Talmud Torah",
+          "tier": "surface",
+          "aliases": [
+            "תלמוד תורה",
+            "לימוד תורה",
+            "Torah study",
+            "learning Torah",
+            "studying Torah",
+            "Talmud Toirah",
+            "limud Torah",
+            "reciting Torah",
+            "דברי תורה",
+            "לימוד",
+            "speaking words of Torah",
+            "Limud HaTorah"
+          ],
+          "note": "Shulchan Aruch HaRav, Hilchos Talmud Torah 2:12 distinguishes thinking from verbal learning. Torah study can be fulfilled through actual recitation; understanding and other study duties have further rules.",
+          "note_he": "שולחן ערוך הרב הלכות תלמוד תורה ב, יב מבדיל בין הרהור ללימוד בפה. אפשר לקיים תלמוד תורה באמירה ממש; להבנה ולחובות לימוד נוספות יש דינים משלהן."
+        },
+        {
+          "text": "Kiddush",
+          "tier": "surface",
+          "aliases": [
+            "קידוש",
+            "קדוש",
+            "kidush",
+            "sanctifying Shabbat",
+            "Shabbos kiddush",
+            "Shabbat kiddush",
+            "Kiddush Shabbos",
+            "קידוש היום",
+            "זכירת שבת",
+            "זכור את יום השבת",
+            "reciting Kiddush"
+          ],
+          "note": "Rambam, Hilchos Shabbos 29:1: remembering Shabbos through spoken sanctification is Torah-level. The wine and prescribed setting have additional rabbinic rules.",
+          "note_he": "רמב״ם הלכות שבת כט, א: זכירת שבת בדברי קידוש היא מן התורה. ליין ולמסגרת האמירה יש דינים נוספים מדרבנן."
+        },
+        {
+          "text": "Havdalah",
+          "tier": "familiar",
+          "aliases": [
+            "הבדלה",
+            "havdala",
+            "havdolo",
+            "separating Shabbat",
+            "Motzaei Shabbos havdalah",
+            "Havdalah BeMotzaei Shabbos",
+            "הבדלה במוצאי שבת",
+            "reciting Havdalah"
+          ],
+          "note": "Rambam, Hilchos Shabbos 29:1 includes spoken Havdalah in the Torah's Shabbos remembrance. Other authorities classify Havdalah as rabbinic; see Shulchan Aruch OC 296:8 and commentaries.",
+          "note_he": "רמב״ם הלכות שבת כט, א כולל הבדלה בדיבור בזכירת שבת מן התורה. לדעות אחרות חיובה מדרבנן; ראו שולחן ערוך או״ח רצו, ח ומפרשיו."
+        },
+        {
+          "text": "Sippur Yetzias Mitzrayim",
+          "tier": "surface",
+          "aliases": [
+            "סיפור יציאת מצרים",
+            "הגדה",
+            "הגדת פסח",
+            "telling the Exodus story",
+            "retelling the Exodus",
+            "Haggadah",
+            "Maggid",
+            "seder story",
+            "Sippur Yetziat Mitzrayim",
+            "Sipur Yetziat Mitsrayim",
+            "Sippur Yetzias Mitzraim",
+            "מגיד",
+            "סיפור יציאת מצריים",
+            "telling the Exodus story at the Seder"
+          ],
+          "note": "Rambam, Hilchos Chametz U'Matzah 7:1-2: recounting the Exodus on Seder night is a Torah mitzvah, even without a child present.",
+          "note_he": "רמב״ם הלכות חמץ ומצה ז, א-ב: סיפור יציאת מצרים בליל הסדר הוא מצווה מן התורה, גם כשאין בן נוכח."
+        },
+        {
+          "text": "Zechiras Yetzias Mitzrayim",
+          "tier": "familiar",
+          "aliases": [
+            "זכירת יציאת מצרים",
+            "הזכרת יציאת מצרים",
+            "daily Exodus remembrance",
+            "remembering the Exodus daily",
+            "mentioning the Exodus",
+            "Zechirat Yetziat Mitzrayim",
+            "Zekhirat Yetziat Mitzrayim",
+            "Zechiras Yetziyas Mitzrayim",
+            "הזכרת יציאת מצרים בכל יום",
+            "remembering the Exodus each day"
+          ],
+          "note": "Rambam, Hilchos Kriyas Shema 1:3 requires mentioning the Exodus by day and night. This daily verbal remembrance is distinct from the expanded Seder-night narrative.",
+          "note_he": "רמב״ם הלכות קריאת שמע א, ג מחייב להזכיר יציאת מצרים ביום ובלילה. זכירה יומית זו נבדלת מסיפור ליל הסדר המורחב."
+        },
+        {
+          "text": "Zechiras Amalek",
+          "tier": "familiar",
+          "aliases": [
+            "זכירת עמלק",
+            "זכור",
+            "פרשת זכור",
+            "remembering Amalek",
+            "Parshas Zachor",
+            "Parashat Zakhor",
+            "Zechirat Amalek",
+            "Zekhirat Amalek",
+            "Zachor",
+            "Zakhor",
+            "הזכרת מעשי עמלק",
+            "verbally remembering Amalek"
+          ],
+          "note": "Rambam, Hilchos Melachim 5:5: remember Amalek's deeds verbally. This is verbal remembrance, not the separate command to destroy Amalek.",
+          "note_he": "רמב״ם הלכות מלכים ה, ה: זכירת מעשי עמלק נעשית בפה. אין זו מצוות מחיית עמלק הנפרדת."
+        },
+        {
+          "text": "Vidui",
+          "tier": "familiar",
+          "aliases": [
+            "וידוי",
+            "וידוי תשובה",
+            "confession",
+            "confessing sins",
+            "verbal confession",
+            "viduy",
+            "viddui",
+            "vidui teshuvah",
+            "vidduy",
+            "וידוי יום כיפור",
+            "Yom Kippur confession",
+            "verbal confession of sins",
+            "Vidui Al HaChet"
+          ],
+          "note": "Rambam, Hilchos Teshuvah 1:1: one who repents must confess before God in words. Ordinary repentance and Yom Kippur confession share this general entry.",
+          "note_he": "רמב״ם הלכות תשובה א, א: השב מחטאו מתוודה לפני ה׳ בדברים. וידוי התשובה הכללי ווידוי יום כיפור מאוחדים כאן."
+        },
+        {
+          "text": "Vidui Maaser",
+          "tier": "uncommon",
+          "aliases": [
+            "וידוי מעשר",
+            "וידוי מעשרות",
+            "tithe declaration",
+            "tithe confession",
+            "confession of tithes",
+            "Viduy Maaser",
+            "Viddui Maaser",
+            "Vidui Maasrot",
+            "biarti hakodesh",
+            "ביעור מעשרות בדיבור",
+            "declaring that the tithes were distributed",
+            "Vidui HaMaaser"
+          ],
+          "note": "Rambam, Hilchos Maaser Sheni 11:1-4: the prescribed declaration after distributing the required gifts is a Torah mitzvah, recited at its appointed time.",
+          "note_he": "רמב״ם הלכות מעשר שני יא, א-ד: הווידוי לאחר נתינת המתנות הנדרשות הוא מצווה מן התורה הנאמרת בזמנה הקבוע."
+        },
+        {
+          "text": "Mikra Bikkurim",
+          "tier": "uncommon",
+          "aliases": [
+            "מקרא ביכורים",
+            "מקרא בכורים",
+            "וידוי ביכורים",
+            "firstfruits declaration",
+            "first fruits declaration",
+            "Bikkurim declaration",
+            "Mikra Bikurim",
+            "arami oved avi",
+            "ארמי אובד אבי",
+            "reciting the bikkurim passage"
+          ],
+          "note": "Rambam, Hilchos Bikkurim 3:10: reciting the Torah passage while bringing bikkurim is a positive mitzvah for those obligated to recite.",
+          "note_he": "רמב״ם הלכות ביכורים ג, י: קריאת הפרשה בעת הבאת ביכורים היא מצוות עשה למי שחייב במקרא."
+        },
+        {
+          "text": "Birchas Kohanim",
+          "tier": "surface",
+          "aliases": [
+            "ברכת כהנים",
+            "ברכת כוהנים",
+            "נשיאת כפיים",
+            "נשיאת כפים",
+            "priestly blessing",
+            "duchening",
+            "duchaning",
+            "Birkat Kohanim",
+            "Birkas Kohanim",
+            "Birchas Cohanim",
+            "nesias kapayim",
+            "nesiat kapayim",
+            "the kohanim blessing the people",
+            "Nesias HaKapayim"
+          ],
+          "note": "Rambam, Hilchos Tefillah 14:1; Bamidbar 6:23: kohanim verbally bless Israel with the prescribed blessing. This answer concerns the kohen's act, not just hearing it.",
+          "note_he": "רמב״ם הלכות תפילה יד, א; במדבר ו, כג: הכוהנים מברכים את ישראל בפסוקים שנקבעו. הזכאות היא למעשה הכוהן ולא לשמיעה בלבד."
+        },
+        {
+          "text": "Birchos HaTorah",
+          "tier": "familiar",
+          "aliases": [
+            "ברכות התורה",
+            "ברכת התורה",
+            "Torah blessings",
+            "blessings before Torah study",
+            "Birchot Hatorah",
+            "Birkot HaTorah",
+            "Birkas HaTorah",
+            "Birkat HaTorah",
+            "brachos hatorah"
+          ],
+          "note": "Shulchan Aruch OC 47:1,4 discusses blessings before Torah study and distinguishes thought from verbal study. Their Torah-level status is disputed among the authorities.",
+          "note_he": "שולחן ערוך או״ח מז, א וד דן בברכות התורה ומבדיל בין הרהור לדיבור. הפוסקים נחלקו אם חיוב הברכות מן התורה."
+        },
+        {
+          "text": "Birchos HaNehenin",
+          "tier": "familiar",
+          "aliases": [
+            "ברכות הנהנין",
+            "ברכת הנהנין",
+            "food blessings",
+            "blessings on food",
+            "blessings before eating",
+            "bracha rishona",
+            "bracha acharona",
+            "Birchot Hanehenin",
+            "Birkot HaNehenin",
+            "hamotzi",
+            "המוציא",
+            "בורא פרי העץ",
+            "שהכל",
+            "ברכה ראשונה",
+            "ברכה אחרונה",
+            "Borei Nefashos",
+            "בורא נפשות",
+            "saying a blessing before eating"
+          ],
+          "note": "Rambam, Hilchos Berachos 1:2: blessings over enjoyment and after ordinary foods are instituted by the Sages. Birchas HaMazon is separate; the status of me'ein shalosh is disputed.",
+          "note_he": "רמב״ם הלכות ברכות א, ב: חכמים תיקנו ברכות על ההנאה ולאחר מאכלים רגילים. ברכת המזון נמנית בנפרד; מעמד ברכה מעין שלוש שנוי במחלוקת."
+        },
+        {
+          "text": "Birchos HaMitzvos",
+          "tier": "uncommon",
+          "aliases": [
+            "ברכות המצוות",
+            "ברכת המצוות",
+            "mitzvah blessings",
+            "blessings before mitzvos",
+            "blessings on commandments",
+            "Birchot Hamitzvot",
+            "Birkot HaMitzvot",
+            "Birchos Hamitzvot",
+            "brachos hamitzvos",
+            "ברכת המצוה",
+            "ברכות המצוה",
+            "blessings before performing commandments"
+          ],
+          "note": "Rambam, Hilchos Berachos 1:3: the Sages instituted blessings before mitzvah performance. Individual before-mitzvah blessings share this entry rather than inflating the bank.",
+          "note_he": "רמב״ם הלכות ברכות א, ג: חכמים תיקנו לברך לפני עשיית מצוות. הברכות הפרטיות שלפני מצוות מאוחדות כאן ואינן מנפחות את מספר התשובות."
+        },
+        {
+          "text": "Birchos HaShachar",
+          "tier": "familiar",
+          "aliases": [
+            "ברכות השחר",
+            "morning blessings",
+            "Birchot Hashachar",
+            "Birkot HaShachar",
+            "brachos hashachar",
+            "Birchot Hashahar",
+            "reciting the morning blessings"
+          ],
+          "note": "Shulchan Aruch OC 46:1 lists the spoken morning blessings. These are rabbinic blessings of praise, not the Amidah or Birchos HaTorah.",
+          "note_he": "שולחן ערוך או״ח מו, א מונה את ברכות השחר. אלו ברכות שבח מדרבנן, ולא תפילת העמידה או ברכות התורה."
+        },
+        {
+          "text": "Birchas HaGomel",
+          "tier": "familiar",
+          "aliases": [
+            "ברכת הגומל",
+            "הגומל",
+            "thanksgiving blessing after danger",
+            "Hagomel",
+            "Birkat Hagomel",
+            "Birkas Hagomel",
+            "Gomel",
+            "הודאה לאחר הצלה",
+            "Hagomel blessing",
+            "blessing after surviving danger"
+          ],
+          "note": "Shulchan Aruch OC 219:1-2 requires the rabbinic thanksgiving blessing for the specified classes rescued from danger, under its conditions.",
+          "note_he": "שולחן ערוך או״ח ריט, א-ב מחייב ברכת הודאה מדרבנן לארבעה סוגי הניצולים מסכנה, בתנאים המפורטים שם."
+        },
+        {
+          "text": "Birchas HaLevanah",
+          "tier": "familiar",
+          "aliases": [
+            "ברכת הלבנה",
+            "קידוש לבנה",
+            "moon blessing",
+            "blessing the moon",
+            "Kiddush Levanah",
+            "Kiddush Levana",
+            "Birkat Halevanah",
+            "Birkas Halevana",
+            "Birchas Halevono",
+            "בירכת הלבנה",
+            "blessing the new moon"
+          ],
+          "note": "Shulchan Aruch OC 426:1 prescribes the rabbinic blessing upon the renewed moon. It is not the beis din's sanctification of the month.",
+          "note_he": "שולחן ערוך או״ח תכו, א קובע ברכה מדרבנן על הלבנה בחידושה. אין זו מצוות קידוש החודש של בית דין."
+        },
+        {
+          "text": "Mikra Megillah",
+          "tier": "surface",
+          "aliases": [
+            "מקרא מגילה",
+            "קריאת מגילה",
+            "מגילת אסתר",
+            "Megillah reading",
+            "reading the Megillah",
+            "reading Esther",
+            "Krias Megillah",
+            "Kriat Megillah",
+            "Mikra Megila",
+            "Megillah",
+            "מגילה",
+            "reading the Megillah on Purim"
+          ],
+          "note": "Shulchan Aruch OC 689:1: the Purim Megillah reading is obligatory. The reader fulfills it by recitation; listeners can fulfill it through hearing under the relevant rules.",
+          "note_he": "שולחן ערוך או״ח תרפט, א מחייב במקרא מגילה בפורים. הקורא מקיים באמירה, והשומעים יכולים לצאת בשמיעה בתנאיה."
+        },
+        {
+          "text": "Hallel",
+          "tier": "familiar",
+          "aliases": [
+            "הלל",
+            "קריאת הלל",
+            "reciting Hallel",
+            "saying Hallel",
+            "Hallel recitation",
+            "Krias Hallel",
+            "Kriat Hallel"
+          ],
+          "note": "Rambam, Hilchos Megillah VaChanukah 3:6 calls the prescribed full Hallel a rabbinic mitzvah. Its occasions and the status of partial Hallel have separate rules.",
+          "note_he": "רמב״ם הלכות מגילה וחנוכה ג, ו מגדיר הלל שלם בזמניו מצווה מדברי סופרים. לזמני האמירה ולהלל בדילוג יש דינים נפרדים."
+        },
+        {
+          "text": "Sefiras HaOmer",
+          "tier": "surface",
+          "aliases": [
+            "ספירת העומר",
+            "ספירה",
+            "counting the Omer",
+            "omer count",
+            "Sefirat HaOmer",
+            "Sefiras HoOmer",
+            "sefira",
+            "sefiroh",
+            "sefirah",
+            "verbally counting the Omer"
+          ],
+          "note": "Shulchan Aruch OC 489:1: count the Omer verbally. Whether today's count is Torah-level or rabbinic is disputed; thought alone does not constitute the count.",
+          "note_he": "שולחן ערוך או״ח תפט, א: סופרים את העומר בפה. נחלקו אם הספירה בזמן הזה מן התורה או מדרבנן; הרהור לבדו אינו ספירה."
+        },
+        {
+          "text": "Kriyas HaTorah",
+          "tier": "familiar",
+          "aliases": [
+            "קריאת התורה",
+            "Torah reading",
+            "public Torah reading",
+            "reading the Torah",
+            "Kriat HaTorah",
+            "Keriat Hatorah",
+            "Krias Hatorah",
+            "leining",
+            "layning",
+            "קריאה בתורה",
+            "reading from the Torah in public"
+          ],
+          "note": "Rambam, Hilchos Tefillah 12:1: public Torah reading is an instituted communal obligation. The baal korei's recitation qualifies; it is distinct from private Torah study.",
+          "note_he": "רמב״ם הלכות תפילה יב, א: קריאת התורה היא חובה ציבורית מתוקנת. קריאת בעל הקורא נכללת, והיא נבדלת מלימוד תורה פרטי."
+        },
+        {
+          "text": "Hakhel",
+          "tier": "uncommon",
+          "aliases": [
+            "הקהל",
+            "haqhel",
+            "hakheil",
+            "Hakhel reading",
+            "king's Hakhel reading",
+            "Kriyas Hakhel",
+            "קריאת הקהל",
+            "קריאת המלך בהקהל",
+            "the king reading Torah at Hakhel"
+          ],
+          "note": "Devarim 31:10-13; Rambam, Hilchos Chagigah 3:1,3: the king reads prescribed Torah passages to the assembled people at Hakhel.",
+          "note_he": "דברים לא, י-יג; רמב״ם הלכות חגיגה ג, א וג: המלך קורא פרשיות מן התורה לפני העם הנאסף במעמד הקהל."
+        },
+        {
+          "text": "Kriyas Chalitzah",
+          "tier": "uncommon",
+          "aliases": [
+            "קריאת חליצה",
+            "חליצה",
+            "chalitzah recitation",
+            "halitzah recitation",
+            "chalitzah",
+            "Kriat Chalitzah",
+            "Krias Chalitza",
+            "אמירת חליצה",
+            "מאן יבמי",
+            "reciting the chalitzah verses",
+            "Kriyas HaChalitzah"
+          ],
+          "note": "Rambam, Hilchos Yibum VaChalitzah 4:6-8: the Torah's chalitzah ceremony includes prescribed speech by the yevamah and yavam. Omission of the reading does not always invalidate the release.",
+          "note_he": "רמב״ם הלכות ייבום וחליצה ד, ו-ח: מצוות החליצה כוללת קריאה מפי היבמה והיבם. השמטת הקריאה אינה פוסלת תמיד את החליצה."
+        },
+        {
+          "text": "Hashbaas Sotah",
+          "tier": "obscure",
+          "aliases": [
+            "השבעת סוטה",
+            "סוטה",
+            "השקאת סוטה",
+            "sotah oath",
+            "Sotah adjuration",
+            "adjuring the sotah",
+            "Hashbaat Sotah",
+            "Hashba'as Sotah",
+            "אמירת אמן בסוטה",
+            "פרשת סוטה",
+            "sotah",
+            "the kohen's adjuration of the sotah"
+          ],
+          "note": "Rambam, Hilchos Sotah 3:7: the kohen recites the Torah's adjuration in a language she understands, and she answers amen twice. This is a component of the conditional sotah mitzvah.",
+          "note_he": "רמב״ם הלכות סוטה ג, ז: הכוהן משביע בלשון שהיא מבינה, והיא עונה אמן אמן. זהו רכיב של מצוות סוטה המותנית בנסיבותיה."
+        },
+        {
+          "text": "Divrei Mashuach Milchamah",
+          "tier": "pearl",
+          "aliases": [
+            "דברי משוח מלחמה",
+            "משוח מלחמה",
+            "דברי הכהן במלחמה",
+            "war priest's address",
+            "address of the anointed war priest",
+            "Mashuach Milchamah",
+            "Mashuach Milchama",
+            "Mashuah Milchamah",
+            "Kriyas Mashuach Milchamah",
+            "נאום משוח מלחמה",
+            "עידוד הלוחמים",
+            "the anointed priest speaking to the troops"
+          ],
+          "note": "Devarim 20:2-4; Rambam, Hilchos Melachim 7:1-3: the specially anointed kohen addresses the troops before battle. His prescribed spoken encouragement is part of this Torah mitzvah, not merely military advice.",
+          "note_he": "דברים כ, ב-ד; רמב״ם הלכות מלכים ז, א-ג: כוהן שנמשח במיוחד מדבר אל הלוחמים לפני הקרב. דברי העידוד שנקבעו הם חלק ממצוות התורה, ולא עצה צבאית בלבד."
+        },
+        {
+          "text": "Hochachas Chaver",
+          "tier": "uncommon",
+          "aliases": [
+            "תוכחה",
+            "הוכחה",
+            "הוכחת הזולת",
+            "הוכח תוכיח",
+            "rebuke",
+            "reproof",
+            "rebuking a fellow Jew",
+            "correcting a fellow Jew",
+            "Hocheach Tochiach",
+            "Hochacha",
+            "Tochachah",
+            "Tochacha",
+            "Hokheach Tokhiach",
+            "הוכחת חבר",
+            "gently correcting another Jew"
+          ],
+          "note": "Rambam, Hilchos Deos 6:7: someone who sees another sin must speak to the person privately and gently to correct the conduct. The many conditions governing rebuke remain material.",
+          "note_he": "רמב״ם הלכות דעות ו, ז: הרואה את חברו חוטא מוכיחו בינו לבין עצמו ובנחת. התנאים והסייגים הרבים של תוכחה הם חלק מהדין."
+        },
+        {
+          "text": "Nichum Aveilim",
+          "tier": "familiar",
+          "aliases": [
+            "ניחום אבלים",
+            "נחום אבלים",
+            "comforting mourners",
+            "consoling mourners",
+            "Nichum Avelim",
+            "nichum aveylim",
+            "ניחום אבל",
+            "condolences",
+            "speaking words of comfort to mourners",
+            "Nichum HaAveilim"
+          ],
+          "note": "Rambam, Hilchos Avel 14:1: comforting mourners is a rabbinic positive mitzvah also included in loving one's neighbor. Spoken comfort qualifies; Shulchan Aruch YD 376:1 says the mourner begins the conversation.",
+          "note_he": "רמב״ם הלכות אבל יד, א: ניחום אבלים הוא מצוות עשה מדבריהם ונכלל באהבת הרע. דברי נחמה נכללים; שולחן ערוך יו״ד שעו, א קובע שהאבל פותח בדיבור."
+        },
+        {
+          "text": "Hagadas Eidus",
+          "tier": "uncommon",
+          "aliases": [
+            "הגדת עדות",
+            "עדות",
+            "מתן עדות",
+            "testifying",
+            "giving testimony",
+            "oral testimony",
+            "bearing witness",
+            "Hagadat Edut",
+            "Eidus",
+            "Edut",
+            "להעיד בבית דין",
+            "giving testimony in court"
+          ],
+          "note": "Rambam, Hilchos Edus 1:1,3:4: giving required testimony before beis din is a Torah mitzvah; the general rule is testimony from the witness's mouth, not a written submission.",
+          "note_he": "רמב״ם הלכות עדות א, א; ג, ד: הגדת עדות הנדרשת בבית דין היא מצווה מן התורה. הכלל הוא מפיהם של העדים ולא מפי כתבם, בכפוף לדיני העדות."
+        },
+        {
+          "text": "Din Nedarim",
+          "tier": "uncommon",
+          "aliases": [
+            "דין נדרים",
+            "התרת נדרים",
+            "הפרת נדרים",
+            "Hataras Nedarim",
+            "Hatarat Nedarim",
+            "Hafaras Nedarim",
+            "Hafarat Nedarim",
+            "releasing vows",
+            "annulling vows",
+            "vow annulment",
+            "vow release",
+            "nullifying vows",
+            "a sage releasing a vow"
+          ],
+          "note": "Rambam, Sefer HaMitzvos, positive 95 counts the laws of vows. Spoken release by a sage (Shevuos 6:5) and annulment by a father/husband (Nedarim 13:7) are distinct conditional procedures grouped here, not a mitzvah to make vows.",
+          "note_he": "רמב״ם ספר המצוות עשה צה מונה דין נדרים. התרת חכם בדיבור (שבועות ו, ה) והפרת אב או בעל (נדרים יג, ז) הן הליכים מותנים נבדלים המאוחדים כאן; אין זו מצווה לנדור."
+        },
+        {
+          "text": "Zimun",
+          "tier": "familiar",
+          "aliases": [
+            "זימון",
+            "zimmun",
+            "bentching invitation",
+            "invitation to grace",
+            "inviting to bench",
+            "mezuman",
+            "מזומן",
+            "נברך",
+            "זימון לברכת המזון",
+            "inviting others to Birchas Hamazon"
+          ],
+          "note": "Shulchan Aruch OC 192:1 prescribes the spoken invitation and response before Birchas HaMazon when a zimun is required. It is a distinct rabbinic obligation.",
+          "note_he": "שולחן ערוך או״ח קצב, א קובע את הזימון והתשובה לפני ברכת המזון כשיש חיוב זימון. זו חובה נפרדת מדרבנן."
+        },
+        {
+          "text": "Kiddush HaChodesh",
+          "tier": "obscure",
+          "aliases": [
+            "קידוש החודש",
+            "קדוש החדש",
+            "sanctifying the month",
+            "sanctification of the new month",
+            "Kiddush HaHodesh",
+            "mekudash",
+            "מקודש",
+            "קביעת החודש בבית דין",
+            "the court declaring the month sanctified"
+          ],
+          "note": "Rambam, Hilchos Kiddush HaChodesh 2:8: the beis din's head says 'Mekudash' and the people respond. This applies to sanctification by the court, not Birchas HaLevanah or today's fixed calendar calculation.",
+          "note_he": "רמב״ם הלכות קידוש החודש ב, ח: ראש בית דין אומר מקודש והעם עונים. מדובר בקידוש על פי בית דין, לא בברכת הלבנה או בחישוב הלוח הקבוע כיום."
+        },
+        {
+          "text": "Birchas Chasanim",
+          "tier": "uncommon",
+          "aliases": [
+            "ברכת חתנים",
+            "שבע ברכות",
+            "wedding blessings",
+            "seven blessings",
+            "Sheva Brachos",
+            "Sheva Brachot",
+            "Sheva Berachot",
+            "Birkat Chatanim",
+            "Birkas Chasanim",
+            "Birchot Chatanim",
+            "ברכות נישואין",
+            "reciting the seven wedding blessings",
+            "Birchas HaChasanim"
+          ],
+          "note": "Rambam, Hilchos Ishus 10:3 prescribes the wedding blessings before marriage is completed. These are blessings of praise, distinct from the general before-mitzvah blessing entry.",
+          "note_he": "רמב״ם הלכות אישות י, ג קובע את ברכות החתנים לפני השלמת הנישואין. אלו ברכות שבח, ולא הברכה הכללית שלפני מצווה."
+        },
+        {
+          "text": "Birchas HaChamah",
+          "tier": "uncommon",
+          "aliases": [
+            "ברכת החמה",
+            "sun blessing",
+            "blessing the sun",
+            "Birkat Hachama",
+            "Birkas Hachamah",
+            "Birchas Hachama",
+            "Birkat HaChamah",
+            "ברכה על החמה בתקופתה",
+            "blessing the sun every twenty eight years"
+          ],
+          "note": "Shulchan Aruch OC 229:2 prescribes the rabbinic blessing upon seeing the sun at the appointed twenty-eight-year cycle. It is not said at every sunrise.",
+          "note_he": "שולחן ערוך או״ח רכט, ב קובע ברכה מדרבנן על ראיית החמה בתחילת מחזור בן עשרים ושמונה שנה. אין מברכים אותה בכל זריחה."
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "prompt": "Name a Rishon who authored a sefer on mussar.",
+      "prompt_he": "ציינו ראשון שחיבר ספר מוסר.",
+      "category": "Wildcard",
+      "question_type": "person_by_role",
+      "difficulty": "easy",
+      "provenance": "ai_draft",
+      "answers": [
+        {
+          "text": "Rabbeinu Bachya ibn Paquda",
+          "tier": "surface",
+          "aliases": [
+            "רבנו בחיי אבן פקודה",
+            "רבינו בחיי אבן פקודה",
+            "בחיי אבן פקודה",
+            "Bahya ibn Paquda",
+            "Bachya ibn Pakuda",
+            "Rabbeinu Bechaye ibn Pakuda",
+            "Bachya ben Yosef",
+            "Bahya ben Joseph ibn Paquda",
+            "רבינו בחיי בעל חובות הלבבות",
+            "Baal Chovos HaLevavos",
+            "בעל חובות הלבבות"
+          ],
+          "note": "Author of Chovos HaLevavos, originally in Judeo-Arabic; see its author's introduction and ten-gate structure. Distinguish him from Bachya ben Asher, author of Kad HaKemach.",
+          "note_he": "מחבר חובות הלבבות, שנכתב במקור בערבית יהודית; ראו הקדמת המחבר ומבנה עשרת השערים. הוא נבדל מרבנו בחיי בן אשר בעל כד הקמח."
+        },
+        {
+          "text": "Rabbeinu Yonah Gerondi",
+          "tier": "surface",
+          "aliases": [
+            "רבנו יונה",
+            "רבינו יונה",
+            "יונה גירונדי",
+            "Rabbeinu Yonah",
+            "Rabenu Yonah",
+            "Rabbeinu Yona",
+            "Jonah Gerondi",
+            "Yonah of Gerona",
+            "Yonah MiGerona",
+            "רבנו יונה גירונדי"
+          ],
+          "note": "Author of Shaarei Teshuvah, a systematic medieval work on repentance and ethical conduct; see its four gates.",
+          "note_he": "מחבר שערי תשובה, חיבור מסודר מימי הביניים על תשובה והנהגה מוסרית, המחולק לארבעה שערים."
+        },
+        {
+          "text": "Rambam",
+          "tier": "familiar",
+          "aliases": [
+            "רמבם",
+            "רמב״ם",
+            "הרמבם",
+            "Maimonides",
+            "Moses Maimonides",
+            "Rabbi Moshe ben Maimon",
+            "Moshe ben Maimon",
+            "משה בן מימון",
+            "רבי משה בן מימון"
+          ],
+          "note": "Shemonah Perakim, his eight-chapter introduction to Avos, is a separately titled ethical treatise on character, the soul and human perfection; see chapters 1-4.",
+          "note_he": "שמונה פרקים, הקדמתו בת שמונת הפרקים לאבות, הוא חיבור מוסרי בעל שם עצמאי על הנפש, המידות ושלמות האדם; ראו פרקים א-ד."
+        },
+        {
+          "text": "Ramban",
+          "tier": "familiar",
+          "aliases": [
+            "רמבן",
+            "רמב״ן",
+            "הרמבן",
+            "Nachmanides",
+            "Nahmanides",
+            "Rabbi Moshe ben Nachman",
+            "Moshe ben Nachman",
+            "משה בן נחמן",
+            "רבי משה בן נחמן"
+          ],
+          "note": "Iggeres HaRamban is the traditionally attributed, independently circulated ethical letter on humility and anger. This entry includes titled ethical epistles, not only book-length treatises.",
+          "note_he": "איגרת הרמב״ן היא איגרת מוסר המיוחסת לו במסורת, המופצת כחיבור עצמאי ועוסקת בענווה ובכעס. תחום השאלה כולל איגרות מוסר בעלות שם, ולא רק ספרים ארוכים."
+        },
+        {
+          "text": "Rabbi Yehudah HaChassid",
+          "tier": "familiar",
+          "aliases": [
+            "רבי יהודה החסיד",
+            "יהודה החסיד",
+            "Judah the Pious",
+            "Judah heHasid",
+            "Rabbi Yehuda Hachasid",
+            "Yehudah HeChasid",
+            "Yehuda HaHasid",
+            "Rabbi Judah HaHasid"
+          ],
+          "note": "Sefer Chassidim is principally associated with Rabbi Yehudah HaChassid and his school. Its medieval recensions are composite; this is not a claim that he alone wrote every passage.",
+          "note_he": "ספר חסידים מיוחס בעיקר לרבי יהודה החסיד ולבית מדרשו. נוסחיו מימי הביניים מורכבים משכבות, ואין כאן טענה שהוא לבדו כתב כל קטע."
+        },
+        {
+          "text": "Rabbi Elazar MiWorms",
+          "tier": "uncommon",
+          "aliases": [
+            "רבי אלעזר מוורמייזא",
+            "אלעזר מוורמייזא",
+            "רבי אלעזר מוורמס",
+            "Eleazar of Worms",
+            "Elazar of Worms",
+            "Elazar MiVermaiza",
+            "Elazar HaRokeach",
+            "Rokeach",
+            "הרוקח",
+            "בעל הרוקח"
+          ],
+          "note": "Author of Sefer HaRokeach. Its opening Hilchos Chassidus is a dedicated ethical section on piety, love and fear of God, qualifying as a separately titled part.",
+          "note_he": "מחבר ספר הרוקח. הלכות חסידות שבפתחו הן יחידה מוסרית מוגדרת על חסידות, אהבה ויראה, הנכללת כחלק בעל שם עצמאי."
+        },
+        {
+          "text": "Rabbi Yitzchak Aboav HaRishon",
+          "tier": "familiar",
+          "aliases": [
+            "רבי יצחק אבוהב הראשון",
+            "יצחק אבוהב",
+            "רבי יצחק אבוהב",
+            "Isaac Aboab",
+            "Isaac Aboab I",
+            "Yitzchak Aboav",
+            "Yitzhak Aboab",
+            "Rabbi Yitzchak Abohav",
+            "Yitzchak Abuhav",
+            "בעל מנורת המאור אבוהב"
+          ],
+          "note": "Author of the ethical Menoras HaMaor arranged in seven lamps. This is the earlier Yitzchak Aboav, not the fifteenth-century Castilian namesake; see its introduction.",
+          "note_he": "מחבר מנורת המאור המוסרית המחולקת לשבעה נרות. זהו יצחק אבוהב הראשון ולא בן שמו הקסטיליאני מן המאה החמש עשרה; ראו הקדמת הספר."
+        },
+        {
+          "text": "Rabbi Yisrael Alnaqua",
+          "tier": "obscure",
+          "aliases": [
+            "רבי ישראל אלנקאוה",
+            "ישראל אלנקאוה",
+            "רבי ישראל אלנקווה",
+            "Israel Alnaqua",
+            "Israel Al Nakawa",
+            "Yisrael Alnaqua",
+            "Yisrael Alnakawa",
+            "Israel Encaoua",
+            "ישראל אנקווה"
+          ],
+          "note": "Author of a distinct Menoras HaMaor, organized into twenty ethical chapters. Sefaria's Menorat HaMaor introduction distinguishes it from Aboav's same-titled work.",
+          "note_he": "מחבר מנורת המאור נפרדת המסודרת בעשרים פרקים מוסריים. הקדמת מנורת המאור בספריא מבדילה בינה לבין הספר בעל אותו שם מאת אבוהב."
+        },
+        {
+          "text": "Rabbeinu Bachya ben Asher",
+          "tier": "familiar",
+          "aliases": [
+            "רבנו בחיי בן אשר",
+            "רבינו בחיי בן אשר",
+            "בחיי בן אשר",
+            "Bahya ben Asher",
+            "Bachya ben Asher",
+            "Rabbeinu Bechaye ben Asher",
+            "Baal Kad HaKemach",
+            "בעל כד הקמח"
+          ],
+          "note": "Author of Kad HaKemach, an alphabetically arranged collection of ethical and religious discourses. He is not Bachya ibn Paquda, author of Chovos HaLevavos.",
+          "note_he": "מחבר כד הקמח, קובץ דרשות מוסר ודת הערוך לפי סדר האלף בית. הוא אינו בחיי אבן פקודה מחבר חובות הלבבות."
+        },
+        {
+          "text": "Rabbi Shlomo ibn Gabirol",
+          "tier": "uncommon",
+          "aliases": [
+            "רבי שלמה אבן גבירול",
+            "שלמה אבן גבירול",
+            "Solomon ibn Gabirol",
+            "Shlomo ibn Gabirol",
+            "Shlomo ben Yehudah ibn Gabirol",
+            "רשבג",
+            "רשב״ג",
+            "Ibn Gabirol",
+            "אבן גבירול"
+          ],
+          "note": "Author of Tikkun Middos HaNefesh, originally in Arabic, on the improvement of moral qualities. This attribution does not depend on the more disputed Mivchar HaPeninim attribution.",
+          "note_he": "מחבר תיקון מידות הנפש, שנכתב בערבית ועוסק בתיקון התכונות המוסריות. הזיהוי אינו מסתמך על הייחוס השנוי יותר במחלוקת של מבחר הפנינים."
+        },
+        {
+          "text": "Rabbi Avraham ben HaRambam",
+          "tier": "uncommon",
+          "aliases": [
+            "רבי אברהם בן הרמבם",
+            "רבי אברהם בן הרמב״ם",
+            "אברהם בן הרמבם",
+            "Abraham Maimonides",
+            "Abraham ben Maimonides",
+            "Avraham ben HaRambam",
+            "Rabbeinu Avraham ben HaRambam",
+            "ראבם",
+            "ראב״ם"
+          ],
+          "note": "Author of HaMaspik LeOvdei Hashem, originally in Judeo-Arabic. Its surviving spiritual-ethical section discusses virtues including humility, trust and solitude.",
+          "note_he": "מחבר המספיק לעובדי השם, שנכתב בערבית יהודית. החלק הרוחני והמוסרי ששרד עוסק בין השאר בענווה, בביטחון ובהתבודדות."
+        },
+        {
+          "text": "Rosh",
+          "tier": "familiar",
+          "aliases": [
+            "ראש",
+            "רא״ש",
+            "הראש",
+            "רבנו אשר",
+            "רבינו אשר",
+            "רבי אשר בן יחיאל",
+            "Asher ben Yechiel",
+            "Rabbeinu Asher",
+            "Rabbi Asher ben Yehiel",
+            "Asher ben Jehiel",
+            "Rabbeinu Asher ben Yechiel"
+          ],
+          "note": "Orchos Chayim LaRosh is the Rosh's ethical instruction to his sons, arranged for regular review; see Sefaria's introduction and the work's seven sections.",
+          "note_he": "אורחות חיים לרא״ש הוא חיבור הוראות מוסר לבניו המיועד לחזרה קבועה; ראו הקדמת ספריא ושבעת חלקי החיבור."
+        },
+        {
+          "text": "Rabbi Yitzchak ibn Sahula",
+          "tier": "obscure",
+          "aliases": [
+            "רבי יצחק אבן סהולה",
+            "יצחק אבן סהולה",
+            "Isaac ibn Sahula",
+            "Yitzchak ibn Sahula",
+            "Yitzhak ibn Sahula",
+            "Isaac ben Solomon ibn Sahula",
+            "Yitzchak ben Shlomo ibn Sahula"
+          ],
+          "note": "Author of Meshal HaKadmoni, an ethical work using animal fables and dialogue. See the work's introduction and its five sections on moral virtues.",
+          "note_he": "מחבר משל הקדמוני, חיבור מוסרי המשתמש במשלים על בעלי חיים ובדו־שיח. ראו הקדמת החיבור וחמשת חלקיו העוסקים במידות."
+        },
+        {
+          "text": "Rabbi Shem Tov ibn Falaquera",
+          "tier": "obscure",
+          "aliases": [
+            "רבי שם טוב אבן פלקירה",
+            "שם טוב אבן פלקירה",
+            "שם טוב אבן פלקירא",
+            "Shem Tov ibn Falaquera",
+            "Shem Tob ibn Falaquera",
+            "Shem Tov Falaquera",
+            "Shem Tov ben Yosef ibn Falaquera",
+            "Shem Tov ibn Palquera",
+            "Falaquera",
+            "פלקירה",
+            "אבן פלקירה"
+          ],
+          "note": "Author of Sefer HaMaalos, an ethical work on degrees of human perfection. See Stanford Encyclopedia of Philosophy, 'Shem Tov Ibn Falaquera,' discussion of his ethical trilogy.",
+          "note_he": "מחבר ספר המעלות, חיבור מוסרי על מדרגות שלמות האדם. ראו הערך Shem Tov Ibn Falaquera באנציקלופדיה לפילוסופיה של סטנפורד, בדיון בטרילוגיה המוסרית שלו."
+        },
+        {
+          "text": "Rabbi Shlomo Alami",
+          "tier": "obscure",
+          "aliases": [
+            "רבי שלמה אלעמי",
+            "שלמה אלעמי",
+            "שלמה עלאמי",
+            "Solomon Alami",
+            "Shlomo Alami",
+            "Solomon ben Lachmi",
+            "Shlomo Al Ami",
+            "Alami",
+            "אלעמי"
+          ],
+          "note": "Author of Iggeres Mussar, an ethical epistle addressed to a disciple in 1415. See Jewish Encyclopedia, 'Alami, Solomon'; it is an independently titled mussar work.",
+          "note_he": "מחבר איגרת מוסר, איגרת הדרכה מוסרית לתלמיד משנת 1415. ראו האנציקלופדיה היהודית, Alami, Solomon; זהו חיבור מוסר בעל שם עצמאי."
+        },
+        {
+          "text": "Rabbi Yedaiah HaPenini",
+          "tier": "obscure",
+          "aliases": [
+            "רבי ידעיה הפניני",
+            "ידעיה הפניני",
+            "ידעיה הבדרשי",
+            "Yedaiah Bedersi",
+            "Jedaiah Bedersi",
+            "Yedaya Hapenini",
+            "Yedaiah HaBedersi",
+            "Jedaiah ben Abraham Bedersi",
+            "Yedaiah ben Avraham Bedersi"
+          ],
+          "note": "Author of Bechinas Olam, a medieval ethical reflection on worldly instability and spiritual purpose; also authored the ethical Sefer HaPardes. See Jewish Encyclopedia, 'Bedersi, Jedaiah.'",
+          "note_he": "מחבר בחינת עולם, התבוננות מוסרית בחוסר היציבות שבעולם ובתכלית הרוחנית; חיבר גם את ספר הפרדס המוסרי. ראו האנציקלופדיה היהודית, Bedersi, Jedaiah."
+        },
+        {
+          "text": "Rabbi Avraham bar Chiya",
+          "tier": "pearl",
+          "aliases": [
+            "רבי אברהם בר חייא",
+            "אברהם בר חייא",
+            "אברהם בר חיא",
+            "Abraham bar Hiyya",
+            "Avraham bar Chiyya",
+            "Avraham bar Hiyya",
+            "Abraham bar Chiya",
+            "Avraham HaNasi",
+            "אברהם הנשיא"
+          ],
+          "note": "Author of Hegyon HaNefesh HaAtzuvah, an ethical-homiletical work on repentance, good and evil, not just mathematics. See Posen Library, 'Meditation of the Sad Soul,' and the work's introduction.",
+          "note_he": "מחבר הגיון הנפש העצובה, חיבור מוסרי ודרשני על תשובה, טוב ורע, ולא רק חיבורים מתמטיים. ראו ספריית פוזן, Meditation of the Sad Soul, והקדמת החיבור."
+        },
+        {
+          "text": "Baal Orchos Tzaddikim",
+          "tier": "uncommon",
+          "aliases": [
+            "בעל אורחות צדיקים",
+            "בעל ארחות צדיקים",
+            "מחבר אורחות צדיקים",
+            "מחבר ארחות צדיקים",
+            "Baal Orchot Tzadikim",
+            "Baal Orhot Tzaddikim",
+            "Baal Orchos Tzadikim",
+            "author of Orchot Tzadikim",
+            "anonymous author of Orchot Tzaddikim",
+            "HaMechaber Shel Orchos Tzaddikim"
+          ],
+          "note": "The anonymous medieval author of Orchos Tzaddikim, originally Sefer HaMiddos, is accepted by author-designation. Usually dated to the fourteenth/fifteenth century; no speculative personal attribution is asserted.",
+          "note_he": "המחבר האלמוני מימי הביניים של אורחות צדיקים, ששמו המקורי ספר המידות, מתקבל בכינויו. מקובל לתארכו למאה הארבע עשרה או החמש עשרה; אין כאן זיהוי אישי משוער."
+        },
+        {
+          "text": "Baal Sefer HaYashar HaMusari",
+          "tier": "obscure",
+          "aliases": [
+            "בעל ספר הישר המוסרי",
+            "מחבר ספר הישר המוסרי",
+            "Baal Sefer Hayashar",
+            "anonymous author of ethical Sefer HaYashar",
+            "author of ethical Sefer Hayashar",
+            "מחבר ספר הישר ספר המוסר"
+          ],
+          "note": "The anonymous medieval author of the ethical Sefer HaYashar qualifies by author-designation. Sefaria's introduction rejects a secure attribution to Rabbeinu Tam or Zerahiah; do not confuse the ethical, halachic and midrashic titles.",
+          "note_he": "המחבר האלמוני מימי הביניים של ספר הישר המוסרי מתקבל בכינויו. הקדמת ספריא אינה מקבלת ייחוס ודאי לרבנו תם או לזרחיה; יש להבחין בין ספרי המוסר, ההלכה והמדרש בשם זה."
+        }
+      ]
+    }
+  ]
+}

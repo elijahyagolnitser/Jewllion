@@ -1,0 +1,2024 @@
+{
+  "title": "Jewllion - Pack 09",
+  "description": "23 Cheshvan 5787",
+  "seconds": 35,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Name a human body part explicitly mentioned in Parshas Chayei Sarah (Genesis 23:1–25:18).",
+      "prompt_he": "ציינו איבר מאיברי גוף האדם המוזכר במפורש בפרשת חיי שרה (בראשית כג, א–כה, יח).",
+      "category": "Tanakh",
+      "question_type": "attribute_or_action",
+      "difficulty": "easy",
+      "provenance": "ai_draft",
+      "answers": [
+        {
+          "text": "Yad",
+          "tier": "surface",
+          "aliases": [
+            "יד",
+            "ידיים",
+            "ידים",
+            "ידיה",
+            "ידו",
+            "ידך",
+            "זרוע",
+            "זרועות",
+            "Hand",
+            "Hands",
+            "Arm",
+            "Arms",
+            "Wrist",
+            "Wrists",
+            "Yadayim",
+            "Yadaim",
+            "Yadim",
+            "Zeroa",
+            "Zroa"
+          ]
+        },
+        {
+          "text": "Ayin",
+          "tier": "surface",
+          "aliases": [
+            "עין",
+            "עיניים",
+            "עינים",
+            "עיניו",
+            "עיניה",
+            "לעיני",
+            "Eye",
+            "Eyes",
+            "Einayim",
+            "Eynayim",
+            "Ainayim",
+            "Eyin",
+            "Ein"
+          ]
+        },
+        {
+          "text": "Regel",
+          "tier": "surface",
+          "aliases": [
+            "רגל",
+            "רגליים",
+            "רגלים",
+            "רגליו",
+            "רגלי",
+            "Foot",
+            "Feet",
+            "Leg",
+            "Legs",
+            "Raglayim",
+            "Raglaiim",
+            "Regalim"
+          ]
+        },
+        {
+          "text": "Yerekh",
+          "tier": "familiar",
+          "aliases": [
+            "ירך",
+            "ירכי",
+            "ירכיים",
+            "ירכים",
+            "Thigh",
+            "Thighs",
+            "Hip",
+            "Loin",
+            "Yerech",
+            "Yarek",
+            "Yarekh",
+            "Yarech",
+            "Yirki",
+            "Yereikhi"
+          ]
+        },
+        {
+          "text": "Shekhem",
+          "tier": "familiar",
+          "aliases": [
+            "שכם",
+            "שכמה",
+            "כתף",
+            "כתפיים",
+            "Shoulder",
+            "Shoulders",
+            "Shechem",
+            "Shchem",
+            "Shkhem",
+            "Shikhmah",
+            "Shichmah",
+            "Katef",
+            "Ktefayim"
+          ]
+        },
+        {
+          "text": "Af",
+          "tier": "familiar",
+          "aliases": [
+            "אף",
+            "אפה",
+            "אפיים",
+            "אפים",
+            "חוטם",
+            "Nose",
+            "Nostril",
+            "Nostrils",
+            "Apayim",
+            "Appayim",
+            "Apah",
+            "Appah",
+            "Chotem"
+          ]
+        },
+        {
+          "text": "Lev",
+          "tier": "familiar",
+          "aliases": [
+            "לב",
+            "לבי",
+            "לבב",
+            "לבבות",
+            "Heart",
+            "Hearts",
+            "Levav",
+            "Leiv",
+            "Leivav",
+            "Libi",
+            "Libbi"
+          ]
+        },
+        {
+          "text": "Panim",
+          "tier": "uncommon",
+          "aliases": [
+            "פנים",
+            "פני",
+            "לפני",
+            "מלפני",
+            "Face",
+            "Faces",
+            "Countenance",
+            "Pnei",
+            "Penei",
+            "Ponim"
+          ]
+        },
+        {
+          "text": "Ozen",
+          "tier": "obscure",
+          "aliases": [
+            "אוזן",
+            "אזן",
+            "אוזניים",
+            "אזניים",
+            "אזנים",
+            "אוזנים",
+            "באזני",
+            "Ear",
+            "Ears",
+            "Oznayim",
+            "Oznaim",
+            "Aznayim",
+            "Aznaim",
+            "Beoznei",
+            "B'oznei"
+          ]
+        },
+        {
+          "text": "Peh",
+          "tier": "pearl",
+          "aliases": [
+            "פה",
+            "פיה",
+            "פיות",
+            "Mouth",
+            "Mouths",
+            "Lips",
+            "Pe",
+            "Piha",
+            "Pi"
+          ],
+          "note": "Mentioned once in Parshas Chayei Sarah (Genesis 24:57), when Rivkah's brother and mother say, \"Let us call the maiden and inquire at her mouth (ve-nish'alah et piha).\"",
+          "note_he": "נזכר פעם אחת בפרשת חיי שרה (בראשית כד, נז), בדברי לבן ואמה של רבקה: ״נִקְרָא לַנַּעֲרָ וְנִשְׁאֲלָה אֶת־פִּיהָ״."
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "prompt": "Name a person mentioned by name in the Haftarah of Parshas Chayei Sarah (1 Kings 1:1–31).",
+      "prompt_he": "ציינו אדם המוזכר בשמו בהפטרת פרשת חיי שרה (מלכים א א, א–לא).",
+      "category": "Tanakh",
+      "question_type": "attribute_or_action",
+      "difficulty": "easy",
+      "provenance": "ai_draft",
+      "answers": [
+        {
+          "text": "David",
+          "tier": "surface",
+          "aliases": [
+            "דוד",
+            "דוד המלך",
+            "המלך דוד",
+            "דויד",
+            "King David",
+            "David HaMelekh",
+            "David HaMelech",
+            "Hamelech David",
+            "Dovid",
+            "Dovid HaMelech"
+          ]
+        },
+        {
+          "text": "Shlomo",
+          "tier": "surface",
+          "aliases": [
+            "שלמה",
+            "שלמה המלך",
+            "המלך שלמה",
+            "Solomon",
+            "King Solomon",
+            "Shelomo",
+            "Shelomoh",
+            "Shlomoh",
+            "Shlomo HaMelekh",
+            "Shlomo HaMelech"
+          ]
+        },
+        {
+          "text": "Bat-Sheva",
+          "tier": "surface",
+          "aliases": [
+            "בת שבע",
+            "בתשבע",
+            "Bathsheba",
+            "Batsheva",
+            "Bat Sheva",
+            "Bas-Sheva",
+            "Bas Sheva",
+            "Bassheva",
+            "Bath-sheba"
+          ]
+        },
+        {
+          "text": "Adoniyahu",
+          "tier": "surface",
+          "aliases": [
+            "אדוניהו",
+            "אדניהו",
+            "אדוניה",
+            "אדניה",
+            "אדניה בן חגית",
+            "אדוניהו בן חגית",
+            "Adonijah",
+            "Adoniyah",
+            "Adoniya",
+            "Adoniyahu ben Chaggit",
+            "Adonijah son of Haggith"
+          ]
+        },
+        {
+          "text": "Natan",
+          "tier": "surface",
+          "aliases": [
+            "נתן",
+            "נתן הנביא",
+            "Nathan",
+            "Nathan the Prophet",
+            "Natan HaNavi",
+            "Nasan",
+            "Nosson",
+            "Nosson HaNavi",
+            "Nasan HaNavi"
+          ]
+        },
+        {
+          "text": "Avishag",
+          "tier": "familiar",
+          "aliases": [
+            "אבישג",
+            "אבישג השונמית",
+            "Abishag",
+            "Avishag HaShunamit",
+            "Avishag HaShunamis",
+            "Abishag the Shunammite",
+            "Abishag the Shunamite"
+          ]
+        },
+        {
+          "text": "Yo'av",
+          "tier": "familiar",
+          "aliases": [
+            "יואב",
+            "יואב בן צרויה",
+            "יאב",
+            "Joab",
+            "Yoav",
+            "Yoab",
+            "Yoav ben Tzeruyah",
+            "Yoav ben Tzruyah",
+            "Joab son of Zeruiah"
+          ]
+        },
+        {
+          "text": "Tzadok",
+          "tier": "familiar",
+          "aliases": [
+            "צדוק",
+            "צדוק הכהן",
+            "צדק הכהן",
+            "Zadok",
+            "Tsadok",
+            "Tzaddok",
+            "Tzadok HaKohen",
+            "Zadok the Priest"
+          ]
+        },
+        {
+          "text": "Evyatar",
+          "tier": "familiar",
+          "aliases": [
+            "אביתר",
+            "אביתר הכהן",
+            "Abiathar",
+            "Eviatar",
+            "Evyasar",
+            "Ebyatar",
+            "Evyatar HaKohen",
+            "Abiathar the Priest"
+          ]
+        },
+        {
+          "text": "Benayahu",
+          "tier": "familiar",
+          "aliases": [
+            "בניהו",
+            "בניהו בן יהוידע",
+            "בניה",
+            "Benaiah",
+            "Benayah",
+            "Benaya",
+            "Benayahu ben Yehoyada",
+            "Benaiah son of Jehoiada"
+          ]
+        },
+        {
+          "text": "Avshalom",
+          "tier": "uncommon",
+          "aliases": [
+            "אבשלום",
+            "אבשלם",
+            "Absalom",
+            "Abshalom",
+            "Avsholom"
+          ]
+        },
+        {
+          "text": "Chaggit",
+          "tier": "uncommon",
+          "aliases": [
+            "חגית",
+            "Haggith",
+            "Chagit",
+            "Hagit",
+            "Haggit",
+            "Chaggis",
+            "Chagis",
+            "Khaggit"
+          ]
+        },
+        {
+          "text": "Tzeruyah",
+          "tier": "uncommon",
+          "aliases": [
+            "צרויה",
+            "Zeruiah",
+            "Tzruyah",
+            "Tzeruya",
+            "Tzruya",
+            "Tseruyah",
+            "Tseruya",
+            "Zeruya"
+          ]
+        },
+        {
+          "text": "Yehoyada",
+          "tier": "uncommon",
+          "aliases": [
+            "יהוידע",
+            "Jehoiada",
+            "Yehoiada",
+            "Yeho'iada",
+            "Yehoyadah"
+          ]
+        },
+        {
+          "text": "Shim'i",
+          "tier": "obscure",
+          "aliases": [
+            "שמעי",
+            "שמעי בן גרא",
+            "Shimei",
+            "Shimi",
+            "Shim'i ben Gera",
+            "Shimei son of Gera"
+          ]
+        },
+        {
+          "text": "Re'i",
+          "tier": "pearl",
+          "aliases": [
+            "רעי",
+            "Rei",
+            "Re'i"
+          ],
+          "note": "Loyal supporter of King David mentioned only once in Tanakh (1 Kings 1:8), alongside Tzadok, Benayahu, Natan, and Shim'i, as refusing to join Adoniyahu's conspiracy.",
+          "note_he": "מנאמני דוד המלך הנזכר פעם יחידה בתנ״ך (מלכים א א, ח), לצד צדוק הכהן, בניהו, נתן הנביא ושמעי, שלא הצטרפו לקשר אדוניהו."
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "prompt": "Name a woman mentioned by name in Ketuvim (Writings), excluding Divrei HaYamim.",
+      "prompt_he": "ציינו אישה המוזכרת בשמה בכתובים, למעט דברי הימים.",
+      "category": "Tanakh",
+      "question_type": "attribute_or_action",
+      "difficulty": "easy",
+      "provenance": "ai_draft",
+      "answers": [
+        {
+          "text": "Ester",
+          "tier": "surface",
+          "aliases": [
+            "אסתר",
+            "אסתר המלכה",
+            "הדסה",
+            "Esther",
+            "Queen Esther",
+            "Ester HaMalkah",
+            "Esther HaMalkah",
+            "Hadasah",
+            "Hadassah",
+            "Hadassa"
+          ]
+        },
+        {
+          "text": "Rut",
+          "tier": "surface",
+          "aliases": [
+            "רות",
+            "רות המואביה",
+            "Ruth",
+            "Rus",
+            "Rut HaMo'aviyah",
+            "Ruth the Moabite",
+            "Ruth HaMoaviyah"
+          ]
+        },
+        {
+          "text": "Na'omi",
+          "tier": "surface",
+          "aliases": [
+            "נעמי",
+            "מרא",
+            "Naomi",
+            "No'omi",
+            "Noomi",
+            "Nomi",
+            "Mara",
+            "Marah"
+          ]
+        },
+        {
+          "text": "Vashti",
+          "tier": "surface",
+          "aliases": [
+            "ושתי",
+            "ושתי המלכה",
+            "המלכה ושתי",
+            "Queen Vashti",
+            "Vashti HaMalkah",
+            "Washti"
+          ]
+        },
+        {
+          "text": "Orpah",
+          "tier": "familiar",
+          "aliases": [
+            "ערפה",
+            "עורפה",
+            "Orpa",
+            "Orpha"
+          ]
+        },
+        {
+          "text": "Zeresh",
+          "tier": "familiar",
+          "aliases": [
+            "זרש",
+            "זרש אשת המן",
+            "Zeresh wife of Haman",
+            "Zeresh eshet Haman"
+          ]
+        },
+        {
+          "text": "Bat-Sheva",
+          "tier": "familiar",
+          "aliases": [
+            "בת שבע",
+            "בתשבע",
+            "Bathsheba",
+            "Batsheva",
+            "Bat Sheva",
+            "Bas-Sheva",
+            "Bas Sheva",
+            "Bassheva",
+            "Bath-sheba"
+          ]
+        },
+        {
+          "text": "Rachel",
+          "tier": "uncommon",
+          "aliases": [
+            "רחל",
+            "רחל אמנו",
+            "Rahel",
+            "Rochel",
+            "Rakhel",
+            "Rachel Imeinu"
+          ]
+        },
+        {
+          "text": "Le'ah",
+          "tier": "uncommon",
+          "aliases": [
+            "לאה",
+            "לאה אמנו",
+            "Leah",
+            "Lea",
+            "Leah Imeinu"
+          ]
+        },
+        {
+          "text": "Tamar",
+          "tier": "uncommon",
+          "aliases": [
+            "תמר",
+            "Thamar"
+          ]
+        },
+        {
+          "text": "Yemimah",
+          "tier": "uncommon",
+          "aliases": [
+            "ימימה",
+            "Jemimah",
+            "Jemima",
+            "Yemima"
+          ]
+        },
+        {
+          "text": "Ketzi'ah",
+          "tier": "obscure",
+          "aliases": [
+            "קציעה",
+            "Keziah",
+            "Kezia",
+            "Ketziah",
+            "Ketzia",
+            "Ketzi'a",
+            "Qetziah",
+            "Qetzi'ah",
+            "Ketsiah"
+          ]
+        },
+        {
+          "text": "Keren HaPukh",
+          "tier": "obscure",
+          "aliases": [
+            "קרן הפוך",
+            "Keren-happuch",
+            "Keren Happuch",
+            "Keren HaPuch",
+            "Keren-Hapuch",
+            "Keren Hapukh",
+            "Keren Hapuch",
+            "Qeren HaPukh"
+          ]
+        },
+        {
+          "text": "No'adyah",
+          "tier": "pearl",
+          "aliases": [
+            "נועדיה",
+            "נועדיה הנביאה",
+            "Noadiah",
+            "Noadyah",
+            "No'adiah",
+            "Noadia",
+            "Noadya",
+            "No'adyah HaNevi'ah",
+            "Noadyah HaNeviah",
+            "Noadiah the Prophetess"
+          ],
+          "note": "False prophetess mentioned in Nehemiah 6:14 alongside Tobiah and Sanballat as trying to intimidate Nehemiah during the rebuilding of Jerusalem's walls.",
+          "note_he": "נביאת שקר הנזכרת בנחמיה ו, יד לצד טוביה וסנבלט כמי שניסתה להפחיד את נחמיה ולהרפות את ידיו בבניין חומת ירושלים."
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "prompt": "Name a tractate of the Mishnah that has 4 or fewer chapters.",
+      "prompt_he": "ציינו מסכת במשנה שיש בה ארבעה פרקים או פחות.",
+      "category": "Mishnah",
+      "question_type": "sefer_by_collection_or_topic",
+      "difficulty": "easy",
+      "provenance": "ai_draft",
+      "answers": [
+        {
+          "text": "Rosh Hashanah",
+          "tier": "surface",
+          "aliases": [
+            "ראש השנה",
+            "מסכת ראש השנה",
+            "Rosh HaShanah",
+            "Rosh Hashana",
+            "Rosh HaShana",
+            "Masechet Rosh Hashanah",
+            "Maseches Rosh Hashanah"
+          ]
+        },
+        {
+          "text": "Megillah",
+          "tier": "surface",
+          "aliases": [
+            "מגילה",
+            "מסכת מגילה",
+            "Megilah",
+            "Megilla",
+            "Megila",
+            "Masechet Megillah",
+            "Maseches Megillah"
+          ]
+        },
+        {
+          "text": "Ta'anit",
+          "tier": "surface",
+          "aliases": [
+            "תענית",
+            "מסכת תענית",
+            "Taanit",
+            "Ta'anis",
+            "Taanis",
+            "Taanith",
+            "Masechet Ta'anit",
+            "Masechet Taanit",
+            "Maseches Taanis"
+          ]
+        },
+        {
+          "text": "Kiddushin",
+          "tier": "surface",
+          "aliases": [
+            "קידושין",
+            "קדושין",
+            "מסכת קידושין",
+            "Kidushin",
+            "Qiddushin",
+            "Masechet Kiddushin",
+            "Maseches Kiddushin"
+          ]
+        },
+        {
+          "text": "Makkot",
+          "tier": "familiar",
+          "aliases": [
+            "מכות",
+            "מסכת מכות",
+            "Makot",
+            "Makkos",
+            "Makos",
+            "Makkoth",
+            "Masechet Makkot",
+            "Maseches Makkos"
+          ]
+        },
+        {
+          "text": "Chagigah",
+          "tier": "familiar",
+          "aliases": [
+            "חגיגה",
+            "מסכת חגיגה",
+            "Hagigah",
+            "Chagiga",
+            "Hagiga",
+            "Khagigah",
+            "Masechet Chagigah",
+            "Maseches Chagigah"
+          ]
+        },
+        {
+          "text": "Mo'ed Katan",
+          "tier": "familiar",
+          "aliases": [
+            "מועד קטן",
+            "מסכת מועד קטן",
+            "Moed Katan",
+            "Moed Qatan",
+            "Mo'ed Qatan",
+            "Moed Kattan",
+            "Masechet Mo'ed Katan",
+            "Masechet Moed Katan",
+            "Maseches Moed Katan"
+          ]
+        },
+        {
+          "text": "Challah",
+          "tier": "familiar",
+          "aliases": [
+            "חלה",
+            "מסכת חלה",
+            "Chalah",
+            "Hallah",
+            "Halla",
+            "Challa",
+            "Khallah",
+            "Masechet Challah",
+            "Maseches Challah"
+          ]
+        },
+        {
+          "text": "Orlah",
+          "tier": "uncommon",
+          "aliases": [
+            "ערלה",
+            "עורלה",
+            "מסכת ערלה",
+            "Orla",
+            "Masechet Orlah",
+            "Maseches Orlah"
+          ]
+        },
+        {
+          "text": "Bikkurim",
+          "tier": "uncommon",
+          "aliases": [
+            "ביכורים",
+            "בכורים",
+            "מסכת ביכורים",
+            "Bikurim",
+            "Masechet Bikkurim",
+            "Maseches Bikkurim"
+          ]
+        },
+        {
+          "text": "Horayot",
+          "tier": "uncommon",
+          "aliases": [
+            "הוריות",
+            "מסכת הוריות",
+            "Horayos",
+            "Horayoth",
+            "Hora'ot",
+            "Masechet Horayot",
+            "Maseches Horayos"
+          ]
+        },
+        {
+          "text": "Yadayim",
+          "tier": "uncommon",
+          "aliases": [
+            "ידיים",
+            "ידים",
+            "מסכת ידיים",
+            "Yadaim",
+            "Masechet Yadayim",
+            "Maseches Yadayim"
+          ]
+        },
+        {
+          "text": "Tevul Yom",
+          "tier": "obscure",
+          "aliases": [
+            "טבול יום",
+            "מסכת טבול יום",
+            "Tvul Yom",
+            "T'vul Yom",
+            "Tebul Yom",
+            "Masechet Tevul Yom",
+            "Maseches Tevul Yom"
+          ]
+        },
+        {
+          "text": "Kinnim",
+          "tier": "obscure",
+          "aliases": [
+            "קינים",
+            "קנים",
+            "מסכת קינים",
+            "Kinim",
+            "Qinnim",
+            "Qinim",
+            "Masechet Kinnim",
+            "Maseches Kinnim"
+          ]
+        },
+        {
+          "text": "Uktzin",
+          "tier": "pearl",
+          "aliases": [
+            "עוקצין",
+            "עוקצים",
+            "מסכת עוקצין",
+            "Ukzin",
+            "Uktzim",
+            "Oktzin",
+            "Uqtzin",
+            "Masechet Uktzin",
+            "Maseches Uktzin"
+          ],
+          "note": "Three-chapter tractate at the very end of Seder Taharot and of the entire Mishnah, dealing with how stalks, peels, and kernels of plants transmit or receive ritual impurity.",
+          "note_he": "מסכת בת שלושה פרקים החותמת את סדר טהרות ואת שישה סדרי משנה כולם, והעוסקת בדיני טומאה וטהרה של עוקצי פירות, קליפותיהם וגרעיניהם."
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "prompt": "Name an Amora of Eretz Yisrael mentioned in the Babylonian Talmud.",
+      "prompt_he": "ציינו אמורא מאמוראי ארץ ישראל המוזכר בתלמוד הבבלי.",
+      "category": "Gemara",
+      "question_type": "person_by_role",
+      "difficulty": "easy",
+      "provenance": "ai_draft",
+      "answers": [
+        {
+          "text": "Rabbi Yochanan",
+          "tier": "surface",
+          "aliases": [
+            "רבי יוחנן",
+            "ר׳ יוחנן",
+            "רבי יוחנן בר נפחא",
+            "יוחנן",
+            "R Yochanan",
+            "R' Yochanan",
+            "Rabbi Yohanan",
+            "R Yohanan",
+            "Yochanan",
+            "Yohanan",
+            "Rabbi Yochanan bar Nappacha"
+          ]
+        },
+        {
+          "text": "Reish Lakish",
+          "tier": "surface",
+          "aliases": [
+            "ריש לקיש",
+            "רבי שמעון בן לקיש",
+            "ר׳ שמעון בן לקיש",
+            "שמעון בן לקיש",
+            "Resh Lakish",
+            "Reish Laqish",
+            "Resh Laqish",
+            "Rabbi Shimon ben Lakish",
+            "R Shimon ben Lakish",
+            "Shimon ben Lakish"
+          ]
+        },
+        {
+          "text": "Rabbi Elazar ben Pedat",
+          "tier": "surface",
+          "aliases": [
+            "רבי אלעזר בן פדת",
+            "רבי אלעזר",
+            "ר׳ אלעזר",
+            "ר׳ אלעזר בן פדת",
+            "אלעזר בן פדת",
+            "Rabbi Elazar",
+            "R Elazar",
+            "R' Elazar",
+            "Rabbi Eleazar",
+            "Rabbi Eleazar ben Pedat",
+            "Rabbi Elazar ben Pedas",
+            "Elazar ben Pedat"
+          ]
+        },
+        {
+          "text": "Rabbi Yehoshua ben Levi",
+          "tier": "surface",
+          "aliases": [
+            "רבי יהושע בן לוי",
+            "ר׳ יהושע בן לוי",
+            "ריב״ל",
+            "יהושע בן לוי",
+            "R Yehoshua ben Levi",
+            "R' Yehoshua ben Levi",
+            "Rabbi Joshua ben Levi",
+            "Yehoshua ben Levi",
+            "Joshua ben Levi",
+            "Rival"
+          ]
+        },
+        {
+          "text": "Rabbi Chanina bar Chama",
+          "tier": "familiar",
+          "aliases": [
+            "רבי חנינא בר חמא",
+            "רבי חנינא",
+            "ר׳ חנינא",
+            "ר׳ חנינא בר חמא",
+            "חנינא בר חמא",
+            "Rabbi Chanina",
+            "R Chanina",
+            "R' Chanina",
+            "Rabbi Hanina",
+            "Rabbi Hanina bar Hama",
+            "R Chanina bar Chama",
+            "Chanina bar Chama"
+          ]
+        },
+        {
+          "text": "Rabbi Yannai",
+          "tier": "familiar",
+          "aliases": [
+            "רבי ינאי",
+            "ר׳ ינאי",
+            "ינאי",
+            "R Yannai",
+            "R' Yannai",
+            "Rabbi Yanai",
+            "R Yanai",
+            "Yannai",
+            "Yanai"
+          ]
+        },
+        {
+          "text": "Rabbi Oshaya",
+          "tier": "familiar",
+          "aliases": [
+            "רבי אושעיא",
+            "רבי הושעיא",
+            "ר׳ אושעיא",
+            "ר׳ הושעיא",
+            "רבי אושעיא רבה",
+            "אושעיא",
+            "R Oshaya",
+            "R' Oshaya",
+            "Rabbi Hoshaya",
+            "R Hoshaya",
+            "Oshaya",
+            "Hoshaya",
+            "Rabbi Oshaya Rabbah"
+          ]
+        },
+        {
+          "text": "Rabbi Abbahu",
+          "tier": "familiar",
+          "aliases": [
+            "רבי אבהו",
+            "ר׳ אבהו",
+            "אבהו",
+            "R Abbahu",
+            "R' Abbahu",
+            "Rabbi Abahu",
+            "R Abahu",
+            "Abbahu",
+            "Abahu"
+          ]
+        },
+        {
+          "text": "Rabbi Ammi",
+          "tier": "familiar",
+          "aliases": [
+            "רבי אמי",
+            "ר׳ אמי",
+            "אמי",
+            "R Ammi",
+            "R' Ammi",
+            "Rabbi Ami",
+            "R Ami",
+            "R' Ami",
+            "Ammi",
+            "Ami"
+          ]
+        },
+        {
+          "text": "Rabbi Assi",
+          "tier": "familiar",
+          "aliases": [
+            "רבי אסי",
+            "ר׳ אסי",
+            "אסי",
+            "R Assi",
+            "R' Assi",
+            "Rabbi Asi",
+            "R Asi",
+            "R' Asi",
+            "Assi",
+            "Asi"
+          ]
+        },
+        {
+          "text": "Rabbi Chiyya bar Abba",
+          "tier": "familiar",
+          "aliases": [
+            "רבי חייא בר אבא",
+            "ר׳ חייא בר אבא",
+            "חייא בר אבא",
+            "R Chiyya bar Abba",
+            "R' Chiyya bar Abba",
+            "Rabbi Chiya bar Abba",
+            "R Chiya bar Abba",
+            "Rabbi Hiyya bar Abba",
+            "Chiyya bar Abba",
+            "Chiya bar Abba"
+          ]
+        },
+        {
+          "text": "Rabbi Zeira",
+          "tier": "familiar",
+          "aliases": [
+            "רבי זירא",
+            "ר׳ זירא",
+            "זירא",
+            "R Zeira",
+            "R' Zeira",
+            "Rabbi Zera",
+            "R Zera",
+            "R' Zera",
+            "Zeira",
+            "Zera"
+          ]
+        },
+        {
+          "text": "Rabbi Yirmiyah",
+          "tier": "familiar",
+          "aliases": [
+            "רבי ירמיה",
+            "ר׳ ירמיה",
+            "ירמיה",
+            "R Yirmiyah",
+            "R' Yirmiyah",
+            "Rabbi Yirmeyah",
+            "Rabbi Yirmiya",
+            "Rabbi Jeremiah",
+            "Yirmiyah",
+            "Yirmiya"
+          ]
+        },
+        {
+          "text": "Rabbi Shmuel bar Nachmani",
+          "tier": "uncommon",
+          "aliases": [
+            "רבי שמואל בר נחמני",
+            "ר׳ שמואל בר נחמני",
+            "שמואל בר נחמני",
+            "R Shmuel bar Nachmani",
+            "R' Shmuel bar Nachmani",
+            "Rabbi Samuel bar Nahmani",
+            "Rabbi Shmuel bar Nahmani",
+            "Shmuel bar Nachmani"
+          ]
+        },
+        {
+          "text": "Rabbi Yitzchak Nappacha",
+          "tier": "uncommon",
+          "aliases": [
+            "רבי יצחק נפחא",
+            "רבי יצחק",
+            "ר׳ יצחק",
+            "ר׳ יצחק נפחא",
+            "יצחק נפחא",
+            "Rabbi Yitzchak",
+            "R Yitzchak",
+            "R' Yitzchak",
+            "Rabbi Isaac Nappaha",
+            "Rabbi Yitzchak Nafcha",
+            "Yitzchak Nappacha",
+            "Yitzchak Nafcha"
+          ]
+        },
+        {
+          "text": "Rabbi Simlai",
+          "tier": "uncommon",
+          "aliases": [
+            "רבי שמלאי",
+            "ר׳ שמלאי",
+            "שמלאי",
+            "R Simlai",
+            "R' Simlai",
+            "Simlai"
+          ]
+        },
+        {
+          "text": "Rabbi Levi",
+          "tier": "uncommon",
+          "aliases": [
+            "רבי לוי",
+            "ר׳ לוי",
+            "R Levi",
+            "R' Levi"
+          ]
+        },
+        {
+          "text": "Rabbi Yosi bar Chanina",
+          "tier": "uncommon",
+          "aliases": [
+            "רבי יוסי בר חנינא",
+            "רבי יוסי ברבי חנינא",
+            "ר׳ יוסי בר חנינא",
+            "ר׳ יוסי ברבי חנינא",
+            "יוסי בר חנינא",
+            "R Yosi bar Chanina",
+            "R' Yosi bar Chanina",
+            "Rabbi Yosi barbi Chanina",
+            "Rabbi Jose bar Hanina",
+            "Yosi bar Chanina"
+          ]
+        },
+        {
+          "text": "Rabbi Chama bar Chanina",
+          "tier": "uncommon",
+          "aliases": [
+            "רבי חמא בר חנינא",
+            "רבי חמא ברבי חנינא",
+            "ר׳ חמא בר חנינא",
+            "ר׳ חמא ברבי חנינא",
+            "חמא בר חנינא",
+            "R Chama bar Chanina",
+            "R' Chama bar Chanina",
+            "Rabbi Chama barbi Chanina",
+            "Rabbi Hama bar Hanina",
+            "Chama bar Chanina"
+          ]
+        },
+        {
+          "text": "Rabbi Acha bar Chanina",
+          "tier": "uncommon",
+          "aliases": [
+            "רבי אחא בר חנינא",
+            "רבי אחא ברבי חנינא",
+            "ר׳ אחא בר חנינא",
+            "ר׳ אחא ברבי חנינא",
+            "אחא בר חנינא",
+            "R Acha bar Chanina",
+            "R' Acha bar Chanina",
+            "Rabbi Acha barbi Chanina",
+            "Rabbi Aha bar Hanina",
+            "Acha bar Chanina"
+          ]
+        },
+        {
+          "text": "Rabbi Shimon ben Pazzi",
+          "tier": "obscure",
+          "aliases": [
+            "רבי שמעון בן פזי",
+            "ר׳ שמעון בן פזי",
+            "שמעון בן פזי",
+            "R Shimon ben Pazzi",
+            "R' Shimon ben Pazzi",
+            "Rabbi Shimon ben Pazi",
+            "Rabbi Simeon ben Pazzi",
+            "Shimon ben Pazzi",
+            "Shimon ben Pazi"
+          ]
+        },
+        {
+          "text": "Rabbi Chanina bar Pappa",
+          "tier": "obscure",
+          "aliases": [
+            "רבי חנינא בר פפא",
+            "ר׳ חנינא בר פפא",
+            "חנינא בר פפא",
+            "R Chanina bar Pappa",
+            "R' Chanina bar Pappa",
+            "Rabbi Chanina bar Papa",
+            "Rabbi Hanina bar Papa",
+            "Chanina bar Pappa",
+            "Chanina bar Papa"
+          ]
+        },
+        {
+          "text": "Rabbi Aleksandri",
+          "tier": "obscure",
+          "aliases": [
+            "רבי אלכסנדרי",
+            "ר׳ אלכסנדרי",
+            "אלכסנדרי",
+            "Rabbi Alexandri",
+            "R Alexandri",
+            "R' Alexandri",
+            "R Aleksandri",
+            "Alexandri",
+            "Aleksandri"
+          ]
+        },
+        {
+          "text": "Rabbi Ila'a",
+          "tier": "obscure",
+          "aliases": [
+            "רבי אילעא",
+            "ר׳ אילעא",
+            "רבי אלעא",
+            "אילעא",
+            "R Ila'a",
+            "R' Ila'a",
+            "Rabbi Ilaa",
+            "Rabbi Ela",
+            "Ila'a",
+            "Ilaa"
+          ]
+        },
+        {
+          "text": "Rabbi Ya'akov bar Idi",
+          "tier": "obscure",
+          "aliases": [
+            "רבי יעקב בר אידי",
+            "ר׳ יעקב בר אידי",
+            "יעקב בר אידי",
+            "Rabbi Yaakov bar Idi",
+            "R Yaakov bar Idi",
+            "R' Yaakov bar Idi",
+            "Rabbi Jacob bar Idi",
+            "Yaakov bar Idi",
+            "Ya'akov bar Idi"
+          ]
+        },
+        {
+          "text": "Rabbi Chelbo",
+          "tier": "obscure",
+          "aliases": [
+            "רבי חלבו",
+            "ר׳ חלבו",
+            "חלבו",
+            "R Chelbo",
+            "R' Chelbo",
+            "Rabbi Helbo",
+            "R Helbo",
+            "Chelbo",
+            "Helbo"
+          ]
+        },
+        {
+          "text": "Rabbi Berekhiah",
+          "tier": "obscure",
+          "aliases": [
+            "רבי ברכיה",
+            "ר׳ ברכיה",
+            "ברכיה",
+            "Rabbi Berechiah",
+            "R Berechiah",
+            "R' Berechiah",
+            "Rabbi Berechyah",
+            "Rabbi Berekhyah",
+            "Berekhiah",
+            "Berechiah"
+          ]
+        },
+        {
+          "text": "Rabbi Yonah",
+          "tier": "obscure",
+          "aliases": [
+            "רבי יונה",
+            "ר׳ יונה",
+            "R Yonah",
+            "R' Yonah",
+            "Rabbi Yona",
+            "R Yona",
+            "Rabbi Jonah"
+          ]
+        },
+        {
+          "text": "Rabbi Mani",
+          "tier": "obscure",
+          "aliases": [
+            "רבי מני",
+            "ר׳ מני",
+            "מני",
+            "R Mani",
+            "R' Mani",
+            "Rabbi Manni",
+            "Mani"
+          ]
+        },
+        {
+          "text": "Rabbi Zerika",
+          "tier": "obscure",
+          "aliases": [
+            "רבי זריקא",
+            "ר׳ זריקא",
+            "זריקא",
+            "R Zerika",
+            "R' Zerika",
+            "Rabbi Zeriqa",
+            "Zerika",
+            "Zeriqa"
+          ]
+        },
+        {
+          "text": "Rabbi Pedat",
+          "tier": "obscure",
+          "aliases": [
+            "רבי פדת",
+            "ר׳ פדת",
+            "פדת",
+            "R Pedat",
+            "R' Pedat",
+            "Rabbi Pedas",
+            "Pedat",
+            "Pedas"
+          ]
+        },
+        {
+          "text": "Rabbi Tanchum bar Chanilai",
+          "tier": "obscure",
+          "aliases": [
+            "רבי תנחום בר חנילאי",
+            "ר׳ תנחום בר חנילאי",
+            "תנחום בר חנילאי",
+            "R Tanchum bar Chanilai",
+            "R' Tanchum bar Chanilai",
+            "Rabbi Tanhum bar Hanilai",
+            "Tanchum bar Chanilai"
+          ]
+        },
+        {
+          "text": "Rabbi Binyamin bar Yefet",
+          "tier": "pearl",
+          "aliases": [
+            "רבי בנימין בר יפת",
+            "ר׳ בנימין בר יפת",
+            "בנימין בר יפת",
+            "R Binyamin bar Yefet",
+            "R' Binyamin bar Yefet",
+            "Rabbi Benjamin bar Japheth",
+            "Rabbi Binyamin bar Yefes",
+            "Binyamin bar Yefet"
+          ],
+          "note": "Third-generation Eretz Yisrael Amora and student of Rabbi Yochanan in Tiberias, contrasted in Berakhot 38b with his fellow student Rabbi Chiyya bar Abba regarding the precision of his transmissions.",
+          "note_he": "אמורא ארץ־ישראלי מן הדור השלישי ותלמידו של רבי יוחנן בטבריה, הנזכר בברכות לח ע״ב בהשוואה לחברו רבי חייא בר אבא בדיוק שמועותיו מפי רבם."
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "prompt": "Name a mitzvah or halachic practice stated in the Torah or by Chazal to reward the one who fulfills it with long life.",
+      "prompt_he": "ציינו מצווה או הנהגה הלכתית שנאמר עליה בתורה או בדברי חז״ל ששכרה הוא אריכות ימים.",
+      "category": "Halacha",
+      "question_type": "ritual_item_or_practice",
+      "difficulty": "easy",
+      "provenance": "ai_draft",
+      "answers": [
+        {
+          "text": "Kibbud Av Va'Em",
+          "tier": "surface",
+          "aliases": [
+            "כיבוד אב ואם",
+            "כבוד אב ואם",
+            "כיבוד הורים",
+            "כבד את אביך ואת אמך",
+            "Honoring parents",
+            "Honoring father and mother",
+            "Honor your father and mother",
+            "Kibbud Av VaEm",
+            "Kibud Av Vaem",
+            "Kibud Av Va'em",
+            "Kibbud Horim",
+            "Kabed et avicha ve'et imecha"
+          ]
+        },
+        {
+          "text": "Shiluach HaKan",
+          "tier": "surface",
+          "aliases": [
+            "שילוח הקן",
+            "שלוח הקן",
+            "Sending away the mother bird",
+            "Shooing the mother bird",
+            "Mother bird",
+            "Shiluach HaKen",
+            "Shiluah HaKan"
+          ]
+        },
+        {
+          "text": "Talmud Torah",
+          "tier": "surface",
+          "aliases": [
+            "תלמוד תורה",
+            "לימוד תורה",
+            "ידיעת התורה",
+            "ולמדתם אותם את בניכם",
+            "Torah study",
+            "Studying Torah",
+            "Learning Torah",
+            "Teaching Torah",
+            "Teaching Torah to one's children",
+            "Limmud Torah",
+            "Limud Torah"
+          ]
+        },
+        {
+          "text": "Mezuzah",
+          "tier": "familiar",
+          "aliases": [
+            "מזוזה",
+            "מצוות מזוזה",
+            "קביעת מזוזה",
+            "Mezuza",
+            "Affixing a mezuzah",
+            "Checking mezuzot",
+            "Mitzvat Mezuzah",
+            "Kvi'at Mezuzah"
+          ]
+        },
+        {
+          "text": "Tefillin",
+          "tier": "familiar",
+          "aliases": [
+            "תפילין",
+            "הנחת תפילין",
+            "מצוות תפילין",
+            "Tefilin",
+            "Tephillin",
+            "Phylacteries",
+            "Wearing tefillin",
+            "Putting on tefillin",
+            "Hanachat Tefillin"
+          ]
+        },
+        {
+          "text": "Mishkalot u-Middot",
+          "tier": "familiar",
+          "aliases": [
+            "משקלות ומידות",
+            "אבן שלמה וצדק",
+            "איפה שלמה וצדק",
+            "יושר במשקלות ובמידות",
+            "מידות ומשקלות",
+            "Honest weights and measures",
+            "Just weights and measures",
+            "Honest weights",
+            "Accurate weights and measures",
+            "Mishkalot uMiddot",
+            "Middot uMishkalot",
+            "Even Shelemah VaTzedek",
+            "Even Shleimah"
+          ]
+        },
+        {
+          "text": "Tzedakah",
+          "tier": "familiar",
+          "aliases": [
+            "צדקה",
+            "מצוות צדקה",
+            "וצדקה תציל ממות",
+            "Charity",
+            "Giving charity",
+            "Giving tzedakah",
+            "Tzedaka",
+            "Tsedakah",
+            "Tzdaqa"
+          ]
+        },
+        {
+          "text": "Kri'at Shema",
+          "tier": "uncommon",
+          "aliases": [
+            "קריאת שמע",
+            "המאריך באחד",
+            "אחד של שמע",
+            "שמע ישראל",
+            "Reciting Shema",
+            "Shema",
+            "Lengthening Echad",
+            "Lengthening Echad in Shema",
+            "Prolonging Echad",
+            "Kriat Shema",
+            "Krias Shema",
+            "HaMa'arikh BeEchad",
+            "Ma'arikh BeEchad"
+          ]
+        },
+        {
+          "text": "Aniyat Amen",
+          "tier": "uncommon",
+          "aliases": [
+            "עניית אמן",
+            "אמן",
+            "המאריך באמן",
+            "Answering Amen",
+            "Amen",
+            "Lengthening Amen",
+            "Prolonging Amen",
+            "Aniyas Amen",
+            "HaMa'arikh BeAmen",
+            "Ma'arikh BeAmen"
+          ]
+        },
+        {
+          "text": "Ha'arakhah bi-Tefillah",
+          "tier": "uncommon",
+          "aliases": [
+            "המאריך בתפילתו",
+            "הארכה בתפילה",
+            "תפילה",
+            "Lengthening prayer",
+            "Praying at length",
+            "Prolonging prayer",
+            "Prayer",
+            "Ha'arakhah BiTfillah",
+            "HaMa'arikh BiTefillato",
+            "Ma'arikh BiTefillato",
+            "Tefillah"
+          ]
+        },
+        {
+          "text": "Hashkamat Beit HaKnesset",
+          "tier": "uncommon",
+          "aliases": [
+            "השכמת בית הכנסת",
+            "השכמה והערבה לבית הכנסת",
+            "בית הכנסת",
+            "השכמה לבית המדרש",
+            "Coming early and staying late at the synagogue",
+            "Attending synagogue early and late",
+            "Going early to the Beit Midrash",
+            "Hashkamat Beit HaKeneset",
+            "Hashkamas Beis HaKnesses"
+          ]
+        },
+        {
+          "text": "Kiddush HaYom",
+          "tier": "uncommon",
+          "aliases": [
+            "קידוש היום",
+            "קידוש",
+            "קידוש על היין",
+            "Kiddush",
+            "Sanctifying Shabbat",
+            "Reciting Kiddush",
+            "Kiddush on Shabbat",
+            "Kidush",
+            "Kiddush al HaYayin"
+          ]
+        },
+        {
+          "text": "Birkat Kohanim",
+          "tier": "obscure",
+          "aliases": [
+            "ברכת כהנים",
+            "נשיאת כפיים",
+            "נשיאת כפים",
+            "Priestly Blessing",
+            "Duchening",
+            "Nesiat Kapayim",
+            "Nesi'at Kapayim",
+            "Birkas Kohanim"
+          ]
+        },
+        {
+          "text": "Matnot Kehunah",
+          "tier": "obscure",
+          "aliases": [
+            "מתנות כהונה",
+            "הזרוע והלחיים והקיבה",
+            "זרוע לחיים וקיבה",
+            "Priestly gifts",
+            "Giving the priestly gifts",
+            "Matnot HaKehunah",
+            "HaZeroa VeHaLechayayim VeHaKeivah",
+            "Zeroa Lechayayim VeKeivah",
+            "Matnos Kehunah"
+          ]
+        },
+        {
+          "text": "Ma'avir al Middotav",
+          "tier": "obscure",
+          "aliases": [
+            "מעביר על מידותיו",
+            "מחילה",
+            "וותרן בממונו",
+            "לא עמדתי על מידותי",
+            "Forgiving others",
+            "Overlooking slights",
+            "Forgoing retaliation",
+            "Not insisting on one's rights",
+            "Maavir al Middotav",
+            "Ma'avir al Midosav",
+            "Mechilah"
+          ]
+        },
+        {
+          "text": "Ha'arakhah al Shulchano",
+          "tier": "obscure",
+          "aliases": [
+            "המאריך על שולחנו",
+            "הארכה על השולחן",
+            "הכנסת אורחים",
+            "Lingering at one's table",
+            "Tarrying at the table for poor guests",
+            "Hospitality at one's table",
+            "HaMa'arikh al Shulchano",
+            "Ma'arikh al Shulchano",
+            "Hachnasat Orchim"
+          ]
+        },
+        {
+          "text": "Tzitzit",
+          "tier": "familiar",
+          "aliases": [
+            "ציצית",
+            "מצוות ציצית",
+            "טלית",
+            "הטלת ציצית",
+            "Tzitzis",
+            "Tsitsit",
+            "Tallit",
+            "Tallis",
+            "Ritual fringes",
+            "Wearing tzitzit",
+            "Mitzvat Tzitzit"
+          ]
+        },
+        {
+          "text": "Shnayim Mikra ve-Echad Targum",
+          "tier": "uncommon",
+          "aliases": [
+            "שניים מקרא ואחד תרגום",
+            "שנים מקרא ואחד תרגום",
+            "המשלים פרשיותיו עם הציבור",
+            "המשלים פרשיותיו עם הצבור",
+            "קריאת הפרשה עם הציבור",
+            "Shnayim Mikra VeEchad Targum",
+            "Shnayim Mikra",
+            "Shnaim Mikra",
+            "Completing the parashah with the congregation",
+            "Completing the weekly Torah portion with the congregation",
+            "Reading the parashah twice and Targum once",
+            "HaMashlim Parshiyotav Im HaTzibbur"
+          ]
+        },
+        {
+          "text": "Yishuv Eretz Yisrael",
+          "tier": "uncommon",
+          "aliases": [
+            "יישוב ארץ ישראל",
+            "ישוב ארץ ישראל",
+            "ישיבת ארץ ישראל",
+            "יישוב הארץ",
+            "מגורים בארץ ישראל",
+            "ארץ ישראל",
+            "Living in Eretz Yisrael",
+            "Dwelling in the Land of Israel",
+            "Living in the Land of Israel",
+            "Settling the Land of Israel",
+            "Yishuv Eretz Yisroel",
+            "Yeshivat Eretz Yisrael",
+            "Yishuv Ha'Aretz",
+            "Yishuv HaAretz",
+            "Yeshivat HaAretz"
+          ]
+        },
+        {
+          "text": "Kimah Mipnei Seivah",
+          "tier": "uncommon",
+          "aliases": [
+            "קימה מפני שיבה",
+            "מפני שיבה תקום",
+            "הדרת פני זקן",
+            "מורא רבך",
+            "מורא רבו",
+            "כיבוד תלמידי חכמים",
+            "כיבוד זקנים",
+            "קימה מפני תלמיד חכם",
+            "Standing before an elder",
+            "Standing before a Torah scholar",
+            "Honoring elders",
+            "Honoring Torah scholars",
+            "Rising before the elderly",
+            "Mipnei Seivah Takum",
+            "Kibbud Talmidei Chakhamim",
+            "Kibbud Zekenim",
+            "Mora Rabbo"
+          ]
+        },
+        {
+          "text": "Machzikei Torah",
+          "tier": "obscure",
+          "aliases": [
+            "מחזיקי תורה",
+            "החזקת תורה",
+            "המהנה תלמידי חכמים מנכסיו",
+            "המשיא בתו לתלמיד חכם",
+            "העושה פרקמטיא לתלמידי חכמים",
+            "ולדבקה בו",
+            "Supporting Torah scholars",
+            "Benefiting Torah scholars from one's property",
+            "Marrying one's daughter to a Torah scholar",
+            "Doing business for Torah scholars",
+            "Hachzakat Torah",
+            "HaMehaneh Talmidei Chakhamim MiNekhasav",
+            "HaMasi Bito LeTalmid Chakham"
+          ]
+        },
+        {
+          "text": "Kibbud Kohen",
+          "tier": "obscure",
+          "aliases": [
+            "כיבוד כהן",
+            "כבוד כהן",
+            "וקדשתו",
+            "הקדמת כהן לברכת המזון",
+            "לא ברכתי לפני כהן",
+            "ברכת המזון לכהן",
+            "Honoring a Kohen",
+            "Giving a Kohen the honor of leading Birkat HaMazon",
+            "Letting a Kohen lead Grace after Meals",
+            "Not reciting Birkat HaMazon before a Kohen",
+            "VeKiddashto",
+            "V'kidashto",
+            "Hakdamat Kohen"
+          ]
+        },
+        {
+          "text": "Kabalat Yissurin be-Ahavah",
+          "tier": "obscure",
+          "aliases": [
+            "קבלת ייסורים באהבה",
+            "קבלת יסורים באהבה",
+            "ייסורים של אהבה",
+            "יסורים של אהבה",
+            "המקבל ייסורים באהבה",
+            "Accepting suffering with love",
+            "Accepting afflictions with love",
+            "Yissurin shel ahavah",
+            "Kabalat Yissurim BeAhavah",
+            "Kabbalat Yissurin BeAhavah"
+          ]
+        },
+        {
+          "text": "Ketivat Sefer Torah la-Melekh",
+          "tier": "obscure",
+          "aliases": [
+            "כתיבת ספר תורה למלך",
+            "ספר תורה של מלך",
+            "משנה התורה למלך",
+            "כתיבת ספר תורה",
+            "King writing a Sefer Torah",
+            "Writing a Sefer Torah for the king",
+            "The king's Torah scroll",
+            "Writing a Sefer Torah",
+            "Ketivat Sefer Torah LaMelech",
+            "Ktivat Sefer Torah LaMelech",
+            "Sefer Torah shel Melech"
+          ]
+        },
+        {
+          "text": "Ha'arakhah be-Beit HaKisei",
+          "tier": "pearl",
+          "aliases": [
+            "הארכה בבית הכסא",
+            "המאריך בבית הכסא",
+            "המאריך בבית הכיסא",
+            "הארכה בבית הכיסא",
+            "בית הכסא",
+            "בית הכיסא",
+            "Taking one's time in the bathroom",
+            "Prolonging one's time in the bathroom",
+            "Lingering in the restroom",
+            "Taking one's time in the lavatory",
+            "HaMa'arikh BeVeit HaKisei",
+            "HaMa'arich BeBeit HaKisei",
+            "Ma'arikh BeVeit HaKisei",
+            "Beit HaKisei",
+            "Beis HaKisei"
+          ],
+          "note": "In Berakhot 54b, Rav Yehudah teaches that three things prolong a person's days and years when one takes one's time with them: prayer, the table, and the bathroom (ve-hama'arikh be-veit hakisei).",
+          "note_he": "בברכות נד ע״ב אמר רב יהודה: ״שְׁלֹשָׁה דְּבָרִים הַמַּאֲרִיךְ בָּהֶן מַאֲרִיכִין יָמָיו וּשְׁנוֹתָיו שֶׁל אָדָם: הַמַּאֲרִיךְ בִּתְפִלָּתוֹ, וְהַמַּאֲרִיךְ עַל שֻׁלְחָנוֹ, וְהַמַּאֲרִיךְ בְּבֵית הַכִּסֵּא״."
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "prompt": "Name a Rishon (medieval rabbinic scholar, c. 900–1500) who served a foreign monarch.",
+      "prompt_he": "ציינו חכם מן הראשונים (סביבות 900–1500) ששירת בשירותו של מלך או שליט נוכרי.",
+      "category": "Wildcard",
+      "question_type": "person_by_role",
+      "difficulty": "medium",
+      "provenance": "ai_draft",
+      "answers": [
+        {
+          "text": "Rambam",
+          "tier": "surface",
+          "aliases": [
+            "רמב״ם",
+            "הרמב״ם",
+            "רבי משה בן מימון",
+            "משה בן מימון",
+            "Maimonides",
+            "HaRambam",
+            "Rabbi Moshe ben Maimon",
+            "Moshe ben Maimon",
+            "Moses Maimonides",
+            "Rabbi Moses ben Maimon"
+          ]
+        },
+        {
+          "text": "Don Yitzchak Abarbanel",
+          "tier": "surface",
+          "aliases": [
+            "אברבנאל",
+            "דון יצחק אברבנאל",
+            "רבי יצחק אברבנאל",
+            "יצחק אברבנאל",
+            "Abarbanel",
+            "Abravanel",
+            "Don Isaac Abarbanel",
+            "Don Isaac Abravanel",
+            "Isaac Abarbanel",
+            "Isaac Abravanel",
+            "Yitzchak Abarbanel",
+            "Yitzchak Abravanel",
+            "Rabbi Yitzchak Abarbanel"
+          ]
+        },
+        {
+          "text": "Shmuel HaNagid",
+          "tier": "familiar",
+          "aliases": [
+            "שמואל הנגיד",
+            "רבי שמואל הנגיד",
+            "שמואל אבן נגרילה",
+            "Samuel HaNagid",
+            "Rabbi Shmuel HaNagid",
+            "Shmuel ibn Naghrillah",
+            "Samuel ibn Naghrillah",
+            "Shmuel HaNaggid"
+          ]
+        },
+        {
+          "text": "Chasdai ibn Shaprut",
+          "tier": "familiar",
+          "aliases": [
+            "חסדאי אבן שפרוט",
+            "רבי חסדאי אבן שפרוט",
+            "Hasdai ibn Shaprut",
+            "Rabbi Chasdai ibn Shaprut",
+            "Chasdai ben Yitzchak ibn Shaprut",
+            "Khasdai ibn Shaprut"
+          ]
+        },
+        {
+          "text": "Rabbi Avraham Zacuto",
+          "tier": "familiar",
+          "aliases": [
+            "אברהם זכות",
+            "רבי אברהם זכות",
+            "בעל ספר יוחסין",
+            "Avraham Zacuto",
+            "Abraham Zacuto",
+            "Rabbi Abraham Zacuto",
+            "Zacuto",
+            "Avraham Zakuto"
+          ]
+        },
+        {
+          "text": "Rabbi Chasdai Crescas",
+          "tier": "uncommon",
+          "aliases": [
+            "חסדאי קרשקש",
+            "רבי חסדאי קרשקש",
+            "בעל אור ה׳",
+            "Chasdai Crescas",
+            "Hasdai Crescas",
+            "Rabbi Hasdai Crescas",
+            "Crescas",
+            "Kreskas",
+            "Ba'al Or Hashem"
+          ]
+        },
+        {
+          "text": "Rabbi Avraham ben HaRambam",
+          "tier": "uncommon",
+          "aliases": [
+            "רבי אברהם בן הרמב״ם",
+            "אברהם בן הרמב״ם",
+            "רבינו אברהם בן הרמב״ם",
+            "Avraham ben HaRambam",
+            "Abraham Maimonides",
+            "Rabbi Abraham ben Maimon",
+            "Abraham ben Maimon",
+            "Rabbeinu Avraham ben HaRambam"
+          ]
+        },
+        {
+          "text": "Rabbi Avraham bar Chiyya",
+          "tier": "uncommon",
+          "aliases": [
+            "אברהם בר חייא",
+            "רבי אברהם בר חייא",
+            "רבי אברהם בר חייא הנשיא",
+            "Avraham bar Chiyya",
+            "Abraham bar Hiyya",
+            "Avraham bar Chiya",
+            "Savasorda",
+            "Abraham bar Hiyya HaNasi",
+            "Avraham bar Chiyya HaNasi"
+          ]
+        },
+        {
+          "text": "Rabbi Yitzchak Yisraeli",
+          "tier": "uncommon",
+          "aliases": [
+            "יצחק ישראלי",
+            "רבי יצחק ישראלי",
+            "Rabbi Yitzchak Israeli",
+            "Yitzchak Israeli",
+            "Yitzchak Yisraeli",
+            "Isaac Israeli",
+            "Isaac Israeli ben Solomon"
+          ]
+        },
+        {
+          "text": "Rabbi Yosef HaNagid",
+          "tier": "obscure",
+          "aliases": [
+            "יוסף הנגיד",
+            "רבי יוסף הנגיד",
+            "יהוסף הנגיד",
+            "רבי יהוסף הנגיד",
+            "Yosef HaNagid",
+            "Yehosef HaNagid",
+            "Rabbi Yehosef HaNagid",
+            "Joseph HaNagid",
+            "Joseph ibn Naghrillah"
+          ]
+        },
+        {
+          "text": "Ha'Efodi",
+          "tier": "obscure",
+          "aliases": [
+            "האפודי",
+            "אפודי",
+            "פרופייט דוראן",
+            "יצחק בן משה הלוי",
+            "Efodi",
+            "HaEfodi",
+            "Profiat Duran",
+            "Profeit Duran",
+            "Yitzchak ben Moshe HaLevi",
+            "Isaac ben Moses Halevi"
+          ]
+        },
+        {
+          "text": "Rabbi Sheshet Benveniste",
+          "tier": "obscure",
+          "aliases": [
+            "רבי ששת בנבנשתי",
+            "ששת בנבנשתי",
+            "Sheshet Benveniste",
+            "Sheshet ben Yitzchak Benveniste"
+          ]
+        },
+        {
+          "text": "Rabbi Dunash ibn Tamim",
+          "tier": "obscure",
+          "aliases": [
+            "רבי דונש אבן תמים",
+            "דונש אבן תמים",
+            "Dunash ibn Tamim",
+            "Adonim ben Tamim"
+          ]
+        },
+        {
+          "text": "Rabbi Kalonymus ben Kalonymus",
+          "tier": "obscure",
+          "aliases": [
+            "רבי קלונימוס בן קלונימוס",
+            "קלונימוס בן קלונימוס",
+            "Kalonymus ben Kalonymus",
+            "Qalonymus ben Qalonymus"
+          ]
+        },
+        {
+          "text": "Rabbi Ya'akov Anatoli",
+          "tier": "pearl",
+          "aliases": [
+            "רבי יעקב אנטולי",
+            "יעקב אנטולי",
+            "בעל מלמד התלמידים",
+            "Rabbi Yaakov Anatoli",
+            "Ya'akov Anatoli",
+            "Yaakov Anatoli",
+            "Jacob Anatoli",
+            "Rabbi Jacob Anatoli",
+            "Anatoli",
+            "Ba'al Malmad HaTalmidim"
+          ],
+          "note": "Thirteenth-century Provençal-Italian Rishon and author of the homiletical Torah commentary Malmad HaTalmidim, who served at the court of the Holy Roman Emperor Frederick II in Naples.",
+          "note_he": "חכם מן הראשונים בפרובנס ובאיטליה במאה ה־13 ובעל ספר הדרשות על התורה ״מלמד התלמידים״, ששירת בחצרו של קיסר האימפריה הרומית הקדושה פרידריך השני בנאפולי."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3896 @@
+{
+  "title": "Jewllion - Pack 25",
+  "description": "16 Kislev 5787",
+  "seconds": 35,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Name a human individual whom the Torah explicitly calls a firstborn, including the feminine bechirah. Inferred birth order and collective nation names do not count.",
+      "prompt_he": "ציינו אדם שהתורה מכנה במפורש בכור או בכירה. סדר לידה המוסק בלבד ושמות של עמים כקבוצה אינם נכללים.",
+      "category": "Tanakh",
+      "question_type": "attribute_or_action",
+      "difficulty": "easy",
+      "provenance": "ai_draft",
+      "answers": [
+        {
+          "text": "Reuven",
+          "tier": "surface",
+          "aliases": [
+            "ראובן",
+            "Reuben",
+            "Reuven ben Yaakov",
+            "Reuven ben Yakov",
+            "ראובן בן יעקב"
+          ],
+          "note": "Yaakov's firstborn is explicitly identified in Bereishis 35:23, 46:8, and 49:3.",
+          "note_he": "בכור יעקב מזוהה במפורש בבראשית לה, כג; מו, ח; מט, ג."
+        },
+        {
+          "text": "Esav",
+          "tier": "surface",
+          "aliases": [
+            "עשו",
+            "Esau",
+            "Eisav",
+            "Eisov",
+            "Esav ben Yitzchak",
+            "עשיו",
+            "עשו בן יצחק"
+          ],
+          "note": "Esav identifies himself as Yitzchak's firstborn in Bereishis 27:32. Yaakov's earlier impersonation does not make Yaakov eligible.",
+          "note_he": "עשו אומר שהוא בכור יצחק בבראשית כז, לב. התחזותו הקודמת של יעקב אינה הופכת אותו לתשובה מתאימה."
+        },
+        {
+          "text": "Menasheh",
+          "tier": "familiar",
+          "aliases": [
+            "מנשה",
+            "Manasseh",
+            "Manasse",
+            "Menashe",
+            "Menashsheh",
+            "Menashe ben Yosef",
+            "מנשה בן יוסף"
+          ],
+          "note": "Yosef names his firstborn Menasheh in Bereishis 41:51; his firstborn status is repeated in 48:14,18.",
+          "note_he": "יוסף קורא לבכורו מנשה בבראשית מא, נא; מעמדו כבכור חוזר במפורש בפרק מח, יד ויח."
+        },
+        {
+          "text": "Nadav",
+          "tier": "familiar",
+          "aliases": [
+            "נדב",
+            "Nadab",
+            "Nodov",
+            "Nadav ben Aharon",
+            "Nadab son of Aaron",
+            "נדב בן אהרן",
+            "נדב בן אהרון"
+          ],
+          "note": "Bamidbar 3:2 explicitly calls Nadav the firstborn among Aharon's sons; list order alone is not the evidence.",
+          "note_he": "במדבר ג, ב מכנה את נדב במפורש הבכור בבני אהרן; אין זו הסקה מסדר הרשימה בלבד."
+        },
+        {
+          "text": "Er ben Yehudah",
+          "tier": "familiar",
+          "aliases": [
+            "ער בן יהודה",
+            "Er",
+            "Er son of Judah",
+            "Er ben Yehuda",
+            "Eir",
+            "ער"
+          ],
+          "note": "Yehudah's son Er is called his firstborn in Bereishis 38:6-7; distinguish him from other people named Er.",
+          "note_he": "ער בן יהודה נקרא בכורו בבראשית לח, ו-ז; אין הכוונה לבעלי שם זה אחרים."
+        },
+        {
+          "text": "Elifaz",
+          "tier": "uncommon",
+          "aliases": [
+            "אליפז",
+            "Eliphaz",
+            "Elifaz ben Esav",
+            "Eliphaz son of Esau",
+            "אליפז בן עשו"
+          ],
+          "note": "Bereishis 36:15 explicitly calls Elifaz Esav's firstborn. This is not the friend of Iyov with the same name.",
+          "note_he": "בראשית לו, טו מכנה את אליפז בכור עשו; אין הכוונה לאליפז רע איוב."
+        },
+        {
+          "text": "Nevayos",
+          "tier": "uncommon",
+          "aliases": [
+            "נביות",
+            "Nebaioth",
+            "Nebajoth",
+            "Nevayot",
+            "Nevaiot",
+            "Nevayoth",
+            "Nebayot",
+            "נביות בן ישמעאל"
+          ],
+          "note": "Bereishis 25:13 explicitly identifies Nevayos as Yishmael's firstborn.",
+          "note_he": "בראשית כה, יג מזהה במפורש את נביות כבכור ישמעאל."
+        },
+        {
+          "text": "Utz ben Nachor",
+          "tier": "pearl",
+          "aliases": [
+            "עוץ בן נחור",
+            "Uz",
+            "Utz",
+            "Uts",
+            "Uz son of Nahor",
+            "Utz ben Nahor",
+            "עוץ"
+          ],
+          "note": "Bereishis 22:21 calls Utz Nachor's firstborn. Distinguish this person from other people and the land called Utz.",
+          "note_he": "בראשית כב, כא מכנה את עוץ בכור נחור. יש להבחין בינו לבין בעלי שם זה וארץ עוץ."
+        },
+        {
+          "text": "Tzidon",
+          "tier": "obscure",
+          "aliases": [
+            "צידון",
+            "Sidon",
+            "Zidon",
+            "Tsidon",
+            "Tzidon ben Canaan",
+            "Tzidon ben Kenaan",
+            "צידן",
+            "צידון בן כנען"
+          ],
+          "note": "Bereishis 10:15 calls the individual Tzidon Canaan's firstborn; the person, not merely the city, is intended.",
+          "note_he": "בראשית י, טו מכנה את צידון בכור כנען; הכוונה לאדם שברשימה ולא לעיר כשלעצמה."
+        },
+        {
+          "text": "Bechor Paroh",
+          "tier": "familiar",
+          "aliases": [
+            "בכור פרעה",
+            "Pharaoh's firstborn",
+            "Pharaohs firstborn",
+            "Pharaoh's son",
+            "Pharaohs son",
+            "firstborn son of Pharaoh",
+            "Bechor Pharaoh",
+            "Bekhor Paroh",
+            "בן פרעה",
+            "בנו הבכור של פרעה",
+            "Ben Paroh HaBechor"
+          ],
+          "note": "Shemos 11:5 and 12:29 identify Pharaoh's firstborn individually by his father, although no personal name is supplied.",
+          "note_he": "שמות יא, ה ויב, כט מזהים את בכור פרעה לפי אביו, אף ששמו הפרטי אינו נמסר."
+        },
+        {
+          "text": "Bas Lot HaBechirah",
+          "tier": "uncommon",
+          "aliases": [
+            "בת לוט הבכירה",
+            "Lot's eldest daughter",
+            "Lots eldest daughter",
+            "Lot's older daughter",
+            "Lots older daughter",
+            "elder daughter of Lot",
+            "Bat Lot",
+            "Bas Lot",
+            "בתו הבכורה של לוט",
+            "הבת הבכירה של לוט"
+          ],
+          "note": "Bereishis 19:31,33-34,37 calls Lot's older daughter ha-bechirah. The prompt includes this feminine eldest/firstborn designation.",
+          "note_he": "בראשית יט, לא, לג-לד ולז מכנה את בת לוט הבכירה. השאלה כוללת במפורש גם כינוי נקבי זה."
+        },
+        {
+          "text": "Leah",
+          "tier": "obscure",
+          "aliases": [
+            "לאה",
+            "Lea",
+            "Leah bas Lavan",
+            "Leah bat Lavan",
+            "לאה בת לבן"
+          ],
+          "note": "Lavan calls Leah ha-bechirah in Bereishis 29:26, contrasting her with Rachel. Here bechirah means the elder/firstborn daughter, not a claim about male inheritance law.",
+          "note_he": "לבן מכנה את לאה הבכירה לעומת רחל בבראשית כט, כו. הכוונה לבת הגדולה, ולא לדין בכור זכר בירושה."
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "prompt": "Name a person who seeks an answer or guidance from a prophet in Neviim, personally or through a commissioned inquiry. Named inquiry delegates also count; unsolicited prophecy alone does not.",
+      "prompt_he": "ציינו אדם המבקש תשובה או הדרכה מנביא בנביאים, בעצמו או באמצעות שליחות מפורשת. גם שליחים מזוהים המבקשים את התשובה נכללים; קבלת נבואה ללא פנייה אינה מספיקה.",
+      "category": "Tanakh",
+      "question_type": "attribute_or_action",
+      "difficulty": "easy",
+      "provenance": "ai_draft",
+      "answers": [
+        {
+          "text": "Shaul",
+          "tier": "surface",
+          "aliases": [
+            "שאול",
+            "Saul",
+            "Shaul HaMelekh",
+            "Shaul Hamelech",
+            "King Saul",
+            "שאול המלך"
+          ],
+          "note": "Shaul asks Shmuel about the seer's house and the lost donkeys in I Shmuel 9:18-20; count him once despite later inquiries.",
+          "note_he": "שאול שואל את שמואל על בית הרואה והאתונות בשמואל א ט, יח-כ; פניות נוספות אינן תשובות נפרדות."
+        },
+        {
+          "text": "David",
+          "tier": "surface",
+          "aliases": [
+            "דוד",
+            "Dovid",
+            "King David",
+            "David HaMelekh",
+            "Dovid Hamelech",
+            "דויד",
+            "דוד המלך"
+          ],
+          "note": "David consults Nasan about living in a cedar house while the Ark is under curtains; II Shmuel 7:2-5 supplies the prophetic response.",
+          "note_he": "דוד פונה לנתן בעניין ביתו לעומת אוהל הארון; שמואל ב ז, ב-ה מביא את התשובה הנבואית."
+        },
+        {
+          "text": "Achav",
+          "tier": "familiar",
+          "aliases": [
+            "אחאב",
+            "Ahab",
+            "Achav ben Omri",
+            "King Ahab",
+            "אחאב בן עמרי"
+          ],
+          "note": "Achav consults prophets about the campaign at Ramot Gilad, including Michayhu; I Melachim 22:6,15.",
+          "note_he": "אחאב שואל נביאים על המלחמה ברמות גלעד, ובהם מיכיהו; מלכים א כב, ו וטו."
+        },
+        {
+          "text": "Yehoshafat",
+          "tier": "familiar",
+          "aliases": [
+            "יהושפט",
+            "Jehoshaphat",
+            "Yehoshophat",
+            "Yehoshafat HaMelekh",
+            "King Jehoshaphat",
+            "יהושפט המלך"
+          ],
+          "note": "He requests prophetic consultation in I Melachim 22:5-7 and goes to Elisha in II Melachim 3:11-12.",
+          "note_he": "הוא דורש פנייה לנביא במלכים א כב, ה-ז ויורד אל אלישע במלכים ב ג, יא-יב."
+        },
+        {
+          "text": "Yaravam ben Nevat",
+          "tier": "uncommon",
+          "aliases": [
+            "ירבעם בן נבט",
+            "Jeroboam",
+            "Jeroboam I",
+            "Yaravam",
+            "Yerovam",
+            "Yeravam ben Nevat",
+            "ירבעם"
+          ],
+          "note": "Yaravam commissions his wife to ask Achiyah what will happen to their sick son; I Melachim 14:1-3.",
+          "note_he": "ירבעם שולח את אשתו לשאול את אחיה מה יהיה לבנם החולה; מלכים א יד, א-ג."
+        },
+        {
+          "text": "Eshes Yaravam",
+          "tier": "uncommon",
+          "aliases": [
+            "אשת ירבעם",
+            "Jeroboam's wife",
+            "Jeroboams wife",
+            "wife of Jeroboam",
+            "Eshet Yaravam",
+            "Eshes Yerovam",
+            "אשת ירבעם בן נבט",
+            "Eshes HaMelekh Yaravam"
+          ],
+          "note": "She personally takes Yaravam's inquiry to Achiyah in disguise; I Melachim 14:4-6. Her name is not given in the Hebrew narrative.",
+          "note_he": "היא נושאת בעצמה את פניית ירבעם אל אחיה בתחפושת; מלכים א יד, ד-ו. שמה אינו נמסר בסיפור המקראי."
+        },
+        {
+          "text": "Yehoram ben Achav",
+          "tier": "uncommon",
+          "aliases": [
+            "יהורם בן אחאב",
+            "Joram",
+            "Jehoram",
+            "Yehoram",
+            "King Joram",
+            "Joram king of Israel",
+            "יורם",
+            "יורם בן אחאב",
+            "יהורם מלך ישראל"
+          ],
+          "note": "The king of Israel joins Yehoshafat and Edom's king in consulting Elisha during the water crisis; II Melachim 3:9-14.",
+          "note_he": "מלך ישראל מצטרף ליהושפט ולמלך אדום בפנייה לאלישע בעת משבר המים; מלכים ב ג, ט-יד."
+        },
+        {
+          "text": "Melekh Edom",
+          "tier": "uncommon",
+          "aliases": [
+            "מלך אדום",
+            "King of Edom",
+            "Edom's king",
+            "Edoms king",
+            "Melech Edom",
+            "מלך אדום במלחמת מואב"
+          ],
+          "note": "The unnamed king of Edom accompanies the two other kings to Elisha; II Melachim 3:12. This is an identifiable participant, not a list of kings.",
+          "note_he": "מלך אדום שאינו נקוב בשם יורד עם שני המלכים האחרים אל אלישע; מלכים ב ג, יב."
+        },
+        {
+          "text": "HaShunamis",
+          "tier": "familiar",
+          "aliases": [
+            "השונמית",
+            "Shunammite woman",
+            "the Shunammite",
+            "Shunamit",
+            "Shunamite",
+            "HaShunamit",
+            "האישה השונמית",
+            "האשה השונמית"
+          ],
+          "note": "The Shunammite goes to Elisha after her son's death and challenges him about his promise; II Melachim 4:22-30.",
+          "note_he": "השונמית פונה לאלישע לאחר מות בנה ותובעת את הבטחתו; מלכים ב ד, כב-ל."
+        },
+        {
+          "text": "Almanas Ben HaNeviim",
+          "tier": "uncommon",
+          "aliases": [
+            "אלמנת בן הנביאים",
+            "prophet's widow",
+            "prophets widow",
+            "widow of a prophet",
+            "Almanat Ben Haneviim",
+            "אשת בן הנביאים",
+            "אלמנת הנביא"
+          ],
+          "note": "A widow of one of the prophetic disciples seeks Elisha's help with her debt and follows his guidance; II Melachim 4:1-7.",
+          "note_he": "אלמנת אחד מבני הנביאים מבקשת מאלישע עזרה בחובה ופועלת לפי הדרכתו; מלכים ב ד, א-ז."
+        },
+        {
+          "text": "Naaman",
+          "tier": "familiar",
+          "aliases": [
+            "נעמן",
+            "Na'aman",
+            "Naaman HaArami",
+            "Naaman the Syrian",
+            "נעמן הארמי"
+          ],
+          "note": "Naaman goes to Elisha for his affliction and later asks about worship-related conduct; II Melachim 5:9-10,17-19.",
+          "note_he": "נעמן בא לאלישע בשל צרעתו ושואל בהמשך על התנהגותו בעניין הפולחן; מלכים ב ה, ט-י ויז-יט."
+        },
+        {
+          "text": "Ben Hadad",
+          "tier": "uncommon",
+          "aliases": [
+            "בן הדד",
+            "Benhadad",
+            "Ben Hadad of Aram",
+            "Ben Hadad Melekh Aram",
+            "בן הדד מלך ארם"
+          ],
+          "note": "The ailing Aramean king sends Chazael to ask Elisha whether he will recover; II Melachim 8:7-10.",
+          "note_he": "מלך ארם החולה שולח את חזאל לשאול את אלישע אם יחיה; מלכים ב ח, ז-י."
+        },
+        {
+          "text": "Chazael",
+          "tier": "uncommon",
+          "aliases": [
+            "חזאל",
+            "Hazael",
+            "Chazael Melekh Aram",
+            "Hazael of Aram",
+            "חזאל מלך ארם"
+          ],
+          "note": "Chazael personally asks Elisha Ben Hadad's question, then asks about the prophet's tears; II Melachim 8:9-13.",
+          "note_he": "חזאל שואל את אלישע בשליחות בן הדד ובהמשך שואל מדוע הנביא בוכה; מלכים ב ח, ט-יג."
+        },
+        {
+          "text": "Chizkiyahu",
+          "tier": "familiar",
+          "aliases": [
+            "חזקיהו",
+            "Hezekiah",
+            "Hizkiyahu",
+            "Chizkiyah",
+            "King Hezekiah",
+            "יחזקיהו",
+            "חזקיה"
+          ],
+          "note": "He commissions an inquiry to Yeshayahu during the Assyrian crisis and asks for a healing sign in II Melachim 19:2-4; 20:8.",
+          "note_he": "הוא שולח פנייה לישעיהו בעת המשבר האשורי ושואל על אות לרפואתו; מלכים ב יט, ב-ד; כ, ח."
+        },
+        {
+          "text": "Elyakim ben Chilkiyahu",
+          "tier": "uncommon",
+          "aliases": [
+            "אליקים בן חלקיהו",
+            "Eliakim",
+            "Elyakim",
+            "Eliakim son of Hilkiah",
+            "Elyakim ben Hilkiyahu",
+            "אליקים"
+          ],
+          "note": "Chizkiyahu sends Elyakim with Shevna and priestly elders to Yeshayahu; II Melachim 19:2-5.",
+          "note_he": "חזקיהו שולח את אליקים עם שבנא וזקני הכוהנים לישעיהו; מלכים ב יט, ב-ה."
+        },
+        {
+          "text": "Shevna",
+          "tier": "uncommon",
+          "aliases": [
+            "שבנא",
+            "Shebna",
+            "Shevnah",
+            "Shebnah",
+            "Shevna HaSofer",
+            "שבנא הסופר"
+          ],
+          "note": "Shevna the scribe participates in the commissioned appeal to Yeshayahu; II Melachim 19:2-5.",
+          "note_he": "שבנא הסופר משתתף בשליחות הפנייה לישעיהו; מלכים ב יט, ב-ה."
+        },
+        {
+          "text": "Yoshiyahu",
+          "tier": "familiar",
+          "aliases": [
+            "יאשיהו",
+            "Josiah",
+            "Yoshiyah",
+            "Yoshiyahu HaMelekh",
+            "King Josiah",
+            "יושיהו",
+            "יאשיה"
+          ],
+          "note": "Yoshiyahu orders an inquiry about the newly found scroll, which his delegation brings to Chuldah; II Melachim 22:12-14,18.",
+          "note_he": "יאשיהו מצווה לדרוש בעניין הספר שנמצא, ושליחיו פונים לחולדה; מלכים ב כב, יב-יד ויח."
+        },
+        {
+          "text": "Chilkiyahu HaKohen",
+          "tier": "uncommon",
+          "aliases": [
+            "חלקיהו הכהן",
+            "Hilkiah",
+            "Chilkiyahu",
+            "Chilkiyah",
+            "Hilkiyahu",
+            "Hilkiah the priest",
+            "חלקיה",
+            "חלקיהו"
+          ],
+          "note": "Chilkiyahu heads the delegation that consults Chuldah for Yoshiyahu; II Melachim 22:12-14.",
+          "note_he": "חלקיהו הוא משליחי יאשיהו הדורשים אצל חולדה; מלכים ב כב, יב-יד."
+        },
+        {
+          "text": "Achikam ben Shafan",
+          "tier": "uncommon",
+          "aliases": [
+            "אחיקם בן שפן",
+            "Ahikam",
+            "Achikam",
+            "Ahikam son of Shaphan",
+            "אחיקם"
+          ],
+          "note": "Achikam is explicitly named among the inquiry delegates to Chuldah; II Melachim 22:12-14.",
+          "note_he": "אחיקם נקוב במפורש בין שליחי הדרישה לחולדה; מלכים ב כב, יב-יד."
+        },
+        {
+          "text": "Achbor ben Michayah",
+          "tier": "obscure",
+          "aliases": [
+            "עכבור בן מיכיה",
+            "Achbor",
+            "Akbor",
+            "Achbor son of Micaiah",
+            "Achbor ben Mikhayah",
+            "עכבור"
+          ],
+          "note": "Achbor accompanies the consultation of Chuldah; II Melachim 22:12-14. His patronymic distinguishes him from other Achbors.",
+          "note_he": "עכבור משתתף בדרישה אצל חולדה; מלכים ב כב, יב-יד. שם אביו מבדיל בינו לבין עכבור אחר."
+        },
+        {
+          "text": "Shafan HaSofer",
+          "tier": "uncommon",
+          "aliases": [
+            "שפן הסופר",
+            "Shaphan",
+            "Shafan",
+            "Shaphan the scribe",
+            "שפן"
+          ],
+          "note": "Shafan the scribe joins the delegation to Chuldah; II Melachim 22:12-14.",
+          "note_he": "שפן הסופר מצטרף למשלחת אל חולדה; מלכים ב כב, יב-יד."
+        },
+        {
+          "text": "Asayah Eved HaMelekh",
+          "tier": "obscure",
+          "aliases": [
+            "עשיה עבד המלך",
+            "Asaiah",
+            "Asayah",
+            "Asaya",
+            "Asaiah the kings servant",
+            "Asayah Eved Hamelech",
+            "עשיה",
+            "עשיהו"
+          ],
+          "note": "Asayah is the royal servant explicitly included in Yoshiyahu's inquiry delegation; II Melachim 22:12-14.",
+          "note_he": "עשיה עבד המלך נמנה במפורש עם שליחי יאשיהו אל חולדה; מלכים ב כב, יב-יד."
+        },
+        {
+          "text": "Tzidkiyahu",
+          "tier": "familiar",
+          "aliases": [
+            "צדקיהו",
+            "Zedekiah",
+            "Tzidkiyah",
+            "Tzidkiyahu HaMelekh",
+            "King Zedekiah",
+            "צדקיה"
+          ],
+          "note": "He commissions an inquiry to Yirmiyahu and later privately asks whether there is a divine word; Yirmiyahu 21:1-2; 37:17; 38:14.",
+          "note_he": "הוא שולח לדרוש אצל ירמיהו ובהמשך שואל בסתר אם יש דבר ה׳; ירמיהו כא, א-ב; לז, יז; לח, יד."
+        },
+        {
+          "text": "Pashchur ben Malkiyah",
+          "tier": "obscure",
+          "aliases": [
+            "פשחור בן מלכיה",
+            "Pashhur",
+            "Pashchur",
+            "Pashhur son of Malchiah",
+            "Pashchur ben Malkiyahu",
+            "פשחור",
+            "פשחור בן מלכיהו"
+          ],
+          "note": "This Pashchur, son of Malkiyah, brings Tzidkiyahu's inquiry to Yirmiyahu 21:1-2; do not confuse him with Pashchur ben Immer.",
+          "note_he": "פשחור בן מלכיה מביא את דרישת צדקיהו בירמיהו כא, א-ב; אין לבלבלו עם פשחור בן אימר."
+        },
+        {
+          "text": "Tzefanyah ben Maaseyah",
+          "tier": "uncommon",
+          "aliases": [
+            "צפניה בן מעשיה",
+            "Zephaniah",
+            "Tzefanyah",
+            "Tzefania",
+            "Zephaniah the priest",
+            "Tzefanyah HaKohen",
+            "צפניה הכהן",
+            "צפניה"
+          ],
+          "note": "This priest, not the prophet of Trei Asar, is sent to Yirmiyahu in 21:1-2 and 37:3-7.",
+          "note_he": "זהו הכוהן הנשלח לירמיהו בכא, א-ב ובלז, ג-ז, ולא הנביא שספרו בתרי עשר."
+        },
+        {
+          "text": "Yehuchal ben Shelemyah",
+          "tier": "obscure",
+          "aliases": [
+            "יהוכל בן שלמיה",
+            "Jehucal",
+            "Jucal",
+            "Yehuchal",
+            "Yuchal",
+            "Yehukhal ben Shelemyah",
+            "יוכל",
+            "יהוכל"
+          ],
+          "note": "Yehuchal joins Tzefanyah in Tzidkiyahu's appeal; Yirmiyahu 37:3,7 explicitly describes the mission as an inquiry.",
+          "note_he": "יהוכל מצטרף לצפניה בשליחות צדקיהו; ירמיהו לז, ג וז מתאר את השליחות כדרישה."
+        },
+        {
+          "text": "Yochanan ben Kareach",
+          "tier": "uncommon",
+          "aliases": [
+            "יוחנן בן קרח",
+            "Johanan",
+            "Yochanan",
+            "Johanan son of Kareah",
+            "Yochanan ben Kareah",
+            "יוחנן"
+          ],
+          "note": "Yochanan and the remnant ask Yirmiyahu to tell them the path they should take; Yirmiyahu 42:1-3.",
+          "note_he": "יוחנן ושארית העם מבקשים מירמיהו לדעת את הדרך שילכו בה; ירמיהו מב, א-ג."
+        },
+        {
+          "text": "Yezanyah ben Hoshayah",
+          "tier": "obscure",
+          "aliases": [
+            "יזניה בן הושעיה",
+            "Jezaniah",
+            "Jezaniah son of Hoshaiah",
+            "Yezanyah",
+            "Yezaniah",
+            "יזניה"
+          ],
+          "note": "Yirmiyahu 42:1-3 explicitly names Yezanyah among the inquirers. The possible identification with Azaryah in 43:2 is not assumed for scoring.",
+          "note_he": "ירמיהו מב, א-ג מזכיר את יזניה בין הפונים. הזיהוי האפשרי עם עזריה שבמג, ב אינו מונח בבסיס הניקוד."
+        },
+        {
+          "text": "Sharetzer",
+          "tier": "obscure",
+          "aliases": [
+            "שראצר",
+            "Sharezer",
+            "Sherezer",
+            "Sharetzer of Bethel",
+            "Bethel Sharezer",
+            "Sharetzer MiBeit El",
+            "שראצר מבית אל",
+            "בית אל שראצר"
+          ],
+          "note": "Zecharyah 7:2-3 records Sharetzer and Regem Melekh's inquiry about fasting. Translations differ on whether Beit El is the sender or part of a personal name.",
+          "note_he": "זכריה ז, ב-ג מתאר את פניית שראצר ורגם מלך בעניין הצום. יש הבדלי פירוש אם בית אל הוא השולח או חלק משם אדם."
+        },
+        {
+          "text": "Regem Melekh",
+          "tier": "pearl",
+          "aliases": [
+            "רגם מלך",
+            "Regem Melech",
+            "RegemMelech",
+            "Regem",
+            "רגם"
+          ],
+          "note": "Zecharyah 7:2-3 names Regem Melekh in a delegation asking the priests and prophets whether to continue the fifth-month fast. An unusually overlooked named inquirer.",
+          "note_he": "זכריה ז, ב-ג מזכיר את רגם מלך במשלחת השואלת את הכוהנים והנביאים אם להמשיך בצום החודש החמישי."
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "prompt": "Name a person who commands an armed force in Kesuvim. An explicit army, military division, guard, or armed-band command is required; kingship or warrior status alone is insufficient.",
+      "prompt_he": "ציינו אדם המפקד על כוח לוחם בכתובים. נדרש פיקוד מפורש על צבא, מחלקה, משמר חמוש או גדוד; מלוכה או גבורה כשלעצמן אינן מספיקות.",
+      "category": "Tanakh",
+      "question_type": "person_by_role",
+      "difficulty": "easy",
+      "provenance": "ai_draft",
+      "answers": [
+        {
+          "text": "David",
+          "tier": "surface",
+          "aliases": [
+            "דוד",
+            "Dovid",
+            "King David",
+            "David HaMelekh",
+            "Dovid Hamelech",
+            "דויד",
+            "דוד המלך"
+          ],
+          "note": "I Divrei HaYamim 19:17 explicitly has David assemble Israel and deploy against Aram; his eligibility is not inferred merely from kingship.",
+          "note_he": "דברי הימים א יט, יז מתאר במפורש את כינוס ישראל ועריכתם נגד ארם בידי דוד; אין זו הסקה ממלוכתו בלבד."
+        },
+        {
+          "text": "Yoav ben Tzeruyah",
+          "tier": "surface",
+          "aliases": [
+            "יואב בן צרויה",
+            "Joab",
+            "Yoav",
+            "Yoav ben Tzruya",
+            "Joab son of Zeruiah",
+            "יואב"
+          ],
+          "note": "Yoav is explicitly over the army in I Divrei HaYamim 18:15; 20:1 describes him leading the field army.",
+          "note_he": "יואב ממונה במפורש על הצבא בדברי הימים א יח, טו; כ, א מתאר את הנהגתו בשדה."
+        },
+        {
+          "text": "Avishai",
+          "tier": "familiar",
+          "aliases": [
+            "אבישי",
+            "Abishai",
+            "Avshai",
+            "Avishai ben Tzeruyah",
+            "אבשי",
+            "אבישי בן צרויה"
+          ],
+          "note": "Yoav places a force under Avishai against Ammon; I Divrei HaYamim 19:10-11. He also holds command in 11:20-21.",
+          "note_he": "יואב מוסר לאבישי כוח מול עמון; דברי הימים א יט, י-יא. גם יא, כ-כא מציין את פיקודו."
+        },
+        {
+          "text": "Benayahu ben Yehoyada",
+          "tier": "familiar",
+          "aliases": [
+            "בניהו בן יהוידע",
+            "Benaiah son of Jehoiada",
+            "בניה בן יהוידע"
+          ],
+          "note": "He commands the third monthly division, with 24,000 men; I Divrei HaYamim 27:5-6.",
+          "note_he": "הוא מפקד מחלקת החודש השלישי, ובה עשרים וארבעה אלף; דברי הימים א כז, ה-ו."
+        },
+        {
+          "text": "Yashovam",
+          "tier": "uncommon",
+          "aliases": [
+            "ישבעם",
+            "Jashobeam",
+            "Yashobam",
+            "Yashovam ben Zavdiel",
+            "Jashobeam son of Zabdiel",
+            "ישבעם בן זבדיאל"
+          ],
+          "note": "I Divrei HaYamim 27:2-3 names Yashovam over the first monthly military division; 11:11 supplies his warrior-chief title.",
+          "note_he": "דברי הימים א כז, ב-ג ממנה את ישבעם על מחלקת החודש הראשון; יא, יא מביא את תוארו בראש הגיבורים."
+        },
+        {
+          "text": "Dodai HaAchochi",
+          "tier": "obscure",
+          "aliases": [
+            "דודי האחוחי",
+            "Dodai",
+            "Dodai the Ahohite",
+            "Dodai HaAhohi",
+            "Dodoy",
+            "דודי",
+            "דודי האחחי"
+          ],
+          "note": "He is placed over the second monthly division; I Divrei HaYamim 27:4. Miklos also has a leadership role in that verse.",
+          "note_he": "דברי הימים א כז, ד מציב אותו על מחלקת החודש השני; באותו פסוק נזכר גם מקלות כנָגיד."
+        },
+        {
+          "text": "Miklos",
+          "tier": "obscure",
+          "aliases": [
+            "מקלות",
+            "Mikloth",
+            "Miklot",
+            "Miklot HaNagid",
+            "מקלות הנגיד"
+          ],
+          "note": "Miklos is explicitly the nagid associated with Dodai's military division; I Divrei HaYamim 27:4.",
+          "note_he": "מקלות נקרא במפורש הנגיד במסגרת מחלקתו הצבאית של דודי; דברי הימים א כז, ד."
+        },
+        {
+          "text": "Amizavad",
+          "tier": "obscure",
+          "aliases": [
+            "עמיזבד",
+            "Ammizabad",
+            "Amizabad",
+            "Amizavad ben Benayahu",
+            "Ammizabad son of Benaiah",
+            "עמיזבד בן בניהו"
+          ],
+          "note": "Benayahu's son Amizavad is named over his division in I Divrei HaYamim 27:6.",
+          "note_he": "עמיזבד בן בניהו נקוב כממונה על מחלקתו בדברי הימים א כז, ו."
+        },
+        {
+          "text": "Asahel",
+          "tier": "uncommon",
+          "aliases": [
+            "עשהאל",
+            "Asahel brother of Joab",
+            "Asahel ben Tzeruyah",
+            "עשהאל בן צרויה"
+          ],
+          "note": "I Divrei HaYamim 27:7 names Asahel over the fourth monthly division, with his son Zevadyah after him.",
+          "note_he": "דברי הימים א כז, ז מונה את עשהאל כמפקד מחלקת החודש הרביעי ואת זבדיה בנו אחריו."
+        },
+        {
+          "text": "Zevadyah ben Asahel",
+          "tier": "obscure",
+          "aliases": [
+            "זבדיה בן עשהאל",
+            "Zebadiah",
+            "Zevadyah",
+            "Zevadiah",
+            "Zebadiah son of Asahel",
+            "זבדיה"
+          ],
+          "note": "He succeeds his father Asahel over the fourth military division; I Divrei HaYamim 27:7.",
+          "note_he": "הוא בא אחרי אביו עשהאל בפיקוד מחלקת החודש הרביעי; דברי הימים א כז, ז."
+        },
+        {
+          "text": "Shamhus HaYizrach",
+          "tier": "obscure",
+          "aliases": [
+            "שמהות היזרח",
+            "Shamhuth",
+            "Shamhut",
+            "Shamhus",
+            "Shamhuth the Izrahite",
+            "Shamhut HaYizrach",
+            "שמהות"
+          ],
+          "note": "He commands the fifth monthly division; I Divrei HaYamim 27:8.",
+          "note_he": "הוא מפקד מחלקת החודש החמישי; דברי הימים א כז, ח."
+        },
+        {
+          "text": "Ira ben Ikesh",
+          "tier": "uncommon",
+          "aliases": [
+            "עירא בן עקש",
+            "Ira",
+            "Ira son of Ikkesh",
+            "Ira ben Ikkesh",
+            "Ira HaTekoi",
+            "עירא",
+            "עירא התקועי"
+          ],
+          "note": "Ira the Tekoite commands the sixth monthly division; I Divrei HaYamim 27:9.",
+          "note_he": "עירא התקועי מפקד על מחלקת החודש השישי; דברי הימים א כז, ט."
+        },
+        {
+          "text": "Cheletz HaPeloni",
+          "tier": "obscure",
+          "aliases": [
+            "חלץ הפלוני",
+            "Helez",
+            "Cheletz",
+            "Heletz",
+            "Helez the Pelonite",
+            "Cheletz HaPalti",
+            "חלץ"
+          ],
+          "note": "He commands the seventh monthly division; I Divrei HaYamim 27:10.",
+          "note_he": "הוא מפקד מחלקת החודש השביעי; דברי הימים א כז, י."
+        },
+        {
+          "text": "Sibchai HaChushasi",
+          "tier": "uncommon",
+          "aliases": [
+            "סבכי החשתי",
+            "Sibbecai",
+            "Sibchai",
+            "Sibbekhai",
+            "Sibchai HaHushati",
+            "Sibbecai the Hushathite",
+            "סבכי",
+            "סבכי החושתי"
+          ],
+          "note": "He commands the eighth monthly division; I Divrei HaYamim 27:11.",
+          "note_he": "הוא מפקד מחלקת החודש השמיני; דברי הימים א כז, יא."
+        },
+        {
+          "text": "Aviezer HaAnesosi",
+          "tier": "obscure",
+          "aliases": [
+            "אביעזר הענתותי",
+            "Abiezer",
+            "Aviezer",
+            "Aviezer HaAnatoti",
+            "Abiezer the Anathothite",
+            "אביעזר"
+          ],
+          "note": "He commands the ninth monthly division; I Divrei HaYamim 27:12.",
+          "note_he": "הוא מפקד מחלקת החודש התשיעי; דברי הימים א כז, יב."
+        },
+        {
+          "text": "Maharai HaNetofasi",
+          "tier": "obscure",
+          "aliases": [
+            "מהרי הנטפתי",
+            "Maharai",
+            "Maharay",
+            "Maharai HaNetofati",
+            "Maharai the Netophathite",
+            "מהרי",
+            "מהרי הנטופתי"
+          ],
+          "note": "He commands the tenth monthly division; I Divrei HaYamim 27:13.",
+          "note_he": "הוא מפקד מחלקת החודש העשירי; דברי הימים א כז, יג."
+        },
+        {
+          "text": "Benayah HaPirasoni",
+          "tier": "obscure",
+          "aliases": [
+            "בניה הפרעתוני",
+            "Benaiah the Pirathonite",
+            "Benayah HaPiratoni",
+            "Benaiah Pirathonite",
+            "בניהו הפרעתוני"
+          ],
+          "note": "The Pirathonite Benayah commands the eleventh division; I Divrei HaYamim 27:14. He is not Benayahu ben Yehoyada.",
+          "note_he": "בניה הפרעתוני מפקד מחלקת החודש האחד עשר; דברי הימים א כז, יד. אין זה בניהו בן יהוידע."
+        },
+        {
+          "text": "Cheldai HaNetofasi",
+          "tier": "obscure",
+          "aliases": [
+            "חלדי הנטופתי",
+            "Heldai",
+            "Cheldai",
+            "Heldai the Netophathite",
+            "Cheldai HaNetofati",
+            "חלדי",
+            "חלדי הנטפתי"
+          ],
+          "note": "He commands the twelfth monthly division; I Divrei HaYamim 27:15.",
+          "note_he": "הוא מפקד מחלקת החודש השנים עשר; דברי הימים א כז, טו."
+        },
+        {
+          "text": "Adina ben Shiza",
+          "tier": "obscure",
+          "aliases": [
+            "עדינא בן שיזא",
+            "Adina",
+            "Adina son of Shiza",
+            "Adina ben Shiza HaReuveni",
+            "עדינא"
+          ],
+          "note": "I Divrei HaYamim 11:42 explicitly calls Adina a Reuvenite chief and mentions thirty with him; this is more than mere warrior-roster membership.",
+          "note_he": "דברי הימים א יא, מב מציג את עדינא כראש לראובני ושלושים עמו; לא חברות ברשימת גיבורים בלבד."
+        },
+        {
+          "text": "Pelatyah ben Yishi",
+          "tier": "obscure",
+          "aliases": [
+            "פלטיה בן ישעי",
+            "Pelatiah",
+            "Pelatyah",
+            "Pelatiah son of Ishi",
+            "פלטיה"
+          ],
+          "note": "One of four named brothers leading 500 Shimonites to Mount Seir; I Divrei HaYamim 4:42-43.",
+          "note_he": "אחד מארבעת האחים העומדים בראש חמש מאות מבני שמעון להר שעיר; דברי הימים א ד, מב-מג."
+        },
+        {
+          "text": "Nearyah ben Yishi",
+          "tier": "obscure",
+          "aliases": [
+            "נעריה בן ישעי",
+            "Neariah",
+            "Nearyah",
+            "Neariah son of Ishi",
+            "נעריה"
+          ],
+          "note": "One of the four brothers leading the Shimonite expedition; I Divrei HaYamim 4:42-43.",
+          "note_he": "אחד מארבעת האחים המנהיגים את מסע בני שמעון; דברי הימים א ד, מב-מג."
+        },
+        {
+          "text": "Refayah ben Yishi",
+          "tier": "obscure",
+          "aliases": [
+            "רפיה בן ישעי",
+            "Rephaiah",
+            "Refayah",
+            "Rephaiah son of Ishi",
+            "רפיה"
+          ],
+          "note": "A named co-leader of the 500 Shimonites in I Divrei HaYamim 4:42-43.",
+          "note_he": "ממנהיגיהם הנקובים בשם של חמש מאות מבני שמעון; דברי הימים א ד, מב-מג."
+        },
+        {
+          "text": "Uziel ben Yishi",
+          "tier": "obscure",
+          "aliases": [
+            "עזיאל בן ישעי",
+            "Uzziel",
+            "Uziel",
+            "Uzziel son of Ishi",
+            "עזיאל"
+          ],
+          "note": "A named co-leader of the Shimonite expedition; I Divrei HaYamim 4:42-43.",
+          "note_he": "ממנהיגי מסע בני שמעון הנקובים בשם; דברי הימים א ד, מב-מג."
+        },
+        {
+          "text": "Amasai",
+          "tier": "uncommon",
+          "aliases": [
+            "עמשי",
+            "Amasay",
+            "Amasai Rosh HaShalishim",
+            "עמשי ראש השלישים",
+            "Amasai chief of the Thirty",
+            "ראש השלישים עמשי"
+          ],
+          "note": "I Divrei HaYamim 12:19 calls him chief of the Thirty and places David's new supporters among the heads of the band.",
+          "note_he": "דברי הימים א יב, יט מכנה אותו ראש השלישים ומתאר את צירוף התומכים לראשי הגדוד."
+        },
+        {
+          "text": "Achiezer ben HaShemaah",
+          "tier": "obscure",
+          "aliases": [
+            "אחיעזר בן השמעה",
+            "Ahiezer",
+            "Achiezer",
+            "Ahiezer son of Shemaah",
+            "אחיעזר"
+          ],
+          "note": "He is called the chief of the armed Benyaminite recruits; I Divrei HaYamim 12:2-3.",
+          "note_he": "הוא נקרא הראש בין המתגייסים החמושים מבנימין; דברי הימים א יב, ב-ג."
+        },
+        {
+          "text": "Yehoyada HaNagid",
+          "tier": "uncommon",
+          "aliases": [
+            "יהוידע הנגיד",
+            "Jehoiada the leader",
+            "Yehoyada leader of Aaronites",
+            "Jehoiada HaNagid",
+            "יהוידע נגיד לאהרן",
+            "Jehoiada leader of Aaronites"
+          ],
+          "note": "I Divrei HaYamim 12:28 names Yehoyada leading 3,700 Aharonites among the armed forces coming to David; not automatically identified with later same-name people.",
+          "note_he": "דברי הימים א יב, כח מציג את יהוידע בראש שלושת אלפים ושבע מאות לאהרן בבוא הכוחות לדוד; אין זיהוי אוטומטי עם בעלי שם זה אחרים."
+        },
+        {
+          "text": "Shofach",
+          "tier": "uncommon",
+          "aliases": [
+            "שופך",
+            "Shophach",
+            "Shofakh",
+            "Shophach commander",
+            "Shofach Sar Tzava",
+            "Shobach",
+            "Shovach",
+            "שובך"
+          ],
+          "note": "I Divrei HaYamim 19:16,18 explicitly calls Shofach Hadadezer's army commander. Shovach is the parallel name in Shmuel.",
+          "note_he": "דברי הימים א יט, טז ויח מכנה את שופך שר צבא הדדעזר; שובך הוא השם במקבילה בשמואל."
+        },
+        {
+          "text": "Aviyah Melekh Yehudah",
+          "tier": "uncommon",
+          "aliases": [
+            "אביה מלך יהודה",
+            "Abijah",
+            "Aviyah",
+            "Abijah king of Judah",
+            "אביה"
+          ],
+          "note": "He deploys 400,000 fighting men against Yaravam; II Divrei HaYamim 13:3.",
+          "note_he": "הוא עורך למלחמה ארבע מאות אלף אנשי חיל נגד ירבעם; דברי הימים ב יג, ג."
+        },
+        {
+          "text": "Yaravam ben Nevat",
+          "tier": "familiar",
+          "aliases": [
+            "ירבעם בן נבט",
+            "Jeroboam",
+            "Jeroboam I",
+            "Yerovam",
+            "Yaravam",
+            "ירבעם"
+          ],
+          "note": "II Divrei HaYamim 13:3 explicitly describes him deploying his army against Aviyah.",
+          "note_he": "דברי הימים ב יג, ג מתאר אותו במפורש עורך צבא מול אביה."
+        },
+        {
+          "text": "Asa",
+          "tier": "familiar",
+          "aliases": [
+            "אסא",
+            "King Asa",
+            "Asa HaMelekh",
+            "אסא המלך"
+          ],
+          "note": "Asa goes out against Zerach, deploys for battle, and leads pursuit; II Divrei HaYamim 14:8-12 in Jewish numbering.",
+          "note_he": "אסא יוצא מול זרח, עורך למלחמה ורודף עם העם; דברי הימים ב יד, ח-יב במספור העברי."
+        },
+        {
+          "text": "Zerach HaKushi",
+          "tier": "uncommon",
+          "aliases": [
+            "זרח הכושי",
+            "Zerah",
+            "Zerach",
+            "Zerah the Cushite",
+            "Zerah the Ethiopian",
+            "Zerach HaCushi",
+            "זרח"
+          ],
+          "note": "Zerach advances with a vast army and chariots against Asa; II Divrei HaYamim 14:8.",
+          "note_he": "זרח יוצא בראש חיל גדול ומרכבות נגד אסא; דברי הימים ב יד, ח."
+        },
+        {
+          "text": "Yehoshafat",
+          "tier": "familiar",
+          "aliases": [
+            "יהושפט",
+            "Jehoshaphat",
+            "Yehoshophat",
+            "King Jehoshaphat",
+            "יהושפט המלך"
+          ],
+          "note": "He directs the army's march and places singers ahead of the armed force; II Divrei HaYamim 20:20-21.",
+          "note_he": "הוא מנחה את יציאת הצבא ומעמיד משוררים לפני החלוץ; דברי הימים ב כ, כ-כא."
+        },
+        {
+          "text": "Adnah Sar Yehudah",
+          "tier": "obscure",
+          "aliases": [
+            "עדנה שר יהודה",
+            "Adnah the commander",
+            "Adnah HaSar",
+            "עדנה"
+          ],
+          "note": "He heads 300,000 under Yehoshafat; II Divrei HaYamim 17:14. Distinguish Adnach in David's Manassite contingent.",
+          "note_he": "הוא עומד בראש שלוש מאות אלף אצל יהושפט; דברי הימים ב יז, יד. יש להבדילו מעדנח שבאנשי מנשה לדוד."
+        },
+        {
+          "text": "Yehochanan HaSar",
+          "tier": "uncommon",
+          "aliases": [
+            "יהוחנן השר",
+            "Jehohanan",
+            "Yehochanan",
+            "Yehohanan",
+            "Yehochanan Sar Yehudah",
+            "יהוחנן"
+          ],
+          "note": "He commands 280,000 in Yehoshafat's army; II Divrei HaYamim 17:15. Bare Yochanan is ambiguous with the Gadite commander.",
+          "note_he": "הוא מפקד על מאתיים ושמונים אלף בצבא יהושפט; דברי הימים ב יז, טו. יוחנן לבדו עלול לציין גם את המפקד הגדי."
+        },
+        {
+          "text": "Amasyah ben Zichri",
+          "tier": "obscure",
+          "aliases": [
+            "עמסיה בן זכרי",
+            "Amasiah",
+            "Amasyah",
+            "Amasiah son of Zichri",
+            "עמסיה"
+          ],
+          "note": "He leads 200,000 mighty warriors in II Divrei HaYamim 17:16.",
+          "note_he": "הוא עומד בראש מאתיים אלף גיבורי חיל בדברי הימים ב יז, טז."
+        },
+        {
+          "text": "Elyada",
+          "tier": "uncommon",
+          "aliases": [
+            "אלידע",
+            "Eliada",
+            "Elyada HaBinyamini",
+            "Eliada the Benjaminite",
+            "אלידע מבנימין"
+          ],
+          "note": "He commands 200,000 armed Benyaminites; II Divrei HaYamim 17:17.",
+          "note_he": "הוא מפקד על מאתיים אלף נשקי קשת ומגן מבנימין; דברי הימים ב יז, יז."
+        },
+        {
+          "text": "Yehozavad",
+          "tier": "uncommon",
+          "aliases": [
+            "יהוזבד",
+            "Jehozabad",
+            "Yehozabad",
+            "Yehozavad Sar Binyamin",
+            "יהוזבד מפקד בנימין"
+          ],
+          "note": "He leads 180,000 equipped for war under Yehoshafat; II Divrei HaYamim 17:18. Not either Yozavad of I Divrei HaYamim 12:21.",
+          "note_he": "הוא עומד בראש מאה ושמונים אלף חלוצי צבא אצל יהושפט; דברי הימים ב יז, יח. אין זה יוזבד שבאנשי מנשה."
+        },
+        {
+          "text": "Yehoyada HaKohen",
+          "tier": "familiar",
+          "aliases": [
+            "יהוידע הכהן",
+            "Jehoiada the priest",
+            "Jehoiada high priest",
+            "יהוידע כהן גדול"
+          ],
+          "note": "He gives weapons and explicit operational orders to the armed captains during Yoash's accession; II Divrei HaYamim 23:4-10,14.",
+          "note_he": "הוא נותן נשק והוראות מבצעיות לשרי המאות בהמלכת יואש; דברי הימים ב כג, ד-י ויד."
+        },
+        {
+          "text": "Azaryahu ben Yerocham",
+          "tier": "obscure",
+          "aliases": [
+            "עזריהו בן ירחם",
+            "Azariah son of Jeroham",
+            "Azaryah ben Yerocham",
+            "עזריה בן ירוחם"
+          ],
+          "note": "One of the five named captains of hundreds in the armed restoration of Yoash; II Divrei HaYamim 23:1,9-10.",
+          "note_he": "אחד מחמשת שרי המאות הנקובים בשם בהמלכת יואש בכוח חמוש; דברי הימים ב כג, א וט-י."
+        },
+        {
+          "text": "Yishmael ben Yehochanan",
+          "tier": "obscure",
+          "aliases": [
+            "ישמעאל בן יהוחנן",
+            "Ishmael son of Jehohanan",
+            "Yishmael ben Yehohanan",
+            "ישמעאל"
+          ],
+          "note": "A named captain of hundreds taking part in the armed operation; II Divrei HaYamim 23:1,9-10.",
+          "note_he": "שר מאה הנקוב בשמו במבצע החמוש; דברי הימים ב כג, א וט-י."
+        },
+        {
+          "text": "Azaryahu ben Oved",
+          "tier": "obscure",
+          "aliases": [
+            "עזריהו בן עובד",
+            "Azariah son of Obed",
+            "Azaryah ben Oved",
+            "עזריה בן עובד"
+          ],
+          "note": "A separate captain of hundreds from Azaryahu ben Yerocham; II Divrei HaYamim 23:1,9-10.",
+          "note_he": "שר מאה אחר מעזריהו בן ירחם; דברי הימים ב כג, א וט-י."
+        },
+        {
+          "text": "Maaseyahu ben Adayahu",
+          "tier": "obscure",
+          "aliases": [
+            "מעשיהו בן עדיהו",
+            "Maaseiah son of Adaiah",
+            "Maaseyahu ben Adayah",
+            "מעשיה בן עדיה"
+          ],
+          "note": "One of the captains of hundreds in II Divrei HaYamim 23:1,9-10; distinguish Uziyahu's officer Maaseyahu.",
+          "note_he": "משרי המאות בדברי הימים ב כג, א וט-י; יש להבדילו ממעשיהו השוטר אצל עוזיהו."
+        },
+        {
+          "text": "Elishafat ben Zichri",
+          "tier": "obscure",
+          "aliases": [
+            "אלישפט בן זכרי",
+            "Elishaphat",
+            "Elishafat",
+            "Elishaphat son of Zichri",
+            "אלישפט"
+          ],
+          "note": "One of Yehoyada's named captains of hundreds; II Divrei HaYamim 23:1,9-10.",
+          "note_he": "אחד משרי המאות הנקובים בשם לצד יהוידע; דברי הימים ב כג, א וט-י."
+        },
+        {
+          "text": "Amatzyahu",
+          "tier": "uncommon",
+          "aliases": [
+            "אמציהו",
+            "Amaziah",
+            "Amatziah",
+            "Amatzyah",
+            "King Amaziah",
+            "אמציה"
+          ],
+          "note": "He musters and commands Judah's force and leads it to the Salt Valley; II Divrei HaYamim 25:5,11.",
+          "note_he": "הוא מכנס את צבא יהודה ומוליכו לגיא המלח; דברי הימים ב כה, ה ויא."
+        },
+        {
+          "text": "Chananyahu Sar Uziyahu",
+          "tier": "obscure",
+          "aliases": [
+            "חנניהו שר עוזיהו",
+            "Hananiah commander of Uzziah",
+            "Chananyahu Sar Uziyah",
+            "Hananiah Uzziah",
+            "חנניהו שר עזיהו",
+            "חנניהו"
+          ],
+          "note": "Uziyahu's fighting army is under Chananyahu's direction in II Divrei HaYamim 26:11. Distinguish other same-name men.",
+          "note_he": "צבא עוזיהו נמצא על יד חנניהו משרי המלך בדברי הימים ב כו, יא; יש להבחין בינו לבין בעלי שם זה אחרים."
+        },
+        {
+          "text": "Nechemyah",
+          "tier": "familiar",
+          "aliases": [
+            "נחמיה",
+            "Nehemiah",
+            "Nechemiah",
+            "Nechemyah ben Chachalyah",
+            "נחמיה בן חכליה"
+          ],
+          "note": "Nechemyah deploys armed defenders, gives orders, and establishes a rally signal; Nechemyah 4:7-14 in Jewish numbering.",
+          "note_he": "נחמיה מציב מגינים חמושים, נותן פקודות וקובע אות התכנסות; נחמיה ד, ז-יד במספור העברי."
+        },
+        {
+          "text": "Ezer HaGadi",
+          "tier": "obscure",
+          "aliases": [
+            "עזר הגדי",
+            "Ezer",
+            "Ezer the Gadite",
+            "עזר"
+          ],
+          "note": "The first Gadite in I Divrei HaYamim 12:10; verse 15 explicitly identifies these men as army chiefs. The fifth and tenth have similar but separately listed names.",
+          "note_he": "נמנה ברשימת המפקדים הגדים בדברי הימים א יב, י-יד; פסוק טו מכנה אותם ראשי הצבא. ירמיה החמישי וירמיהו העשירי נרשמים בנפרד."
+        },
+        {
+          "text": "Ovadyah HaGadi",
+          "tier": "obscure",
+          "aliases": [
+            "עובדיה הגדי",
+            "Obadiah the Gadite",
+            "Ovadyah",
+            "עבדיה",
+            "עובדיה"
+          ],
+          "note": "The second Gadite in I Divrei HaYamim 12:10; verse 15 explicitly identifies these men as army chiefs. The fifth and tenth have similar but separately listed names.",
+          "note_he": "נמנה ברשימת המפקדים הגדים בדברי הימים א יב, י-יד; פסוק טו מכנה אותם ראשי הצבא. ירמיה החמישי וירמיהו העשירי נרשמים בנפרד."
+        },
+        {
+          "text": "Eliav HaGadi",
+          "tier": "obscure",
+          "aliases": [
+            "אליאב הגדי",
+            "Eliab",
+            "Eliav",
+            "אליאב"
+          ],
+          "note": "The third Gadite in I Divrei HaYamim 12:10; verse 15 explicitly identifies these men as army chiefs. The fifth and tenth have similar but separately listed names.",
+          "note_he": "נמנה ברשימת המפקדים הגדים בדברי הימים א יב, י-יד; פסוק טו מכנה אותם ראשי הצבא. ירמיה החמישי וירמיהו העשירי נרשמים בנפרד."
+        },
+        {
+          "text": "Mishmanah",
+          "tier": "obscure",
+          "aliases": [
+            "משמנה",
+            "Mishmannah",
+            "Mishmana"
+          ],
+          "note": "The fourth Gadite in I Divrei HaYamim 12:11; verse 15 explicitly identifies these men as army chiefs. The fifth and tenth have similar but separately listed names.",
+          "note_he": "נמנה ברשימת המפקדים הגדים בדברי הימים א יב, י-יד; פסוק טו מכנה אותם ראשי הצבא. ירמיה החמישי וירמיהו העשירי נרשמים בנפרד."
+        },
+        {
+          "text": "Yirmeyah HaChamishi",
+          "tier": "obscure",
+          "aliases": [
+            "ירמיה החמישי",
+            "Jeremiah fifth Gadite",
+            "Yirmeyah HaGadi",
+            "ירמיה הגדי החמישי",
+            "Jeremiah the fifth Gadite"
+          ],
+          "note": "The fifth Gadite in I Divrei HaYamim 12:11; verse 15 explicitly identifies these men as army chiefs. The fifth and tenth have similar but separately listed names.",
+          "note_he": "נמנה ברשימת המפקדים הגדים בדברי הימים א יב, י-יד; פסוק טו מכנה אותם ראשי הצבא. ירמיה החמישי וירמיהו העשירי נרשמים בנפרד."
+        },
+        {
+          "text": "Atai",
+          "tier": "obscure",
+          "aliases": [
+            "עתי",
+            "Attai",
+            "Atay",
+            "עתי הגדי"
+          ],
+          "note": "The sixth Gadite in I Divrei HaYamim 12:12; verse 15 explicitly identifies these men as army chiefs. The fifth and tenth have similar but separately listed names.",
+          "note_he": "נמנה ברשימת המפקדים הגדים בדברי הימים א יב, י-יד; פסוק טו מכנה אותם ראשי הצבא. ירמיה החמישי וירמיהו העשירי נרשמים בנפרד."
+        },
+        {
+          "text": "Eliel HaGadi",
+          "tier": "obscure",
+          "aliases": [
+            "אליאל הגדי",
+            "Eliel",
+            "אליאל"
+          ],
+          "note": "The seventh Gadite in I Divrei HaYamim 12:12; verse 15 explicitly identifies these men as army chiefs. The fifth and tenth have similar but separately listed names.",
+          "note_he": "נמנה ברשימת המפקדים הגדים בדברי הימים א יב, י-יד; פסוק טו מכנה אותם ראשי הצבא. ירמיה החמישי וירמיהו העשירי נרשמים בנפרד."
+        },
+        {
+          "text": "Yochanan HaGadi",
+          "tier": "obscure",
+          "aliases": [
+            "יוחנן הגדי",
+            "Johanan the Gadite",
+            "Yochanan the Gadite",
+            "יוחנן הגדי השמיני"
+          ],
+          "note": "The eighth Gadite in I Divrei HaYamim 12:13; verse 15 explicitly identifies these men as army chiefs. The fifth and tenth have similar but separately listed names.",
+          "note_he": "נמנה ברשימת המפקדים הגדים בדברי הימים א יב, י-יד; פסוק טו מכנה אותם ראשי הצבא. ירמיה החמישי וירמיהו העשירי נרשמים בנפרד."
+        },
+        {
+          "text": "Elzavad",
+          "tier": "obscure",
+          "aliases": [
+            "אלזבד",
+            "Elzabad",
+            "Elzavad HaGadi"
+          ],
+          "note": "The ninth Gadite in I Divrei HaYamim 12:13; verse 15 explicitly identifies these men as army chiefs. The fifth and tenth have similar but separately listed names.",
+          "note_he": "נמנה ברשימת המפקדים הגדים בדברי הימים א יב, י-יד; פסוק טו מכנה אותם ראשי הצבא. ירמיה החמישי וירמיהו העשירי נרשמים בנפרד."
+        },
+        {
+          "text": "Yirmeyahu HaAsiri",
+          "tier": "obscure",
+          "aliases": [
+            "ירמיהו העשירי",
+            "Jeremiah tenth Gadite",
+            "Yirmeyahu HaGadi",
+            "ירמיהו הגדי העשירי",
+            "Jeremiah the tenth Gadite"
+          ],
+          "note": "The tenth Gadite in I Divrei HaYamim 12:14; verse 15 explicitly identifies these men as army chiefs. The fifth and tenth have similar but separately listed names.",
+          "note_he": "נמנה ברשימת המפקדים הגדים בדברי הימים א יב, י-יד; פסוק טו מכנה אותם ראשי הצבא. ירמיה החמישי וירמיהו העשירי נרשמים בנפרד."
+        },
+        {
+          "text": "Machbanai",
+          "tier": "obscure",
+          "aliases": [
+            "מכבני",
+            "Machbannai",
+            "Makhbanai",
+            "Machbanay",
+            "מכבני הגדי",
+            "Makbannai",
+            "Makbanai",
+            "Makbenai",
+            "מכבנאי"
+          ],
+          "note": "The eleventh Gadite in I Divrei HaYamim 12:14; verse 15 explicitly calls these men army chiefs. An easily overlooked commander, not merely an ordinary mighty-man roster member.",
+          "note_he": "המפקד הגדי האחד עשר בדברי הימים א יב, יד; פסוק טו מכנה את אנשי הרשימה במפורש ראשי הצבא. אין זו חברות ברשימת גיבורים בלבד."
+        },
+        {
+          "text": "Adnach",
+          "tier": "obscure",
+          "aliases": [
+            "עדנח",
+            "Adnah the Manassite",
+            "Adnach HaMenashi",
+            "עדנח המנשי"
+          ],
+          "note": "I Divrei HaYamim 12:21-22 names this Manassite among the chiefs of thousands and army officers joining David. The two Yozavads occupy separate positions in the same verse.",
+          "note_he": "דברי הימים א יב, כא-כב מונה אותו בראשי האלפים ממנשה ובשרים בצבא המצטרפים לדוד. שני יוזבד רשומים בנפרד באותו פסוק."
+        },
+        {
+          "text": "Yozavad HaRishon",
+          "tier": "obscure",
+          "aliases": [
+            "יוזבד הראשון",
+            "Jozabad first Manassite",
+            "Yozavad HaMenashi HaRishon",
+            "יוזבד המנשי הראשון"
+          ],
+          "note": "I Divrei HaYamim 12:21-22 names this Manassite among the chiefs of thousands and army officers joining David. The two Yozavads occupy separate positions in the same verse.",
+          "note_he": "דברי הימים א יב, כא-כב מונה אותו בראשי האלפים ממנשה ובשרים בצבא המצטרפים לדוד. שני יוזבד רשומים בנפרד באותו פסוק."
+        },
+        {
+          "text": "Yediael",
+          "tier": "obscure",
+          "aliases": [
+            "ידיעאל",
+            "Jediael",
+            "Yediael HaMenashi",
+            "ידיעאל המנשי"
+          ],
+          "note": "I Divrei HaYamim 12:21-22 names this Manassite among the chiefs of thousands and army officers joining David. The two Yozavads occupy separate positions in the same verse.",
+          "note_he": "דברי הימים א יב, כא-כב מונה אותו בראשי האלפים ממנשה ובשרים בצבא המצטרפים לדוד. שני יוזבד רשומים בנפרד באותו פסוק."
+        },
+        {
+          "text": "Michael HaMenashi",
+          "tier": "obscure",
+          "aliases": [
+            "מיכאל המנשי",
+            "Michael",
+            "Mikhael",
+            "מיכאל"
+          ],
+          "note": "I Divrei HaYamim 12:21-22 names this Manassite among the chiefs of thousands and army officers joining David. The two Yozavads occupy separate positions in the same verse.",
+          "note_he": "דברי הימים א יב, כא-כב מונה אותו בראשי האלפים ממנשה ובשרים בצבא המצטרפים לדוד. שני יוזבד רשומים בנפרד באותו פסוק."
+        },
+        {
+          "text": "Yozavad HaSheni",
+          "tier": "obscure",
+          "aliases": [
+            "יוזבד השני",
+            "Jozabad second Manassite",
+            "Yozavad HaMenashi HaSheni",
+            "יוזבד המנשי השני"
+          ],
+          "note": "I Divrei HaYamim 12:21-22 names this Manassite among the chiefs of thousands and army officers joining David. The two Yozavads occupy separate positions in the same verse.",
+          "note_he": "דברי הימים א יב, כא-כב מונה אותו בראשי האלפים ממנשה ובשרים בצבא המצטרפים לדוד. שני יוזבד רשומים בנפרד באותו פסוק."
+        },
+        {
+          "text": "Elihu HaMenashi",
+          "tier": "obscure",
+          "aliases": [
+            "אליהוא המנשי",
+            "Elihu",
+            "אליהוא"
+          ],
+          "note": "I Divrei HaYamim 12:21-22 names this Manassite among the chiefs of thousands and army officers joining David. The two Yozavads occupy separate positions in the same verse.",
+          "note_he": "דברי הימים א יב, כא-כב מונה אותו בראשי האלפים ממנשה ובשרים בצבא המצטרפים לדוד. שני יוזבד רשומים בנפרד באותו פסוק."
+        },
+        {
+          "text": "Tziltai",
+          "tier": "obscure",
+          "aliases": [
+            "צלתי",
+            "Zillethai",
+            "Tsiltai",
+            "Tziltay",
+            "צלתי המנשי"
+          ],
+          "note": "I Divrei HaYamim 12:21-22 names this Manassite among the chiefs of thousands and army officers joining David. The two Yozavads occupy separate positions in the same verse.",
+          "note_he": "דברי הימים א יב, כא-כב מונה אותו בראשי האלפים ממנשה ובשרים בצבא המצטרפים לדוד. שני יוזבד רשומים בנפרד באותו פסוק."
+        },
+        {
+          "text": "Aryoch",
+          "tier": "pearl",
+          "aliases": [
+            "אריוך",
+            "Arioch",
+            "Aryokh",
+            "Ariokh",
+            "Aryok",
+            "Ariok",
+            "Arioch the captain of the guard",
+            "Aryoch Rav Tabachaya",
+            "Aryoch Sar HaTabachim",
+            "אריוך שר הטבחים",
+            "אריוך רב טבחיא"
+          ],
+          "note": "Daniel 2:14 explicitly calls Aryoch rav tabachaya, captain of the royal guard, sent to execute Babylon's sages. This is Daniel's Aryoch, not the king of Ellasar in Bereishis.",
+          "note_he": "דניאל ב, יד מכנה את אריוך במפורש רב טבחיא של המלך, היוצא להרוג את חכמי בבל. זהו אריוך שבדניאל, ולא מלך אלסר שבבראשית."
+        },
+        {
+          "text": "Nevuchadnetzar",
+          "tier": "familiar",
+          "aliases": [
+            "נבוכדנאצר",
+            "Nebuchadnezzar",
+            "Nebuchadrezzar",
+            "Nevuchadnezzar",
+            "Nevukhadnetzar",
+            "Nevuchadnetzer",
+            "נבוכדנצר",
+            "נבוכדראצר"
+          ],
+          "note": "Daniel 1:1 describes his siege of Jerusalem; 3:20 explicitly has him command soldiers of his army to bind Chananyah, Mishael, and Azaryah and cast them into the furnace.",
+          "note_he": "דניאל א, א מתאר את המצור שהטיל על ירושלים; ג, כ מציין במפורש שהוא מצווה על גיבורי צבאו לכפות את חנניה, מישאל ועזריה ולהשליכם לכבשן."
+        },
+        {
+          "text": "Rechavam",
+          "tier": "uncommon",
+          "aliases": [
+            "רחבעם",
+            "Rehoboam",
+            "Rechav'am",
+            "Rekhavam",
+            "Rechavam ben Shlomo",
+            "רחבעם בן שלמה"
+          ],
+          "note": "II Divrei HaYamim 11:1-4 has Rechavam muster 180,000 warriors to fight Israel, then stand down at Hashem's command. Actual combat is not required for command of an assembled army.",
+          "note_he": "דברי הימים ב יא, א-ד מתאר את כינוסם של מאה ושמונים אלף לוחמים בידי רחבעם למלחמה בישראל ואת ביטול המסע בציווי ה'. פיקוד על כוח מכונס אינו מחייב קרב בפועל."
+        },
+        {
+          "text": "Shishak",
+          "tier": "uncommon",
+          "aliases": [
+            "שישק",
+            "Shishaq",
+            "Shishak Melekh Mitzrayim",
+            "Shishak king of Egypt",
+            "שישק מלך מצרים"
+          ],
+          "note": "II Divrei HaYamim 12:2-4 describes Shishak advancing with 1,200 chariots, 60,000 horsemen, and innumerable troops, taking Judah's fortified cities and reaching Jerusalem.",
+          "note_he": "דברי הימים ב יב, ב-ד מתאר את שישק העולה עם אלף ומאתיים מרכבות, שישים אלף פרשים ועם רב, לוכד את ערי המצור של יהודה ומגיע לירושלים."
+        },
+        {
+          "text": "Achav",
+          "tier": "uncommon",
+          "aliases": [
+            "אחאב",
+            "Ahab",
+            "Akhav",
+            "Achav ben Omri",
+            "Ahab son of Omri",
+            "אחאב בן עמרי"
+          ],
+          "note": "In II Divrei HaYamim 18:3, Yehoshafat places his troops alongside Achav's for the Ramot Gilad campaign; verses 28-29 describe their march and Achav's battle plan to fight disguised.",
+          "note_he": "בדברי הימים ב יח, ג יהושפט מעמיד את אנשיו לצד אנשי אחאב למסע לרמות גלעד; פסוקים כח-כט מתארים את עלייתם למלחמה ואת תוכנית אחאב להילחם בתחפושת."
+        },
+        {
+          "text": "Yehoram Melekh Yehudah",
+          "tier": "uncommon",
+          "aliases": [
+            "יהורם מלך יהודה",
+            "Yehoram",
+            "Jehoram",
+            "Joram",
+            "Jehoram king of Judah",
+            "Yehoram ben Yehoshafat",
+            "יהורם",
+            "יהורם בן יהושפט",
+            "יורם"
+          ],
+          "note": "II Divrei HaYamim 21:9 has Yehoram advance with his officers and all his chariots and attack the surrounding Edomites by night. This is Yehoram of Judah, not the same-named king of Israel.",
+          "note_he": "דברי הימים ב כא, ט מתאר את יהורם היוצא עם שריו וכל הרכב ומכה בלילה באדומים הסובבים אותו. זהו יהורם מלך יהודה, ולא מלך ישראל בעל אותו השם."
+        },
+        {
+          "text": "Yoash Melekh Yisrael",
+          "tier": "uncommon",
+          "aliases": [
+            "יואש מלך ישראל",
+            "Yoash",
+            "Joash",
+            "Jehoash",
+            "Yehoash",
+            "Joash king of Israel",
+            "Jehoash king of Israel",
+            "Yoash ben Yehoachaz",
+            "יואש",
+            "יהואש",
+            "יואש בן יהואחז"
+          ],
+          "note": "II Divrei HaYamim 25:21-23 describes Yoash leading Israel's campaign against Amatzyahu, routing Judah and capturing its king. This is Yoash of Israel, not Yoash of Judah.",
+          "note_he": "דברי הימים ב כה, כא-כג מתאר את מסע יואש מלך ישראל נגד אמציהו, את תבוסת יהודה ואת תפיסת מלכה. זהו יואש מלך ישראל, ולא יואש מלך יהודה."
+        },
+        {
+          "text": "Uziyahu",
+          "tier": "uncommon",
+          "aliases": [
+            "עזיהו",
+            "Uzziah",
+            "Uziah",
+            "Uziyah",
+            "Uzziahu",
+            "Uziyahu Melekh Yehudah",
+            "Uzziah king of Judah",
+            "עוזיהו",
+            "עזיה",
+            "עוזיה"
+          ],
+          "note": "II Divrei HaYamim 26:6 describes his campaign against Philistine cities; 26:11-14 explicitly describes his organized army, its command structure, and the weapons he provides.",
+          "note_he": "דברי הימים ב כו, ו מתאר את מלחמתו בערי פלשתים; כו, יא-יד מתאר במפורש את צבאו המאורגן, את שרשרת הפיקוד ואת כלי הנשק שהוא מכין ללוחמים."
+        },
+        {
+          "text": "Sancheriv",
+          "tier": "familiar",
+          "aliases": [
+            "סנחריב",
+            "Sennacherib",
+            "Sanheriv",
+            "Sankheriv",
+            "Sancherib",
+            "Sancheriv Melekh Ashur",
+            "Sennacherib king of Assyria",
+            "סנחריב מלך אשור"
+          ],
+          "note": "II Divrei HaYamim 32:1 describes Sancheriv invading Judah and encamping against its fortified cities; 32:9 places him at Lachish with his force while he sends officers to Jerusalem.",
+          "note_he": "דברי הימים ב לב, א מתאר את סנחריב הפולש ליהודה וחונה על ערי המצור; לב, ט מציב אותו בלכיש וכל ממשלתו עמו, בשעה שהוא שולח שליחים לירושלים."
+        },
+        {
+          "text": "Chizkiyahu",
+          "tier": "uncommon",
+          "aliases": [
+            "חזקיהו",
+            "Hezekiah",
+            "Chizkiyah",
+            "Chizkiya",
+            "Chizkiyahu HaMelekh",
+            "Hizkiyahu",
+            "Yechizkiyahu",
+            "Yechezkiyahu",
+            "יחזקיהו",
+            "חזקיה",
+            "חזקיהו המלך"
+          ],
+          "note": "II Divrei HaYamim 32:5-8 describes Chizkiyahu preparing weapons, appointing military commanders, and assembling and addressing the defenders against Assyria, not merely holding royal office.",
+          "note_he": "דברי הימים ב לב, ה-ח מתאר את חזקיהו מכין נשק, ממנה שרי מלחמות ומכנס ומעודד את המגינים מול אשור; הזכאות אינה נובעת מתואר המלך בלבד."
+        },
+        {
+          "text": "Necho",
+          "tier": "uncommon",
+          "aliases": [
+            "נכו",
+            "Neco",
+            "Nekho",
+            "Paroh Necho",
+            "Paro Necho",
+            "Pharaoh Necho",
+            "Pharaoh Neco",
+            "Necho Melekh Mitzrayim",
+            "Necho king of Egypt",
+            "פרעה נכו",
+            "פרעה נכה",
+            "נכה",
+            "נכו מלך מצרים"
+          ],
+          "note": "II Divrei HaYamim 35:20-24 describes Necho's campaign toward Carchemish and his confrontation with Yoshiyahu at Megiddo; his eligibility rests on this military expedition, not kingship alone.",
+          "note_he": "דברי הימים ב לה, כ-כד מתאר את מסע נכו למלחמה בכרכמיש ואת העימות עם יאשיהו במגידו; הזכאות נובעת מהמסע הצבאי ולא ממלוכתו בלבד."
+        },
+        {
+          "text": "Yoshiyahu",
+          "tier": "uncommon",
+          "aliases": [
+            "יאשיהו",
+            "Josiah",
+            "Yoshiyah",
+            "Yoshiyahu HaMelekh",
+            "Yoshiyahu Melekh Yehudah",
+            "Josiah king of Judah",
+            "יאשיה",
+            "יאשיהו המלך"
+          ],
+          "note": "II Divrei HaYamim 35:20-24 describes Yoshiyahu going out against Necho and entering battle at Megiddo, where he is wounded. This military expedition, rather than kingship alone, establishes eligibility.",
+          "note_he": "דברי הימים ב לה, כ-כד מתאר את יאשיהו היוצא נגד נכו ובא להילחם במגידו, שם הוא נפצע. הזכאות מבוססת על המסע הצבאי ולא על מלוכה בלבד."
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "prompt": "Name a misfortune affecting rented farmland discussed in Mishnah Bava Metzia. Explicit neglect-related damage also counts; repeated descriptions of the same damage count together.",
+      "prompt_he": "ציינו פגע בשדה שכור הנידון במשנה בבא מציעא. גם נזק מפורש עקב הזנחה נכלל; תיאורים חוזרים של אותו נזק נחשבים יחד.",
+      "category": "Mishnah",
+      "question_type": "attribute_or_action",
+      "difficulty": "medium",
+      "provenance": "ai_draft",
+      "answers": [
+        {
+          "text": "Yavash HaMaayan",
+          "tier": "familiar",
+          "aliases": [
+            "יבש המעיין",
+            "dried spring",
+            "spring drying up",
+            "water source dries up",
+            "loss of irrigation",
+            "drought",
+            "Yavesh HaMaayan",
+            "Yavash Hamayan",
+            "התייבשות המעיין",
+            "בצורת",
+            "אובדן מי השקיה"
+          ],
+          "note": "Mishnah Bava Metzia 9:2 discusses an irrigation spring drying up. Rent reduction depends on the wording of the lease; drought is accepted as shorthand for this water loss.",
+          "note_he": "משנה בבא מציעא ט, ב דנה בייבוש המעיין. הפחתת החכירה תלויה בניסוח ההסכם; בצורת מתקבלת כקיצור לאובדן ההשקיה הזה."
+        },
+        {
+          "text": "Nikatzatz HaIlan",
+          "tier": "familiar",
+          "aliases": [
+            "נקצץ האילן",
+            "tree cut down",
+            "trees cut down",
+            "tree damage",
+            "loss of trees",
+            "Niktsats HaIlan",
+            "כריתת העץ",
+            "קיצוץ האילן",
+            "נזק לעצים"
+          ],
+          "note": "Mishnah Bava Metzia 9:2 discusses the rented field's tree being cut down; the specified field and contract wording affect the ruling.",
+          "note_he": "משנה בבא מציעא ט, ב דנה בקציצת אילן השדה; זיהוי השדה וניסוח ההסכם משפיעים על הדין."
+        },
+        {
+          "text": "Hovaras HaSadeh",
+          "tier": "pearl",
+          "aliases": [
+            "הוברת השדה",
+            "leaving field fallow",
+            "failure to cultivate",
+            "uncultivated field",
+            "Hovarat HaSadeh",
+            "Hovaras Hasodeh",
+            "הובירה",
+            "שדה בור",
+            "אי עיבוד השדה"
+          ],
+          "note": "Mishnah Bava Metzia 9:3 discusses the tenant leaving the field uncultivated and liability based on its expected yield. This is neglect, not a natural disaster.",
+          "note_he": "משנה בבא מציעא ט, ג דנה בהוברת השדה ובתשלום לפי יבולה הראוי. זו הזנחה ולא אסון טבע."
+        },
+        {
+          "text": "Aliyas Asavim",
+          "tier": "uncommon",
+          "aliases": [
+            "עליית עשבים",
+            "weeds",
+            "weed infestation",
+            "weed growth",
+            "failure to weed",
+            "Aliyat Asavim",
+            "Aliyas Asovim",
+            "עשבים שוטים",
+            "עשבים",
+            "אי ניכוש",
+            "tenant does not weed the field",
+            "החוכר לא ניכש",
+            "Aliyas HaAsavim"
+          ],
+          "note": "Mishnah Bava Metzia 9:4 refuses a tenant's demand to skip weeding even while paying rent: the owner fears a field overrun with weeds after the tenant leaves.",
+          "note_he": "משנה בבא מציעא ט, ד אינה מקבלת סירוב לנכש אף שהחוכר משלם: בעל השדה חושש שהשדה יעלה עשבים לאחר עזיבתו."
+        },
+        {
+          "text": "Miut HaYevul",
+          "tier": "uncommon",
+          "aliases": [
+            "מיעוט היבול",
+            "poor yield",
+            "low yield",
+            "unproductive field",
+            "לא עשתה",
+            "יבול מועט",
+            "שדה שלא עשתה"
+          ],
+          "note": "Mishnah Bava Metzia 9:5 considers a field producing very little and how much yield still requires continued tending; the Tanna Kamma and Rabbi Yehudah use different thresholds.",
+          "note_he": "משנה בבא מציעא ט, ה דנה בשדה שממעטת להניב ובסף המחייב המשך טיפול; תנא קמא ורבי יהודה מציעים שיעורים שונים."
+        },
+        {
+          "text": "Achilas Chagav",
+          "tier": "familiar",
+          "aliases": [
+            "אכילת חגב",
+            "locusts",
+            "locust infestation",
+            "locust damage",
+            "locust plague",
+            "Achilat Chagav",
+            "ארבה",
+            "חגב",
+            "מכת ארבה",
+            "אכלה חגב"
+          ],
+          "note": "Mishnah Bava Metzia 9:6 discusses locusts consuming the crop. Rent reduction depends on regional disaster status, with Rabbi Yehudah's further qualification for money rent.",
+          "note_he": "משנה בבא מציעא ט, ו דנה בחגב האוכל את התבואה. ההפחתה תלויה במכת מדינה, ורבי יהודה מוסיף סייג בחכירה במעות."
+        },
+        {
+          "text": "Shidafon",
+          "tier": "familiar",
+          "aliases": [
+            "שידפון",
+            "blight",
+            "wind damage",
+            "blasted crop",
+            "crop withering",
+            "Shiddafon",
+            "Shidofon",
+            "שדפון",
+            "נשדפה",
+            "שדיפת התבואה"
+          ],
+          "note": "Mishnah Bava Metzia 9:6 discusses a blasted or withered crop. The generic crop damage in 9:7 is not counted again as a new named calamity.",
+          "note_he": "משנה בבא מציעא ט, ו דנה בתבואה שנשדפה. האזכור הכללי של תבואה שלקתה בט, ז אינו נספר שוב כפגע מוגדר אחר."
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "prompt": "Name a place or situation the Bavli discusses avoiding for prayer. Explicit prayer restrictions, warnings, and a named sage's stated avoidance count; some are qualified or disputed.",
+      "prompt_he": "ציינו מקום או מצב שהתלמוד הבבלי דן בהימנעות מתפילה בו. גם הגבלה, אזהרה או הימנעות מפורשת של חכם נכללות; חלקן מסויגות או שנויות במחלוקת.",
+      "category": "Gemara",
+      "question_type": "ritual_item_or_practice",
+      "difficulty": "easy",
+      "provenance": "ai_draft",
+      "answers": [
+        {
+          "text": "Churvah",
+          "tier": "familiar",
+          "aliases": [
+            "חורבה",
+            "ruin",
+            "ruins",
+            "abandoned ruin",
+            "Churva",
+            "Hurva",
+            "Churban building",
+            "חורבות",
+            "חורבה נטושה"
+          ],
+          "note": "Berachos 3a warns against entering a ruin to pray; the discussion cites suspicion, collapse, and harmful spirits. These reasons are not three separate places.",
+          "note_he": "ברכות ג ע״א מזהיר מכניסה לחורבה לתפילה ודן בחשד, מפולת ומזיקים; הטעמים אינם שלושה מקומות נפרדים."
+        },
+        {
+          "text": "Makom Gavoah",
+          "tier": "uncommon",
+          "aliases": [
+            "מקום גבוה",
+            "high place",
+            "elevated place",
+            "raised platform",
+            "standing on furniture",
+            "Makom Gavoha",
+            "Makom Govoa",
+            "מקום מוגבה",
+            "עמידה על כיסא",
+            "מקום גבוה לתפילה"
+          ],
+          "note": "Berachos 10b says not to stand on a chair, stool, or elevated place to pray, but in a low place, expressing humility.",
+          "note_he": "ברכות י ע״ב מורה שלא לעמוד על כיסא, שרפרף או מקום גבוה לתפילה, אלא במקום נמוך המבטא ענווה."
+        },
+        {
+          "text": "Bikah",
+          "tier": "uncommon",
+          "aliases": [
+            "בקעה",
+            "open field",
+            "open valley",
+            "exposed field",
+            "Bika",
+            "Bik'ah",
+            "שדה פתוח",
+            "מקום פרוץ",
+            "תפילה בבקעה"
+          ],
+          "note": "Berachos 34b criticizes praying in an open valley. Later explanations qualify the case; this is not a claim that every outdoor prayer is forbidden.",
+          "note_he": "ברכות לד ע״ב מבקר תפילה בבקעה. הפירושים מסייגים את המקרה; אין כאן קביעה שכל תפילה בחוץ אסורה."
+        },
+        {
+          "text": "Beis HaKisei",
+          "tier": "familiar",
+          "aliases": [
+            "בית הכיסא",
+            "bathroom",
+            "toilet",
+            "lavatory",
+            "Beit Hakisei",
+            "Beis Hakise",
+            "בית הכסא",
+            "שירותים"
+          ],
+          "note": "Shabbos 10a explicitly prohibits prayer in a used toilet even without feces present; a merely designated, never-used site is separately discussed.",
+          "note_he": "שבת י ע״א אוסר תפילה בבית כיסא משומש גם כשאין בו צואה; מקום חדש שרק יועד לכך נידון בנפרד."
+        },
+        {
+          "text": "Beis HaMerchatz",
+          "tier": "uncommon",
+          "aliases": [
+            "בית המרחץ",
+            "bathhouse",
+            "bathing room",
+            "Beit Hamerchatz",
+            "חדר רחצה",
+            "מרחץ"
+          ],
+          "note": "Shabbos 10a prohibits prayer in the intermediate and inner bathhouse rooms; the fully clothed outer room is permitted. New, unused rooms are separately discussed.",
+          "note_he": "שבת י ע״א אוסר תפילה בחדרי המרחץ האמצעי והפנימי, ומתיר בחיצון שבו לבושים. מרחץ חדש שלא השתמשו בו נידון בנפרד."
+        },
+        {
+          "text": "Keneged Tzoah",
+          "tier": "surface",
+          "aliases": [
+            "כנגד צואה",
+            "feces",
+            "excrement",
+            "faeces",
+            "near feces",
+            "dirty place",
+            "Keneged Tzoa",
+            "Tzoah",
+            "Tzoa",
+            "צואה",
+            "ליד צואה",
+            "מקום מטונף"
+          ],
+          "note": "Berachos 22b and 25a-26a discuss prayer near feces, with sight, distance, source, and domain qualifications; a generic dirty-place answer maps here, not to every speck of dust.",
+          "note_he": "ברכות כב ע״ב וכה-כו דנים בתפילה ליד צואה לפי ראייה, מרחק ורשות; לכלוך כללי מתקבל כקיצור לטינוף זה, לא לאבק רגיל."
+        },
+        {
+          "text": "Mei Raglayim",
+          "tier": "familiar",
+          "aliases": [
+            "מי רגליים",
+            "urine",
+            "near urine",
+            "urine on ground",
+            "Mei Raglaim",
+            "מי רגלים",
+            "שתן",
+            "ליד שתן"
+          ],
+          "note": "Berachos 26a discusses distancing from urine and explicitly applies the distance principles to prayer. Existing urine is distinct from active urination.",
+          "note_he": "ברכות כו ע״א דן בהרחקה ממי רגליים ומחיל את הדין גם על תפילה. שתן קיים שונה מהשתנה בשעת התפילה."
+        },
+        {
+          "text": "Reiach Ra",
+          "tier": "familiar",
+          "aliases": [
+            "ריח רע",
+            "bad smell",
+            "foul smell",
+            "foul odor",
+            "offensive odour",
+            "Reiakh Ra",
+            "Reiach Rah",
+            "ריח מסריח",
+            "סירחון"
+          ],
+          "note": "Berachos 25a discusses a foul odor with a source, and 24b the odor from flatulence, with differing distance and interruption details.",
+          "note_he": "ברכות כה ע״א דן בריח רע שיש לו עיקר וכד ע״ב בריח הפחה, עם פרטי הרחקה והפסקה שונים."
+        },
+        {
+          "text": "Nitzrach LiNekavav",
+          "tier": "surface",
+          "aliases": [
+            "נצרך לנקביו",
+            "needing the bathroom",
+            "need to relieve oneself",
+            "full bladder",
+            "need to use toilet",
+            "צריך לשירותים",
+            "צריך לנקביו",
+            "צורך להתפנות",
+            "HaNitzrach LiNekavav",
+            "need the bathroom",
+            "praying with a full bladder"
+          ],
+          "note": "Berachos 23a says one needing to relieve himself should not pray; the ability to restrain oneself qualifies the after-the-fact result.",
+          "note_he": "ברכות כג ע״א אומר שהנצרך לנקביו לא יתפלל; היכולת להעמיד את עצמו מסייגת את הדין בדיעבד."
+        },
+        {
+          "text": "Shoses Al Birkav",
+          "tier": "uncommon",
+          "aliases": [
+            "שותת על ברכיו",
+            "urinating during prayer",
+            "urine running down legs",
+            "active urination",
+            "Shoteit Al Birkav",
+            "שותת",
+            "משתין בשעת התפילה",
+            "שתן זולג על רגליו"
+          ],
+          "note": "Berachos 22b requires pausing when urine flows onto one's knees, then discusses where prayer resumes.",
+          "note_he": "ברכות כב ע״ב מצריך הפסקה כשמי רגליים שותתים על ברכיו, ודן מהיכן חוזר לתפילה."
+        },
+        {
+          "text": "Hafachah BiTefillah",
+          "tier": "uncommon",
+          "aliases": [
+            "הפחה בתפילה",
+            "passing wind",
+            "flatulence",
+            "breaking wind",
+            "Hafacha Bitefillah",
+            "הפחת רוח",
+            "הפחה",
+            "נפיחה"
+          ],
+          "note": "Berachos 24b discusses moving away, waiting for the odor to cease, and resuming when one must pass wind during prayer.",
+          "note_he": "ברכות כד ע״ב דן בהתרחקות, בהמתנה עד שיכלה הריח ובחזרה כאשר נזקקים להפיח בתפילה."
+        },
+        {
+          "text": "Shikrus",
+          "tier": "familiar",
+          "aliases": [
+            "שכרות",
+            "drunk",
+            "intoxicated",
+            "drunkenness",
+            "tipsy",
+            "Shikrut",
+            "Shikhrut",
+            "שיכור",
+            "שתוי",
+            "שכרות מיין"
+          ],
+          "note": "Berachos 31a and Eruvin 64a prohibit prayer while intoxicated. Eruvin distinguishes someone who has drunk from someone too drunk to speak properly before a king.",
+          "note_he": "ברכות לא ע״א ועירובין סד ע״א אוסרים תפילה בשכרות; בעירובין מבחינים בין שתוי לשיכור שאינו יכול לדבר לפני מלך."
+        },
+        {
+          "text": "Atzvus",
+          "tier": "familiar",
+          "aliases": [
+            "עצבות",
+            "sadness",
+            "sorrow",
+            "depression",
+            "Atzvut",
+            "עצב",
+            "מתוך עצבות"
+          ],
+          "note": "Berachos 31a says not to begin prayer from an atmosphere of sadness, but from the joy of a mitzvah; this is a preparation teaching, not a ban on a sad person's prayer.",
+          "note_he": "ברכות לא ע״א מורה לא לעמוד לתפילה מתוך עצבות אלא משמחת מצווה; זו הוראת הכנה ולא פסילה גורפת של תפילת אדם עצוב."
+        },
+        {
+          "text": "Atzlus",
+          "tier": "uncommon",
+          "aliases": [
+            "עצלות",
+            "laziness",
+            "sloth",
+            "Atzlut",
+            "עצלנות",
+            "מתוך עצלות"
+          ],
+          "note": "Laziness is one of the states from which not to begin prayer in Berachos 31a.",
+          "note_he": "עצלות היא מן המצבים שמתוכם אין לעמוד לתפילה בברכות לא ע״א."
+        },
+        {
+          "text": "Sechok",
+          "tier": "familiar",
+          "aliases": [
+            "שחוק",
+            "laughter",
+            "laughing",
+            "Sechok before prayer",
+            "צחוק",
+            "מתוך שחוק"
+          ],
+          "note": "Berachos 31a lists laughter among unsuitable immediate preludes to prayer; it recommends the joy of a mitzvah instead.",
+          "note_he": "ברכות לא ע״א מונה שחוק כהכנה בלתי ראויה לתפילה ומעדיף שמחת מצווה."
+        },
+        {
+          "text": "Sichah",
+          "tier": "uncommon",
+          "aliases": [
+            "שיחה",
+            "conversation",
+            "idle conversation",
+            "chatting",
+            "Sicha",
+            "פטפוט",
+            "שיחת חולין",
+            "מתוך שיחה"
+          ],
+          "note": "Berachos 31a says not to rise to pray directly from conversation; the rule concerns the transition into prayer.",
+          "note_he": "ברכות לא ע״א אומר שלא לעמוד לתפילה מתוך שיחה; ההוראה נוגעת למעבר אל התפילה."
+        },
+        {
+          "text": "Kalus Rosh",
+          "tier": "familiar",
+          "aliases": [
+            "קלות ראש",
+            "frivolity",
+            "levity",
+            "lightheaded joking",
+            "Kalut Rosh",
+            "ליצנות",
+            "מתוך קלות ראש"
+          ],
+          "note": "Frivolity is separately listed in Berachos 31a among unsuitable states from which to begin prayer.",
+          "note_he": "קלות ראש נמנית בנפרד בברכות לא ע״א בין המצבים שאין לעמוד מתוכם לתפילה."
+        },
+        {
+          "text": "Devarim Betelim",
+          "tier": "uncommon",
+          "aliases": [
+            "דברים בטלים",
+            "idle matters",
+            "pointless matters",
+            "purposeless matters",
+            "Devorim Beteilim",
+            "Dvarim Betelim",
+            "דברי בטלה",
+            "עיסוק בדברים בטלים"
+          ],
+          "note": "Berachos 31a separately lists purposeless matters; group synonymous descriptions here rather than awarding extra answers for paraphrases.",
+          "note_he": "ברכות לא ע״א מונה בנפרד דברים בטלים; ניסוחים נרדפים מאוחדים לתשובה אחת."
+        },
+        {
+          "text": "Din VeDavar Halachah",
+          "tier": "uncommon",
+          "aliases": [
+            "דין ודבר הלכה",
+            "legal deliberation",
+            "unresolved halachic discussion",
+            "Torah debate",
+            "Din Vedvar Halacha",
+            "דיון הלכתי",
+            "דבר הלכה",
+            "דין תורה"
+          ],
+          "note": "Berachos 31a advises not beginning prayer directly from judgment or a halachic discussion; a settled halachah is the stated exception.",
+          "note_he": "ברכות לא ע״א מורה שלא לעמוד לתפילה מתוך דין או דבר הלכה, אך מציין הלכה פסוקה כחריג."
+        },
+        {
+          "text": "Daas SheEinah Meyusheves",
+          "tier": "uncommon",
+          "aliases": [
+            "דעת שאינה מיושבת",
+            "unsettled mind",
+            "mental agitation",
+            "anger",
+            "angry",
+            "Daat SheEina Meyushevet",
+            "כעס",
+            "דעת לא מיושבת",
+            "בלבול הדעת"
+          ],
+          "note": "Eruvin 65a warns against prayer with an unsettled mind and tells of Rabbi Chanina not praying on a day of anger. These are grouped, not two independent answers.",
+          "note_he": "עירובין סה ע״א מזהיר מדעת שאינה מיושבת ומספר על רבי חנינא ביום כעס; המצבים מאוחדים לתשובה אחת."
+        },
+        {
+          "text": "Tirchas HaDerekh",
+          "tier": "uncommon",
+          "aliases": [
+            "טרחת הדרך",
+            "travel fatigue",
+            "exhaustion after a journey",
+            "returning from a journey",
+            "Tirchat HaDerech",
+            "Tirchas Haderech",
+            "עייפות מהדרך",
+            "הבא מן הדרך"
+          ],
+          "note": "Eruvin 65a records delaying prayer after an exhausting journey, including a three-day practice. This is a Talmudic concentration discussion, not a universal contemporary exemption.",
+          "note_he": "עירובין סה ע״א מתאר דחיית תפילה אחרי דרך קשה ואף מנהג שלושה ימים; אין זו הוראת פטור מעשית גורפת לימינו."
+        },
+        {
+          "text": "Bayis SheYesh Bo Shekhar",
+          "tier": "obscure",
+          "aliases": [
+            "בית שיש בו שכר",
+            "house with beer",
+            "beer in the room",
+            "smell of beer",
+            "Bayit Sheyesh Bo Shechar",
+            "בית שיש בו שיכר",
+            "ריח שכר",
+            "חדר עם בירה",
+            "HaBayis SheYesh Bo Shekhar"
+          ],
+          "note": "Eruvin 65a says Shmuel would not pray in a house containing beer, because its smell disturbed his concentration; a personal practice is explicitly within this prompt.",
+          "note_he": "עירובין סה ע״א מספר ששמואל לא התפלל בבית שיש בו שכר משום שהריח הפריע לכוונתו; השאלה כוללת הימנעות אישית מפורשת."
+        },
+        {
+          "text": "Bayis SheYesh Bo Harsena",
+          "tier": "pearl",
+          "aliases": [
+            "בית שיש בו הרסנא",
+            "house with small fried fish",
+            "fried fish in the room",
+            "smell of fried fish",
+            "Bayit Sheyesh Bo Harsena",
+            "חדר עם דגים מטוגנים",
+            "ריח דגים מטוגנים",
+            "הרסנא",
+            "Rav Pappa's house with fried fish",
+            "בית עם דגים קטנים מטוגנים"
+          ],
+          "note": "Eruvin 65a records that Rav Pappa would not pray in a house containing small fried fish, whose smell distracted him. It is a named sage's practice, not a blanket ban on fish in a home.",
+          "note_he": "עירובין סה ע״א מספר שרב פפא לא התפלל בבית שיש בו הרסנא, דגים קטנים מטוגנים שריחם הפריע לו. זהו מנהג חכם ולא איסור גורף."
+        },
+        {
+          "text": "Achorei Beis HaKeneses",
+          "tier": "uncommon",
+          "aliases": [
+            "אחורי בית הכנסת",
+            "behind the synagogue",
+            "back of synagogue",
+            "praying behind shul",
+            "Achorei Beit HaKnesset",
+            "מאחורי בית הכנסת",
+            "מאחורי בית כנסת"
+          ],
+          "note": "Berachos 6b criticizes praying behind a synagogue, with a distinction based on whether one turns toward it; not every outdoor location behind a building is automatically forbidden.",
+          "note_he": "ברכות ו ע״ב מבקר תפילה אחורי בית הכנסת ומבחין אם פונה אליו; לא כל מקום שמאחורי בניין אסור בהכרח."
+        },
+        {
+          "text": "Chatzitzah LaKir",
+          "tier": "uncommon",
+          "aliases": [
+            "חציצה לקיר",
+            "barrier between person and wall",
+            "obstruction before wall",
+            "bed between worshipper and wall",
+            "Chatzitza Lakir",
+            "חציצה בינו לקיר",
+            "דבר חוצץ בינו לקיר"
+          ],
+          "note": "Berachos 5b teaches having nothing intervene between the worshipper and the wall; later halachic details are outside this Talmud-source prompt.",
+          "note_he": "ברכות ה ע״ב מלמד שלא יהיה דבר חוצץ בין המתפלל לקיר; פרטי הפסיקה המאוחרים אינם נושא השאלה."
+        },
+        {
+          "text": "Achizas Chefatzim",
+          "tier": "uncommon",
+          "aliases": [
+            "אחיזת חפצים",
+            "holding valuables",
+            "holding objects",
+            "holding money",
+            "holding a knife",
+            "Achizat Chafatzim",
+            "Achizas Chafotzim",
+            "החזקת מעות",
+            "אחיזת סכין",
+            "אחיזת תפילין"
+          ],
+          "note": "Berachos 23b warns against praying while holding tefillin or a Torah scroll, and lists a knife, money, a bowl, and bread as analogous distractions.",
+          "note_he": "ברכות כג ע״ב מזהיר מתפילה באחיזת תפילין או ספר תורה ומונה סכין, מעות, קערה וכיכר כדוגמאות נוספות."
+        },
+        {
+          "text": "BaRosh HaIlan",
+          "tier": "uncommon",
+          "aliases": [
+            "בראש האילן",
+            "top of a tree",
+            "in a tree",
+            "on top of a tree",
+            "Berosh Hailan",
+            "ראש האילן",
+            "תפילה על עץ"
+          ],
+          "note": "Berachos 16a distinguishes workers' Shema atop trees from the greater concentration needed for prayer and gives an olive/fig-tree exception; avoid making it an absolute rule.",
+          "note_he": "ברכות טז ע״א מבחין בין קריאת שמע בראש אילן לתפילה ומביא חריג בזית ובתאנה; אין להציג זאת כאיסור מוחלט."
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "prompt": "Name a mitzvah before which eating is restricted in Shulchan Aruch, Rema, or Mishnah Berurah. Exclude Shacharis and Chanukah; qualified meal restrictions also count.",
+      "prompt_he": "ציינו מצווה שהשולחן ערוך, הרמ״א או המשנה ברורה מגבילים אכילה לפניה. למעט שחרית וחנוכה; גם הגבלות מסויגות על סעודה נכללות.",
+      "category": "Halacha",
+      "question_type": "ritual_item_or_practice",
+      "difficulty": "easy",
+      "provenance": "ai_draft",
+      "answers": [
+        {
+          "text": "Krias Shema Shel Arvis",
+          "tier": "familiar",
+          "aliases": [
+            "קריאת שמע של ערבית",
+            "evening Shema",
+            "nighttime Shema",
+            "Shema at night",
+            "Kriat Shema Shel Arvit",
+            "Krias Shma Shel Arvis",
+            "שמע של ערבית",
+            "קריאת שמע בערב",
+            "ערבית",
+            "Maariv",
+            "Arvit"
+          ],
+          "note": "OC 235:2 bars starting a meal in the half hour before nightfall; MB 235:16,18 discusses tasting and a reliable reminder. Shema and its associated evening prayer are grouped here, not counted twice.",
+          "note_he": "או״ח רלה, ב אוסר התחלת סעודה בחצי השעה שלפני צאת הכוכבים; מ״ב טז ויח דן בטעימה ובשומר. קריאת שמע ותפילת הערב הצמודה לה מאוחדות כאן."
+        },
+        {
+          "text": "Tefillas Minchah",
+          "tier": "familiar",
+          "aliases": [
+            "תפילת מנחה",
+            "Mincha",
+            "Minchah",
+            "afternoon prayer",
+            "Tefilat Mincha",
+            "Tefillas Mincha",
+            "תפלת מנחה",
+            "מנחה"
+          ],
+          "note": "OC 232:2-3 restricts meals from half an hour before Minchah Gedolah (6.5 seasonal hours); Rema records differing meal-size/timing customs. Fruit and casual bread up to an egg-volume differ; communal summons/reminders affect practice.",
+          "note_he": "או״ח רלב, ב-ג מגביל סעודה מחצי שעה לפני מנחה גדולה, שזמנה שש שעות ומחצה זמניות; הרמ״א מביא הבדלי גודל וזמן. פירות ופת עד כביצה בדרך עראי מובחנים מסעודה; לקריאה לציבור ולשומרים השפעה על המנהג."
+        },
+        {
+          "text": "Bedikas Chametz",
+          "tier": "familiar",
+          "aliases": [
+            "בדיקת חמץ",
+            "search for chametz",
+            "chametz search",
+            "Bedikat Chametz",
+            "Bedikas Chometz",
+            "Bedikat Hametz",
+            "בדיקת החמץ"
+          ],
+          "note": "OC 431:2 bars eating before the night-of-14-Nisan search. MB 431:5-6 applies the half-hour-before rule to a meal, permits tasting, and discusses having others remind the searcher.",
+          "note_he": "או״ח תלא, ב אוסר אכילה לפני הבדיקה בליל י״ד; מ״ב ה-ו מחיל על סעודה את חצי השעה שלפני הזמן, מתיר טעימה ודן במזכירים."
+        },
+        {
+          "text": "Sefiras HaOmer",
+          "tier": "pearl",
+          "aliases": [
+            "ספירת העומר",
+            "counting the Omer",
+            "Omer count",
+            "Sefirat HaOmer",
+            "Sefiras HoOmer",
+            "ספירה",
+            "ספירת עומר"
+          ],
+          "note": "Rema OC 489:4 bars eating once counting time arrives. MB 489:23 discusses a meal from the preceding half hour; tasting and a reliable reminder have distinct rules. An earlier-started meal need not always stop.",
+          "note_he": "רמ״א או״ח תפט, ד אוסר אכילה משהגיע הזמן; מ״ב כג דן בסעודה מחצי שעה קודם. לטעימה ולשומר דינים נפרדים, וסעודה שהחלה קודם אינה תמיד נפסקת."
+        },
+        {
+          "text": "Netilas Lulav",
+          "tier": "familiar",
+          "aliases": [
+            "נטילת לולב",
+            "lulav",
+            "four species",
+            "taking the lulav",
+            "Netilat Lulav",
+            "Netilas Lulov",
+            "ארבעת המינים",
+            "ארבעה מינים",
+            "לולב",
+            "Netilas HaLulav"
+          ],
+          "note": "OC 652:2 bars eating before lulav. MB 652:7 distinguishes tasting from a meal and urges taking it first; interrupting an existing meal depends on the day and time remaining. Obligatory time begins in the morning.",
+          "note_he": "או״ח תרנב, ב אוסר אכילה לפני לולב. מ״ב ז מבחין בין טעימה לסעודה ומעדיף ליטול תחילה; הפסקת סעודה תלויה ביום ובזמן שנותר. זמן החיוב בבוקר."
+        },
+        {
+          "text": "Krias HaMegillah",
+          "tier": "familiar",
+          "aliases": [
+            "קריאת המגילה",
+            "Megillah",
+            "reading Esther",
+            "Megillah reading",
+            "Kriat HaMegillah",
+            "מגילה",
+            "קריאת מגילת אסתר"
+          ],
+          "note": "Rema OC 692:4 restricts eating before Megillah, even after the fast. MB 692:14-16 distinguishes a meal, tasting in substantial need, and a reliable reminder; both night and day readings are relevant.",
+          "note_he": "רמ״א או״ח תרצב, ד מגביל אכילה לפני המגילה גם אחרי הצום. מ״ב יד-טז מבחין בין סעודה, טעימה בצורך גדול ושומר; הדין נוגע לקריאת לילה ויום."
+        },
+        {
+          "text": "Tekias Shofar",
+          "tier": "familiar",
+          "aliases": [
+            "תקיעת שופר",
+            "shofar",
+            "hearing shofar",
+            "shofar blowing",
+            "Tekiat Shofar",
+            "Tekias Shofer",
+            "שופר",
+            "שמיעת שופר",
+            "before hearing the shofar",
+            "Tekias HaShofar"
+          ],
+          "note": "MB 692:15 applies the pre-mitzvah meal restriction to shofar; it is not expressly written in SA OC 585. The concern applies before the daytime mitzvah; tasting in need and safeguards require qualification, not a blanket permission.",
+          "note_he": "מ״ב תרצב, טו מחיל את הגבלת הסעודה גם על שופר; היא אינה מפורשת בשו״ע תקפה. מדובר במצוות היום; טעימה בצורך ואמצעי תזכורת מחייבים סייגים."
+        },
+        {
+          "text": "Kiddush",
+          "tier": "surface",
+          "aliases": [
+            "קידוש",
+            "Kiddush on Shabbos",
+            "Kiddush on Shabbat",
+            "Kiddush HaYom",
+            "קידוש היום",
+            "קדוש"
+          ],
+          "note": "OC 271:4 prohibits even tasting before Kiddush once its obligation begins, including water. This is stricter than ordinary pre-mitzvah meal rules; a reminder does not itself permit tasting.",
+          "note_he": "או״ח רעא, ד אוסר אפילו טעימה ומים לפני קידוש משהגיע חיובו. אין זה רק איסור סעודה, ושומר אינו מתיר טעימה כשלעצמו."
+        },
+        {
+          "text": "Havdalah",
+          "tier": "familiar",
+          "aliases": [
+            "הבדלה",
+            "Havdala",
+            "Havdolo",
+            "Havdalah after Shabbos",
+            "הבדלה במוצאי שבת"
+          ],
+          "note": "OC 299:1 prohibits food and drinks except water before Havdalah after Shabbos. An existing bread meal may continue under the principal ruling; a mere reminder does not waive the restriction.",
+          "note_he": "או״ח רצט, א אוסר מזון ומשקאות חוץ ממים לפני הבדלה בצאת שבת. לפי הדעה העיקרית אפשר להמשיך סעודת פת שהחלה קודם; שומר לבדו אינו מתיר."
+        },
+        {
+          "text": "Achilas Matzah",
+          "tier": "familiar",
+          "aliases": [
+            "אכילת מצה",
+            "matzah",
+            "matzo",
+            "Seder matzah",
+            "eating matzah",
+            "Achilat Matzah",
+            "Achilas Matzo",
+            "מצה",
+            "מצת מצווה",
+            "אכילת מצה בליל הסדר"
+          ],
+          "note": "OC 471:1 restricts bread from the start of the tenth seasonal hour on Erev Pesach so matzah is eaten with appetite. Small amounts of fruit/vegetables differ from a filling meal; a reminder cannot restore appetite.",
+          "note_he": "או״ח תעא, א מגביל פת מתחילת השעה העשירית בערב פסח כדי לאכול מצה לתיאבון. מעט פירות וירקות שונים מסעודה משביעה; תזכורת אינה משיבה את התיאבון."
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "prompt": "Name a named dish traditionally served on Shabbos by a Jewish community. Breads, prepared salads, dips, and desserts count, but raw ingredients do not. Closely related versions may share an answer.",
+      "prompt_he": "ציינו מאכל בעל שם המוגש במסורת בשבת באחת מקהילות ישראל. גם לחמים, סלטים מוכנים, מטבלים וקינוחים נכללים, אך לא חומרי גלם. גרסאות קרובות עשויות להיחשב כתשובה אחת.",
+      "category": "Wildcard",
+      "question_type": "defined_group",
+      "difficulty": "easy",
+      "provenance": "ai_draft",
+      "answers": [
+        {
+          "text": "Challah",
+          "tier": "surface",
+          "aliases": [
+            "חלה",
+            "Challa",
+            "Chalos",
+            "Challot",
+            "Challoh",
+            "braided challah",
+            "Shabbat bread",
+            "Barches",
+            "Barkhes",
+            "Berches",
+            "Berkhes",
+            "Birkes",
+            "חלת שבת",
+            "חלות",
+            "ברכס",
+            "לחם קלוע"
+          ],
+          "note": "Ashkenazi and many other Jewish Shabbos tables use challah. Braided, water, egg, and regional barches versions are one bread family here. Source: Carol Ungar, Jewish Soul Food, Shabbat chapter.",
+          "note_he": "חלה נהוגה בשבת בקהילות רבות. חלת מים, חלת ביצים, חלה קלועה וברכס אזורי מאוחדים כאן. מקור: קרול אונגר, Jewish Soul Food, פרק שבת."
+        },
+        {
+          "text": "Kugel",
+          "tier": "surface",
+          "aliases": [
+            "קוגל",
+            "Kugle",
+            "Kigel",
+            "Kigel Yerushalmi",
+            "potato kugel",
+            "noodle kugel",
+            "Jerusalem kugel",
+            "lokshen kugel",
+            "yerushalmi kugel",
+            "Kugel Yerushalmi",
+            "קיגל",
+            "קוגל תפוחי אדמה",
+            "קוגל אטריות",
+            "קוגל ירושלמי",
+            "קוגל איטריות",
+            "לוקשן קוגל"
+          ],
+          "note": "An Ashkenazi Shabbos pudding/casserole family. Potato, noodle, and peppery caramelized Jerusalem kugels count together, not as inflated separate answers. Source: Chabad, Why Eat Kugel on Shabbat?",
+          "note_he": "משפחת פשטידות שבת אשכנזיות; קוגל תפוחי אדמה, אטריות וירושלמי מאוחדים. מקור: חב״ד, Why Eat Kugel on Shabbat?"
+        },
+        {
+          "text": "Chamin",
+          "tier": "surface",
+          "aliases": [
+            "חמין",
+            "Cholent",
+            "Chulent",
+            "Tsholent",
+            "Tshulent",
+            "Schalet",
+            "Shalet",
+            "Hamin",
+            "Hamim",
+            "Chamim",
+            "Dafina",
+            "Adafina",
+            "Skhina",
+            "S khina",
+            "Skhena",
+            "Sakhina",
+            "סחינה",
+            "שכינה",
+            "סקינה",
+            "דפינה",
+            "צולנט",
+            "טשולנט",
+            "טשאלנט",
+            "חמין מרוקאי",
+            "Skinha",
+            "Indian skinha"
+          ],
+          "note": "This answer groups the closely related cholent/hamin/dafina/skhina meat-and-grain/legume Sabbath-stew family. Distinct named rice, pasta, or wheat preparations also have entries. Source: Tori Avey, Cholent: Recipe & History.",
+          "note_he": "כאן מאוחדת משפחת צ׳ולנט, חמין, דפינה וסחינה. לתבשילי אורז, אטריות וחיטה בעלי זהות נפרדת יש גם תשובות משלהם. מקור: טורי אייבי, Cholent: Recipe & History."
+        },
+        {
+          "text": "Tbit",
+          "tier": "familiar",
+          "aliases": [
+            "טבית",
+            "Tbeet",
+            "Tebeet",
+            "Tebit",
+            "T'bit",
+            "T'beet",
+            "Tabit",
+            "Tabeet",
+            "Iraqi chicken and rice",
+            "Iraqi hameen",
+            "Baghdadi hameen",
+            "טביט",
+            "תבית",
+            "חמין עיראקי",
+            "חמין עוף ואורז"
+          ],
+          "note": "Iraqi Jews' overnight chicken-and-rice Shabbos dish, with related Baghdadi-Indian hameen versions accepted here. Source: Norma Baumel Joseph, T'beet: Situating Iraqi Jewish Identity through Food; Jael Silliman's Calcutta memoir.",
+          "note_he": "תבשיל עוף ואורז לשבת של יהודי עיראק; גרסאות חמין דומות של יהודי הודו הבגדאדים מתקבלות. מקורות: מחקר נורמה באומל ג׳וזף על טבית וזיכרונות יעל סילימן מכלכותה."
+        },
+        {
+          "text": "Osh Savo",
+          "tier": "uncommon",
+          "aliases": [
+            "אוש סבו",
+            "Oshi Sabo",
+            "Osh Sovo",
+            "Oshisavo",
+            "Oshi Savo",
+            "Osh Sabo",
+            "Osavo",
+            "Oshsavo",
+            "Oshi Sovo",
+            "אוש סובו",
+            "אוש סאבו",
+            "אושסבו",
+            "אוסבו",
+            "Bukharian overnight rice"
+          ],
+          "note": "Bukharian overnight rice with meat and dried fruit, traditionally eaten for Shabbos lunch. Source: Jewish Food Society, The Bukharian Dish That's Perfumed Shabbats for Generations.",
+          "note_he": "תבשיל אורז, בשר ופירות יבשים בוכרי המתבשל בלילה ונאכל בשבת בצהריים. מקור: Jewish Food Society, The Bukharian Dish That's Perfumed Shabbats for Generations."
+        },
+        {
+          "text": "Ferik",
+          "tier": "obscure",
+          "aliases": [
+            "פריק",
+            "Freekeh hamin",
+            "Ferik hamin",
+            "Egyptian freekeh stew",
+            "Farik",
+            "Frik",
+            "חמין פריק",
+            "חמין פריקה",
+            "פריקה"
+          ],
+          "note": "Egyptian Jewish Shabbos stew made with green roasted wheat, not merely the raw grain. Source: Dave Gordon, 30 Shabbat Foods from Around the World, Egypt section.",
+          "note_he": "חמין יהודי מצרי מחיטה ירוקה קלויה; הכוונה לתבשיל ולא לגרעינים כחומר גלם. מקור: דייב גורדון, 30 Shabbat Foods from Around the World, מצרים."
+        },
+        {
+          "text": "Chamin Makaroni",
+          "tier": "uncommon",
+          "aliases": [
+            "חמין מקרוני",
+            "Hamin macaroni",
+            "Macaroni hamin",
+            "Chamin macaroni",
+            "pasta hamin",
+            "חמין מקארוני",
+            "חמין אטריות",
+            "חמין ספגטי"
+          ],
+          "note": "A distinct pasta-and-chicken overnight hamin. Source: Sarah Levy's Macaroni Hamin in ANU Museum's Foodish archive, explicitly described as her traditional Shabbos dish.",
+          "note_he": "חמין אטריות ועוף בעל זהות נפרדת. מקור: חמין מקרוני של שרה לוי בארכיון פודיש של מוזיאון אנו, המתואר כחמין השבת המסורתי שלה."
+        },
+        {
+          "text": "Kubaneh",
+          "tier": "familiar",
+          "aliases": [
+            "קובנה",
+            "Kubana",
+            "Kubane",
+            "Kubaneh bread",
+            "Yemenite pull apart bread",
+            "קובאנה",
+            "כובנה",
+            "קובניות"
+          ],
+          "note": "Yemenite pot-baked pull-apart bread traditionally kept overnight for Shabbos morning; small kubaniyot belong to the same family. Source: Carol Ungar, Jewish Soul Food, Shabbat Morning Breakfast.",
+          "note_he": "לחם סיר תימני הנאפה ונשמר ללילה לשבת בבוקר; קובניות מאוחדות כאן. מקור: קרול אונגר, Jewish Soul Food, ארוחת בוקר של שבת."
+        },
+        {
+          "text": "Jachnun",
+          "tier": "familiar",
+          "aliases": [
+            "ג׳חנון",
+            "Jahnun",
+            "Jachnoon",
+            "Gachnun",
+            "Jachnun rolls",
+            "גחנון",
+            "גחנון תימני"
+          ],
+          "note": "Adeni Jewish laminated dough rolls cooked overnight for Shabbos breakfast. Source: Dana Kessler, The King and Queen of Israeli Pastries, Tablet, 2023.",
+          "note_he": "גלילי בצק שכבות של יהודי עדן, המתבשלים בלילה לארוחת שבת. מקור: דנה קסלר, The King and Queen of Israeli Pastries, Tablet, 2023."
+        },
+        {
+          "text": "Dabo",
+          "tier": "uncommon",
+          "aliases": [
+            "דאבו",
+            "Dabo bread",
+            "Ethiopian Shabbat bread",
+            "Dabo dabo",
+            "דבו",
+            "לחם דאבו",
+            "לחם שבת אתיופי"
+          ],
+          "note": "An Ethiopian Jewish festive wheat bread served on Shabbos and holidays. Source: Beejhy Barhany's Dabo in Jewish Food Society's Shabbat dinner collection.",
+          "note_he": "לחם חיטה חגיגי הנהוג בשבת וחג אצל יהודי אתיופיה. מקור: מתכון הדאבו של ביג׳י ברהני באוסף שבת של Jewish Food Society."
+        },
+        {
+          "text": "Injera",
+          "tier": "uncommon",
+          "aliases": [
+            "אינג׳רה",
+            "Enjera",
+            "Injeera",
+            "Injerra",
+            "אינגרה",
+            "לחם אינג׳רה",
+            "fermented Ethiopian flatbread"
+          ],
+          "note": "The fermented Ethiopian flatbread accompanies Shabbos doro wat; it is a prepared bread, not a claim that it is unique to Shabbos. Source: Elazar Tamano's Doro Wat, Jewish Food Society.",
+          "note_he": "הלחם האתיופי המותסס מלווה את הדורו ואט בשבת; אינו מיוחד לשבת בלבד. מקור: דורו ואט של אלעזר טמנו, Jewish Food Society."
+        },
+        {
+          "text": "Doro Wat",
+          "tier": "uncommon",
+          "aliases": [
+            "דורו ואט",
+            "Doro wot",
+            "Doro wet",
+            "Sanbat wat",
+            "Sanbat wot",
+            "Ethiopian Shabbat chicken stew",
+            "דורו ווט",
+            "סנבט ואט",
+            "תבשיל עוף אתיופי"
+          ],
+          "note": "Ethiopian Jewish Shabbos chicken-and-egg stew with berbere. Sanbat-wat Sabbath naming is grouped here. Source: Elazar Tamano, Doro Wat (Ethiopian Shabbat Chicken Stew), Jewish Food Society.",
+          "note_he": "תבשיל שבת אתיופי של עוף וביצים בתבלין ברברה; כינוי סנבט ואט מאוחד כאן. מקור: דורו ואט של אלעזר טמנו, Jewish Food Society."
+        },
+        {
+          "text": "Marak Of",
+          "tier": "surface",
+          "aliases": [
+            "מרק עוף",
+            "chicken soup",
+            "Jewish chicken soup",
+            "goldene yoich",
+            "goldene yoykh",
+            "Marak Ohf",
+            "מרק עוף צח",
+            "גולדן יויך",
+            "Marak Ha Of"
+          ],
+          "note": "A classic Ashkenazi Friday-night soup, often served with noodles or dumplings. Source: Barbara Kirshenblatt-Gimblett's family account, A Soup From Poland Travels Thousands of Miles, Jewish Food Society.",
+          "note_he": "מרק מסורתי של ליל שבת באשכנז, לעיתים עם אטריות או כופתאות. מקור: סיפור משפחת ברברה קירשנבלט-גימבלט, A Soup From Poland, Jewish Food Society."
+        },
+        {
+          "text": "Kneidlach",
+          "tier": "familiar",
+          "aliases": [
+            "קניידלך",
+            "Knaidlach",
+            "Kneydlach",
+            "matzo balls",
+            "matzah balls",
+            "matzo ball soup",
+            "matzah ball soup",
+            "קניידלאך",
+            "קנידלך",
+            "כדורי מצה",
+            "מרק קניידלך"
+          ],
+          "note": "Ashkenazi matzah-meal dumplings served in Shabbos soup; the dumplings and soup-with-them count together here. Source: Carol Ungar, Jewish Soul Food; Aish, A Salute to Chicken Soup.",
+          "note_he": "כופתאות קמח מצה אשכנזיות המוגשות במרק שבת; הכופתאות והמרק עמן מאוחדים כאן. מקורות: Jewish Soul Food; Aish, A Salute to Chicken Soup."
+        },
+        {
+          "text": "Gefilte Fish",
+          "tier": "surface",
+          "aliases": [
+            "געפילטע פיש",
+            "Gefiltefish",
+            "Gefilta fish",
+            "Gefillte fish",
+            "gefilte",
+            "stuffed fish",
+            "גפילטע פיש",
+            "גפילטה פיש",
+            "דג ממולא",
+            "געפילטע"
+          ],
+          "note": "Ashkenazi stuffed or poached minced-fish preparation. Sweet and peppery versions are one answer. Source: Carol Ungar, Jewish Soul Food, Friday Night: Doctored-Up Gefilte Fish.",
+          "note_he": "דג ממולא או קציצות דג מבושלות במסורת אשכנז; גרסאות מתוקות וחריפות מאוחדות. מקור: קרול אונגר, Jewish Soul Food, ליל שבת."
+        },
+        {
+          "text": "Dag Charif",
+          "tier": "familiar",
+          "aliases": [
+            "דג חריף",
+            "Chraime",
+            "Chreime",
+            "Hraime",
+            "Aharaimi",
+            "Aharaime",
+            "Moroccan fish",
+            "Libyan fish",
+            "spicy Moroccan fish",
+            "Dag Harif",
+            "חריימה",
+            "חרימה",
+            "דג מרוקאי",
+            "דגים מרוקאים",
+            "דג טריפוליטאי"
+          ],
+          "note": "North African Shabbos fish in spicy sauce; Moroccan fish and Libyan chraime are grouped as a related answer family, without claiming identical recipes. Source: Joan Nathan, Shabbat Dinner, Libyan Style, Tablet, 2018.",
+          "note_he": "משפחת דגי שבת ברוטב חריף מצפון אפריקה; דג מרוקאי וחריימה מאוחדים בלי לטעון למתכונים זהים. מקור: ג׳ואן נתן, Shabbat Dinner, Libyan Style, Tablet."
+        },
+        {
+          "text": "Saluna",
+          "tier": "uncommon",
+          "aliases": [
+            "סלונה",
+            "Saloona",
+            "Salouna",
+            "Iraqi sweet and sour fish",
+            "sweet sour Iraqi fish",
+            "סאלונה",
+            "דג עיראקי חמוץ מתוק"
+          ],
+          "note": "Iraqi Jewish sweet-and-sour fish with tomatoes. Source: Jewish Food Society, Our Favorite Tomato Recipes From Jewish Home Kitchens, which explicitly places saluna on Shabbos tables.",
+          "note_he": "דג יהודי עיראקי חמוץ מתוק בעגבניות. מקור: Jewish Food Society, Our Favorite Tomato Recipes From Jewish Home Kitchens, המציין סלונה בשולחן שבת."
+        },
+        {
+          "text": "Peskado Frito",
+          "tier": "uncommon",
+          "aliases": [
+            "פסקדו פריטו",
+            "Pescado frito",
+            "Pishkado frito",
+            "fried fish",
+            "Sephardic fried fish",
+            "cold fried fish",
+            "פישקאדו פריטו",
+            "דג מטוגן",
+            "דגים מטוגנים"
+          ],
+          "note": "Sephardi fried fish prepared before Shabbos and eaten cold. Source: Gil Marks, The World of Jewish Cooking, cited in the historical account of pescado frito; not a requirement to serve modern chips.",
+          "note_he": "דג ספרדי מטוגן המוכן לפני שבת ונאכל קר. מקור: גיל מרקס, The World of Jewish Cooking, המובא בתולדות פסקדו פריטו; אין הכרח לצרף צ׳יפס מודרני."
+        },
+        {
+          "text": "Hering",
+          "tier": "familiar",
+          "aliases": [
+            "הרינג",
+            "herring",
+            "pickled herring",
+            "chopped herring",
+            "forshmak",
+            "gehakte herring",
+            "הערינג",
+            "דג מלוח",
+            "הרינג קצוץ",
+            "פורשמק"
+          ],
+          "note": "Pickled and chopped herring preparations are grouped here, not the raw fish species. Source: Frances Katz, The Brief Jewish History of Herring, The Nosher, 2020, explicitly discussing Shabbos herring salad.",
+          "note_he": "דג מלוח והרינג קצוץ מאוחדים, ולא דג נא כמין בלבד. מקור: פרנסס כץ, The Brief Jewish History of Herring, The Nosher, המתאר סלט הרינג בשבת."
+        },
+        {
+          "text": "Gehakte Leber",
+          "tier": "familiar",
+          "aliases": [
+            "געהאקטע לעבער",
+            "chopped liver",
+            "gehakte liver",
+            "gehackte leber",
+            "כבד קצוץ",
+            "כבד קצוצה"
+          ],
+          "note": "Chopped liver with onion and often egg is an Ashkenazi Shabbos appetizer. Source: The Nosher, Why Jews Love Organ Meat; Aish, A Salute to Chicken Soup.",
+          "note_he": "כבד קצוץ עם בצל ולעיתים ביצה הוא פתיח שבת אשכנזי. מקורות: The Nosher, Why Jews Love Organ Meat; Aish, A Salute to Chicken Soup."
+        },
+        {
+          "text": "Ptcha",
+          "tier": "uncommon",
+          "aliases": [
+            "פצ׳ה",
+            "P'tcha",
+            "Petcha",
+            "Petchah",
+            "Galareta",
+            "Gala",
+            "jellied calves feet",
+            "calves foot jelly",
+            "פצה",
+            "גאלע",
+            "רגל קרושה",
+            "רגל קרוש"
+          ],
+          "note": "Jellied calves' feet, a traditional Ashkenazi Shabbos delicacy. Source: Ari Enkin, The Shabbat Meal, Torah Musings, 2012; not ordinary gelatin dessert.",
+          "note_he": "רגל קרושה היא מעדן שבת אשכנזי מסורתי. מקור: ארי אנקין, The Shabbat Meal, Torah Musings, 2012; לא קינוח ג׳לטין רגיל."
+        },
+        {
+          "text": "Kishke",
+          "tier": "familiar",
+          "aliases": [
+            "קישקע",
+            "Kishka",
+            "Kishkeh",
+            "Kishke stuffed derma",
+            "stuffed derma",
+            "קישקה",
+            "קישקעס",
+            "מעיים ממולאים"
+          ],
+          "note": "Ashkenazi stuffed casing often cooked with cholent, but served as its own prepared item. Source: Joel Haber, Chulent-Hamin cookbook, Bonus Foods section.",
+          "note_he": "מעי ממולא אשכנזי המתבשל לעיתים בחמין ומוגש כפריט בפני עצמו. מקור: ג׳ואל הבר, ספר Chulent-Hamin, פרק Bonus Foods."
+        },
+        {
+          "text": "Helzel",
+          "tier": "obscure",
+          "aliases": [
+            "העלזעל",
+            "Helzl",
+            "Helzele",
+            "stuffed chicken neck",
+            "stuffed goose neck",
+            "הלזל",
+            "צוואר ממולא",
+            "צואר ממולא"
+          ],
+          "note": "Stuffed poultry-neck skin, historically part of using the whole Shabbos chicken. Source: Marnie Winston-Macauley, A Salute to Chicken Soup, Aish.",
+          "note_he": "עור צוואר עוף ממולא, כחלק מן הניצול המסורתי של עוף השבת. מקור: מארני וינסטון-מקולי, A Salute to Chicken Soup, Aish."
+        },
+        {
+          "text": "Farfel",
+          "tier": "uncommon",
+          "aliases": [
+            "פערפל",
+            "Farfl",
+            "Farfel pasta",
+            "toasted farfel",
+            "farfel noodles",
+            "פרפל",
+            "פתיתי בצק קלויים"
+          ],
+          "note": "Small pasta pieces, traditionally served as an Ashkenazi Friday-night side. Source: Carol Ungar, Jewish Soul Food, Friday Night: Fabulous Farfel; not modern Israeli couscous by default.",
+          "note_he": "פתיתי בצק קטנים כתוספת אשכנזית לליל שבת. מקור: קרול אונגר, Jewish Soul Food, Friday Night: Fabulous Farfel; לא כל פתיתים ישראליים זהים להם."
+        },
+        {
+          "text": "Kasha Varnishkes",
+          "tier": "uncommon",
+          "aliases": [
+            "קאשע ורנישקס",
+            "Kasha varnishkas",
+            "Kasha varnishke",
+            "buckwheat and bowties",
+            "כוסמת ואטריות",
+            "קאשה ורנישקס"
+          ],
+          "note": "Buckwheat with bow-tie pasta and onions, served at Ashkenazi Shabbos meals. Source: Olga Massov, Kasha Varnishkes Turns Humble Buckwheat..., Washington Post, September 17, 2021.",
+          "note_he": "כוסמת עם אטריות פפיון ובצל, המוגשת בסעודות שבת אשכנזיות. מקור: כתבת Kasha Varnishkes ב-Washington Post, 17.9.2021."
+        },
+        {
+          "text": "Eier Mit Tzibele",
+          "tier": "familiar",
+          "aliases": [
+            "אייער מיט ציבעלע",
+            "egg and onion",
+            "egg salad",
+            "eggs and onions",
+            "gehakte eier",
+            "eier mit tsibele",
+            "ביצים ובצל",
+            "סלט ביצים",
+            "ביצה ובצל"
+          ],
+          "note": "An Ashkenazi chopped egg-and-onion Shabbos appetizer; mayonnaise is not essential. Source: Sarah Lazarovic, Shabbat Meals: Bubby's Egg and Onion Spread, Forward, 2011.",
+          "note_he": "פתיח שבת אשכנזי מביצים קצוצות ובצל; מיונז אינו הכרחי. מקור: שרה לזרוביץ, Shabbat Meals: Bubby's Egg and Onion Spread, Forward, 2011."
+        },
+        {
+          "text": "Tzli Of",
+          "tier": "surface",
+          "aliases": [
+            "צלי עוף",
+            "roast chicken",
+            "roasted chicken",
+            "Shabbat chicken",
+            "Tzli Ohf",
+            "עוף צלוי",
+            "עוף בתנור",
+            "עוף לשבת",
+            "Tzli Ha Of"
+          ],
+          "note": "Roast chicken is a long-established Shabbos main dish, not raw chicken as an ingredient. Source: Hillel/Gefilteria, Mastering the Art of Shabbat Gathering, Roasted Chicken with Veggies.",
+          "note_he": "עוף צלוי הוא מנה עיקרית ותיקה לשבת, ולא חומר גלם נא. מקור: Hillel/Gefilteria, Mastering the Art of Shabbat Gathering, עוף צלוי וירקות."
+        },
+        {
+          "text": "Tzli Bakar",
+          "tier": "familiar",
+          "aliases": [
+            "צלי בקר",
+            "brisket",
+            "beef brisket",
+            "pot roast",
+            "gedempte fleisch",
+            "braised beef",
+            "roast beef",
+            "Stracotto",
+            "Stracotto di manzo",
+            "צלי בשר",
+            "בריסקט",
+            "בשר צלי",
+            "סטרקוטו"
+          ],
+          "note": "Braised beef/pot-roast preparations, including brisket and Roman stracotto, share this answer. Sources: Ungar, Jewish Soul Food, Pot Roast; Leah Koenig, Portico, stracotto described as a Shabbos dish.",
+          "note_he": "מנות צלי בקר, כולל בריסקט וסטרקוטו הרומאי, מאוחדות כאן. מקורות: אונגר, Jewish Soul Food, Pot Roast; לאה קניג, Portico, סטרקוטו לשבת."
+        },
+        {
+          "text": "Shnitzel",
+          "tier": "familiar",
+          "aliases": [
+            "שניצל",
+            "Schnitzel",
+            "chicken schnitzel",
+            "Shnitsel",
+            "breaded chicken cutlets",
+            "שניצל עוף"
+          ],
+          "note": "Breaded fried chicken cutlets, an established Israeli Shabbos food. Source: Amy Dell, Chicken Schnitzel, Jewish Food Society, describing it as her family's Shabbat absolute.",
+          "note_he": "נתחי עוף מצופים ומטוגנים, מאכל שבת ישראלי מקובל. מקור: איימי דל, Chicken Schnitzel, Jewish Food Society, המתארת אותו כחובה משפחתית בשבת."
+        },
+        {
+          "text": "Matbuchah",
+          "tier": "familiar",
+          "aliases": [
+            "מטבוחה",
+            "Matbucha",
+            "Matboucha",
+            "Matbuha",
+            "Mermouma",
+            "Marmouma",
+            "Moroccan tomato pepper dip",
+            "מטבוחה חריפה",
+            "מרמומה"
+          ],
+          "note": "Cooked tomato-and-pepper salad/dip on North African Shabbos tables; the related mermouma is accepted in this family. Sources: Amy Dell's Shabbat Matbucha, Jewish Food Society; JC, Shabbat, African-style.",
+          "note_he": "סלט עגבניות ופלפלים מבושל לשבת בצפון אפריקה; מרמומה הקרובה מתקבלת במשפחה זו. מקורות: Matbucha של איימי דל, JFS; JC, Shabbat, African-style."
+        },
+        {
+          "text": "Salat Chatzilim",
+          "tier": "familiar",
+          "aliases": [
+            "סלט חצילים",
+            "baba ganoush",
+            "Baba ghanoush",
+            "Babaganush",
+            "Baba ghanouj",
+            "eggplant dip",
+            "aubergine salad",
+            "Salat Hatzilim",
+            "באבא גנוש",
+            "בבא גנוש",
+            "חצילים בטחינה",
+            "סלט חצילים במיונז"
+          ],
+          "note": "Prepared eggplant dips, including baba ghanoush, accompany Israeli Shabbos food. Source: Amy Dell's Chicken Schnitzel account, Jewish Food Society, explicitly describing the Shabbos sandwich accompaniments.",
+          "note_he": "מטבלי חצילים מוכנים ובהם באבא גנוש מלווים מאכלי שבת בישראל. מקור: תיאור שניצל השבת במשפחת איימי דל, Jewish Food Society."
+        },
+        {
+          "text": "Couscous",
+          "tier": "familiar",
+          "aliases": [
+            "קוסקוס",
+            "Kuskus",
+            "Cous cous",
+            "Kouskous",
+            "North African couscous",
+            "קוסקס",
+            "כוסקוס"
+          ],
+          "note": "North African semolina dish commonly served with meat or vegetable broth on Friday night. Source: Fabienne Viner-Luzzato interviewed in Shabbat, African-style, Jewish Chronicle, 2009.",
+          "note_he": "מאכל סולת צפון אפריקאי המוגש בליל שבת עם מרק בשר או ירקות. מקור: פביאן וינר-לוצאטו ב-Shabbat, African-style, Jewish Chronicle, 2009."
+        },
+        {
+          "text": "Mafrum",
+          "tier": "uncommon",
+          "aliases": [
+            "מפרום",
+            "Mafroum",
+            "Mafroom",
+            "Mafrum potatoes",
+            "Libyan stuffed potatoes",
+            "מפרום תפוחי אדמה",
+            "מפרומה"
+          ],
+          "note": "Libyan Jewish meat-stuffed potato/vegetable slices, fried then often simmered in tomato sauce. Source: Forward, Shabbat Meals: A Recipe Travels From Tunisia to Israel by Way of Paris, 2011.",
+          "note_he": "פרוסות תפוח אדמה או ירק ממולאות בשר, מטוגנות ולעיתים מבושלות ברוטב, במסורת לוב. מקור: Forward, Shabbat Meals: A Recipe Travels From Tunisia to Israel, 2011."
+        },
+        {
+          "text": "Pkaila",
+          "tier": "uncommon",
+          "aliases": [
+            "פקיילה",
+            "P'kaila",
+            "Bkaïla",
+            "Bkayla",
+            "Tfina pkaila",
+            "Tfinat pkaila",
+            "בקיילה",
+            "פקילה",
+            "טפינה פקיילה",
+            "Tunisian spinach stew"
+          ],
+          "note": "Tunisian Jewish long-cooked greens, beans, and meat; a Shabbos and holiday dish. Source: Jewish Food Society's North African collection and Dave Gordon's Tunisia section in 30 Shabbat Foods.",
+          "note_he": "תבשיל יהודי תוניסאי של עלים, שעועית ובשר, לשבת ולחג. מקורות: אוסף צפון אפריקה של JFS; דייב גורדון, 30 Shabbat Foods, תוניסיה."
+        },
+        {
+          "text": "Chershi Karaa",
+          "tier": "obscure",
+          "aliases": [
+            "צ׳רשי קראע",
+            "Chershi kara'a",
+            "Chirshi",
+            "Tershi",
+            "Tirshi",
+            "Libyan pumpkin dip",
+            "טרשי",
+            "צ'רשי",
+            "סלט דלעת לובי"
+          ],
+          "note": "Libyan Jewish pumpkin dip/salad associated with the Shabbos table. Source: Dave Gordon, 30 Shabbat Foods from Around the World, Libya: Chershi kara'a.",
+          "note_he": "סלט או מטבל דלעת במסורת יהודי לוב לשולחן שבת. מקור: דייב גורדון, 30 Shabbat Foods from Around the World, לוב: Chershi kara'a."
+        },
+        {
+          "text": "Lubia BeSalk",
+          "tier": "obscure",
+          "aliases": [
+            "לוביה בסלק",
+            "Lubia bel saeilk",
+            "Lubia bel selk",
+            "Lubia bseilk",
+            "Libyan beans and greens",
+            "לוביה בסילק",
+            "לוביה בסלקא",
+            "שעועית ועלים לובית"
+          ],
+          "note": "Libyan slow-cooked bean, greens, and lamb dish, not raw beans. Source: Dave Gordon, 30 Shabbat Foods from Around the World, Libya: Lubia bel saeilk.",
+          "note_he": "תבשיל לובי של שעועית, עלים וכבש בבישול ממושך, ולא שעועית כחומר גלם. מקור: דייב גורדון, 30 Shabbat Foods, לוב: Lubia bel saeilk."
+        },
+        {
+          "text": "Mahshi",
+          "tier": "uncommon",
+          "aliases": [
+            "מחשי",
+            "Mahasha",
+            "Mahashas",
+            "Mahashe",
+            "stuffed vegetables",
+            "stuffed zucchini",
+            "stuffed onions",
+            "stuffed tomatoes",
+            "ממולאים",
+            "מחאשי",
+            "מחשא",
+            "בצל ממולא",
+            "עגבניות ממולאות",
+            "קישואים ממולאים",
+            "stuffed grape leaves",
+            "Yaprak",
+            "Dolma",
+            "עלי גפן ממולאים",
+            "יפרך",
+            "דולמה"
+          ],
+          "note": "Stuffed vegetables form one related answer family here, including Baghdadi-Indian mahasha and Lebanese onion/zucchini mahshi. Sources: Jewish Food Society's Elli Benaiah and Lebanese Hamod family stories.",
+          "note_he": "משפחת ירקות ממולאים, לרבות מחשא של יהודי הודו הבגדאדים ומחשי בצל וקישואים מלבנון. מקורות: סיפורי משפחת אלי בניה ומשפחת המרק חמוד ב-Jewish Food Society."
+        },
+        {
+          "text": "Hamod",
+          "tier": "obscure",
+          "aliases": [
+            "חמוד",
+            "Hamud",
+            "Hamod soup",
+            "Lebanese lemon potato soup",
+            "חמוץ לבנוני",
+            "מרק חמוד",
+            "מרק תפוחי אדמה ולימון"
+          ],
+          "note": "Lebanese Jewish lemon-and-potato soup, sometimes with rice-flour meatballs. Source: Jewish Food Society, In This Lebanese Family, It's Not Shabbat Without Hamod.",
+          "note_he": "מרק לימון ותפוחי אדמה של יהודי לבנון, לעיתים עם כופתאות בשר וקמח אורז. מקור: Jewish Food Society, In This Lebanese Family, It's Not Shabbat Without Hamod."
+        },
+        {
+          "text": "Kubbeh",
+          "tier": "familiar",
+          "aliases": [
+            "קובה",
+            "Kibbeh",
+            "Kubeh",
+            "Kubbe",
+            "Kubbeh soup",
+            "Kubbeh selek",
+            "Kubbeh hamusta",
+            "קובה סלק",
+            "קובה חמוסטה",
+            "מרק קובה",
+            "קובה סולת",
+            "beet kubbeh soup"
+          ],
+          "note": "Iraqi/Kurdish Jewish stuffed dumpling preparations, including beet and sour soups, share one answer. Source: Jewish Food Society, 43 Recipes for Cozy Shabbat Dinners This Fall, explicitly including beet kubbeh soup.",
+          "note_he": "משפחת כופתאות ממולאות של יהודי עיראק וכורדיסטן; קובה סלק וחמוסטה מאוחדות. מקור: Jewish Food Society, 43 Recipes for Cozy Shabbat Dinners This Fall."
+        },
+        {
+          "text": "Bakhsh",
+          "tier": "uncommon",
+          "aliases": [
+            "בחש",
+            "Bachsh",
+            "Baxsh",
+            "Oshi bakhsh",
+            "green Bukharian rice",
+            "בח׳ש",
+            "בחש בוכרי",
+            "אורז בוכרי ירוק"
+          ],
+          "note": "Bukharian herbed rice with meat, traditionally also cooked in a bag for Shabbos. Sources: Rachel Pakan, 8 Essential Jewish Bukharian Dishes, The Nosher; Leah Koenig, Silk Road Food, Tablet.",
+          "note_he": "אורז בוכרי ירוק עם בשר, המתבשל לעיתים בשקית לשבת. מקורות: רייצ׳ל פקאן, 8 Essential Jewish Bukharian Dishes, The Nosher; לאה קניג, Silk Road Food, Tablet."
+        },
+        {
+          "text": "Plov",
+          "tier": "uncommon",
+          "aliases": [
+            "פלוב",
+            "Pilau",
+            "Pilaf",
+            "Osh pilau",
+            "Osh plov",
+            "Bukharian plov",
+            "spiced rice pilau",
+            "פלאו",
+            "פילאף",
+            "אוש פלוב",
+            "אורז פילאף"
+          ],
+          "note": "Named pilaf preparations are grouped here, including Bukharian Shabbos plov and Baghdadi-Indian pilau. Not every raw-rice answer qualifies. Sources: Tablet, Silk Road Food; Jewish Food Society's Elli Benaiah story.",
+          "note_he": "תבשילי פילאף מאוחדים כאן, כולל פלוב בוכרי ופילאו של יהודי הודו הבגדאדים; לא אורז נא. מקורות: Tablet, Silk Road Food; סיפור אלי בניה ב-JFS."
+        },
+        {
+          "text": "Gondi",
+          "tier": "uncommon",
+          "aliases": [
+            "גונדי",
+            "Gundi",
+            "Gondee",
+            "Persian chickpea dumplings",
+            "גונדי חומוס",
+            "כדורי גונדי"
+          ],
+          "note": "Persian Jewish chickpea-flour and poultry dumplings, often served in broth on Friday night. Source: Jewish Food Society, Herby and Tangy Recipes from Persian Jewish Families.",
+          "note_he": "כופתאות יהודיות פרסיות מקמח חומוס ועוף, המוגשות לעיתים במרק בליל שבת. מקור: Jewish Food Society, Herby and Tangy Recipes from Persian Jewish Families."
+        },
+        {
+          "text": "Gondi Berenji",
+          "tier": "obscure",
+          "aliases": [
+            "גונדי ברנג׳י",
+            "Gundi berenji",
+            "Gondi berenchi",
+            "Persian rice meatballs",
+            "גונדי ברנגי",
+            "כדורי בשר ואורז פרסיים"
+          ],
+          "note": "A distinct Persian rice-meatball dish, sometimes stuffed with prunes. Source: Orly Elyashar's family Friday tradition in Jewish Food Society's Persian collection; unlike chickpea-flour gondi.",
+          "note_he": "כדורי בשר ואורז פרסיים, לעיתים ממולאים בשזיפים. מקור: מסורת ימי שישי במשפחת אורלי אלישר, אוסף פרס של JFS; שונה מגונדי מקמח חומוס."
+        },
+        {
+          "text": "Ghormeh Sabzi",
+          "tier": "uncommon",
+          "aliases": [
+            "גורמה סבזי",
+            "Qormeh sabzi",
+            "Gormeh sabzi",
+            "Ghorme sabzi",
+            "Persian herb stew",
+            "חורמה סבזי",
+            "ק׳ורמה סבזי"
+          ],
+          "note": "Persian herb, bean, and meat stew served at Jewish Shabbos dinners. Source: Laila Borokhim's first-person account, Wisconsin-grown Ghormeh Sabzi, Wisconsin Life, 2018.",
+          "note_he": "תבשיל פרסי של עשבים, שעועית ובשר בסעודות שבת יהודיות. מקור: עדות לילה בורוכים, Wisconsin-grown Ghormeh Sabzi, Wisconsin Life, 2018."
+        },
+        {
+          "text": "Tahdig",
+          "tier": "uncommon",
+          "aliases": [
+            "טהדיג",
+            "Tadig",
+            "Tah dig",
+            "Tadiq",
+            "Persian crispy rice",
+            "תדיג",
+            "תהדיג",
+            "אורז פרסי פריך"
+          ],
+          "note": "The crisp bottom of Persian rice, served with Shabbos stews; it is a prepared rice dish/component, not raw rice. Source: Tannaz Sassooni, This Fragrant Persian Stew Tastes Like Home, The Nosher, 2023.",
+          "note_he": "תחתית האורז הפריכה המוגשת עם תבשילים פרסיים בשבת; לא אורז נא. מקור: טנאז ששוני, This Fragrant Persian Stew Tastes Like Home, The Nosher, 2023."
+        },
+        {
+          "text": "Spayty",
+          "tier": "obscure",
+          "aliases": [
+            "ספייטי",
+            "Spaiti",
+            "Spayti",
+            "Spayty curry",
+            "chicken bamboo coconut curry",
+            "ספאיטי",
+            "קארי עוף במבוק וקוקוס"
+          ],
+          "note": "Baghdadi-Indian chicken, bamboo, and coconut curry in Elli Benaiah's inherited Shabbos menu. Source: Jewish Food Society, For Four Generations, This Family's Celebrated Shabbat With Iraqi-Indian Flavors.",
+          "note_he": "קארי עוף, במבוק וקוקוס מתפריט השבת המורש של משפחת אלי בניה, יהודי הודו הבגדאדים. מקור: Jewish Food Society, For Four Generations... Iraqi-Indian Flavors."
+        },
+        {
+          "text": "Aloo Makala",
+          "tier": "uncommon",
+          "aliases": [
+            "אלו מקאלה",
+            "Alu makala",
+            "Aloo makalla",
+            "Alu makalla",
+            "Aloo makalas",
+            "jumping potatoes",
+            "Calcutta fried potatoes",
+            "אלו מקלה",
+            "אלו מכאלה",
+            "תפוחי אדמה מטוגנים מכלכותה"
+          ],
+          "note": "Whole potatoes fried into crisp shells for Calcutta Jewish Friday-night dinner. Source: Elli Benaiah's family Shabbos account, Jewish Food Society; Jael Silliman, Remembering My Calcutta Jewish Childhood.",
+          "note_he": "תפוחי אדמה שלמים המטוגנים עד לקליפה פריכה בליל שבת בכלכותה. מקורות: סיפור משפחת אלי בניה ב-JFS; זיכרונות ילדות יעל סילימן בכלכותה."
+        },
+        {
+          "text": "Hilbeh",
+          "tier": "uncommon",
+          "aliases": [
+            "חילבה",
+            "Hilba",
+            "Hilbe",
+            "Halba",
+            "Hulba",
+            "Helbeh",
+            "fenugreek dip",
+            "fenugreek relish",
+            "חילבא",
+            "חלבא",
+            "חלבה",
+            "מטבל חילבה"
+          ],
+          "note": "Yemenite and Baghdadi-Indian prepared fenugreek relishes share this entry. Source: Carol Ungar's Shabbos breakfast menu and Elli Benaiah's family menu in Jewish Food Society.",
+          "note_he": "מטבלי חילבה מוכנים בתימן ובמסורת הודו הבגדאדית מאוחדים. מקורות: תפריט שבת בבוקר אצל קרול אונגר וסיפור משפחת אלי בניה ב-Jewish Food Society."
+        },
+        {
+          "text": "Kachori",
+          "tier": "obscure",
+          "aliases": [
+            "קצ׳ורי",
+            "Kachoree",
+            "Kachori dumplings",
+            "spiced pea dumplings",
+            "קצורי",
+            "כצ׳ורי"
+          ],
+          "note": "Spiced pea-filled dumplings in the Baghdadi-Indian family Shabbos repertoire documented with Elli Benaiah. Source: Jewish Food Society, For Four Generations... Iraqi-Indian Flavors.",
+          "note_he": "כופתאות אפונה מתובלת ברפרטואר השבת של משפחת אלי בניה, יהודי הודו הבגדאדים. מקור: Jewish Food Society, For Four Generations... Iraqi-Indian Flavors."
+        },
+        {
+          "text": "Kanavali",
+          "tier": "pearl",
+          "aliases": [
+            "קנאבלי",
+            "Kanavli",
+            "Kanavali cake",
+            "Kanawali",
+            "Bene Israel Shabbat cake",
+            "קנוולי",
+            "קנבלי",
+            "עוגת שבת הודית",
+            "Khanavali",
+            "קנאוולי",
+            "קנאוואלי"
+          ],
+          "note": "The Bene Israel community's semolina-and-jaggery Shabbos cake. Source: Joanna Lobo, This Indian Jewish Cuisine Has a Fascinating History, The Nosher, June 21, 2023. A documented tradition far beyond the usual cholent-and-kugel guesses.",
+          "note_he": "עוגת שבת מסולת וג׳אגרי של קהילת בני ישראל בהודו. מקור: ג׳ואנה לובו, This Indian Jewish Cuisine Has a Fascinating History, The Nosher, 21.6.2023."
+        },
+        {
+          "text": "Pastel",
+          "tier": "uncommon",
+          "aliases": [
+            "פסטל",
+            "Pastels",
+            "Pastelim",
+            "Cochin pastel",
+            "Cochini pastel",
+            "Moroccan pastels",
+            "potato pastels",
+            "פסטלים",
+            "פסטל קוצ׳יני",
+            "פסטל תפוחי אדמה"
+          ],
+          "note": "Related savory filled pastries are grouped: Cochini chicken pastels and Moroccan potato pastels. Sources: Ilanit Menachem, Cochin-Style Pastel, and Joanna Bensimon, Potato-Filled Pastels, Jewish Food Society, both explicitly Shabbos foods.",
+          "note_he": "מאפים ממולאים קרובים מאוחדים: פסטל עוף קוצ׳יני ופסטל תפוחי אדמה מרוקאי. מקורות: אילנית מנחם וג׳ואנה בנסימון, מתכוני הפסטל ב-JFS, שניהם לשבת."
+        },
+        {
+          "text": "Boyos",
+          "tier": "uncommon",
+          "aliases": [
+            "בויוס",
+            "Boyoz",
+            "Boyus",
+            "Bollos savory",
+            "Sephardic boyos",
+            "בויוז",
+            "בויוס תרד",
+            "בויוס גבינה"
+          ],
+          "note": "Sephardi flaky pastries with greens or cheese, traditionally served on Saturday morning with slow-cooked eggs. Source: Jewish Food Society, Our Best Breakfast and Brunch Recipes; Forward, A Turkish Shabbat Meal.",
+          "note_he": "מאפי בצק ספרדיים במילוי עלים או גבינה, הנאכלים בשבת בבוקר עם ביצים חומות. מקורות: אוסף ארוחות הבוקר של JFS; Forward, A Turkish Shabbat Meal."
+        },
+        {
+          "text": "Bourekas",
+          "tier": "familiar",
+          "aliases": [
+            "בורקס",
+            "Borekas",
+            "Burekas",
+            "Burek",
+            "Borecas",
+            "Burecas",
+            "Bourek",
+            "Bourekasim",
+            "בורקאס",
+            "בורק",
+            "בורקסים",
+            "potato bourekas"
+          ],
+          "note": "Ottoman-Sephardi filled turnovers, a traditional Shabbos food. Cheese, potato, and spinach fillings are one family. Source: Katherine Martinelli, A Turkish Shabbat Meal: Outside of Turkey, Forward, 2012.",
+          "note_he": "כיסוני מאפה ספרדיים-עות׳מאניים לשבת; מילויי גבינה, תפוחי אדמה ותרד מאוחדים. מקור: קתרין מרטינלי, A Turkish Shabbat Meal: Outside of Turkey, Forward, 2012."
+        },
+        {
+          "text": "Beitzim Chaminados",
+          "tier": "uncommon",
+          "aliases": [
+            "ביצים חמינדוס",
+            "Huevos haminados",
+            "Guevos haminados",
+            "huevos jaminados",
+            "Beid hamine",
+            "Beid hamin",
+            "haminados eggs",
+            "brown eggs",
+            "slow cooked eggs",
+            "ביצים חומות",
+            "ביצי חמין",
+            "חמינדוס",
+            "גואבוס חמינדוס"
+          ],
+          "note": "Slow-cooked brown eggs served at Sephardi Shabbos breakfast, whether cooked with hamin or separately. Source: Jewish Food Society's Greek/Balkan/Turkish collection. Plain raw eggs do not qualify.",
+          "note_he": "ביצים חומות בבישול ממושך לארוחת שבת ספרדית, בחמין או בנפרד. מקור: אוסף יוון, הבלקן וטורקיה של JFS. ביצים כחומר גלם אינן תשובה."
+        },
+        {
+          "text": "Pashtidas Basar",
+          "tier": "uncommon",
+          "aliases": [
+            "פשטידת בשר",
+            "meat pie",
+            "Pastide",
+            "Pastida",
+            "Pashtida meat pie",
+            "Pashtidat Basar",
+            "פשטידא",
+            "פסטידה",
+            "פאי בשר"
+          ],
+          "note": "A historical Jewish Shabbos pie enclosing meat between two layers of dough, distinguished here from the grouped modern kugels. Source: Asif, The Many Metamorphoses of the Israeli Pashtida, 2023; Ungar, Jewish Soul Food.",
+          "note_he": "פשטידת שבת היסטורית ובה בשר בין שתי שכבות בצק; מובחנת כאן ממשפחת הקוגל. מקורות: Asif, The Many Metamorphoses of the Israeli Pashtida, 2023; אונגר, Jewish Soul Food."
+        },
+        {
+          "text": "Pomodori A Mezzo",
+          "tier": "obscure",
+          "aliases": [
+            "פומודורי א מצו",
+            "Roman roasted tomatoes",
+            "roasted tomatoes",
+            "פומודורי אמצו",
+            "עגבניות צלויות רומאיות",
+            "עגבניות צלויות"
+          ],
+          "note": "Roman Jewish roasted tomatoes traditionally on Shabbos tables. Source: Sara Pavoncello, Pomodori a Mezzo, Jewish Food Society, 2024; tomatoes as a raw ingredient alone do not count.",
+          "note_he": "עגבניות צלויות במסורת שולחן השבת היהודי ברומא. מקור: שרה פבונצ׳לו, Pomodori a Mezzo, JFS, 2024. עגבנייה כחומר גלם בלבד אינה נכללת."
+        },
+        {
+          "text": "Kamfounata",
+          "tier": "obscure",
+          "aliases": [
+            "קמפונטה",
+            "Kamfunata",
+            "Kamfouna",
+            "Moroccan ratatouille",
+            "קמפונאטה",
+            "רטטוי מרוקאי"
+          ],
+          "note": "Moroccan eggplant, tomato, and zucchini preparation served as a Shabbos opening dip. Source: Jewish Food Society, Moroccan Eggplant, Tomato, and Zucchini Kamfounata, in its North African collection.",
+          "note_he": "תבשיל-מטבל מרוקאי של חציל, עגבנייה וקישוא לפתיחת שבת. מקור: Jewish Food Society, Moroccan Eggplant, Tomato, and Zucchini Kamfounata, אוסף צפון אפריקה."
+        },
+        {
+          "text": "Sigarim",
+          "tier": "uncommon",
+          "aliases": [
+            "סיגרים",
+            "Moroccan cigars",
+            "beef cigars",
+            "meat cigars",
+            "Sigari basar",
+            "סיגרים מרוקאים",
+            "סיגרים ממולאים"
+          ],
+          "note": "Moroccan meat-filled fried pastry cigars in Joanna Bensimon's inherited Friday-evening aperitif. Source: Jewish Food Society, A Moroccan Shabbat Aperitif Tradition Finds a New Home in Queens.",
+          "note_he": "מאפי סיגר מטוגנים ממולאי בשר במסורת פתיחת ליל שבת המרוקאית של ג׳ואנה בנסימון. מקור: Jewish Food Society, A Moroccan Shabbat Aperitif Tradition... Queens."
+        },
+        {
+          "text": "Ful BeKamun",
+          "tier": "obscure",
+          "aliases": [
+            "פול בכמון",
+            "fava beans with cumin",
+            "cumin fava beans",
+            "פול עם כמון",
+            "סלט פול בכמון"
+          ],
+          "note": "Prepared cumin-seasoned fava beans, not raw beans, in Joanna Bensimon's Moroccan Shabbos appetizer tradition. Source: Jewish Food Society, A Moroccan Shabbat Aperitif Tradition Finds a New Home in Queens.",
+          "note_he": "פול מוכן ומתובל בכמון, לא פול כחומר גלם, במסורת פתיחי השבת של ג׳ואנה בנסימון. מקור: Jewish Food Society, A Moroccan Shabbat Aperitif Tradition... Queens."
+        },
+        {
+          "text": "Harisah",
+          "tier": "uncommon",
+          "aliases": [
+            "אריסה",
+            "Harissa",
+            "Harisa",
+            "harissa paste",
+            "Tunisian chili paste",
+            "Harissah",
+            "הריסה",
+            "חריסה",
+            "ממרח אריסה"
+          ],
+          "note": "Prepared North African hot-pepper paste, specifically documented in Joanna Bensimon's Shabbos aperitif tradition. Not a raw spice nor the unrelated wheat porridge called harisah. Source: Jewish Food Society's Moroccan Shabbat Aperitif story.",
+          "note_he": "ממרח פלפלים צפון אפריקאי המופיע במסורת פתיחי השבת של ג׳ואנה בנסימון; לא תבלין גולמי או דייסת חיטה בשם דומה. מקור: סיפור Moroccan Shabbat Aperitif ב-JFS."
+        },
+        {
+          "text": "Sabich",
+          "tier": "uncommon",
+          "aliases": [
+            "סביח",
+            "Sabikh",
+            "Sabiha",
+            "Iraqi Shabbat breakfast",
+            "סביך",
+            "ארוחת בוקר עיראקית של שבת"
+          ],
+          "note": "The Iraqi Shabbos breakfast spread of eggplant, long-cooked eggs, and accompaniments underlies modern sabich. Source: Tami Shemtov, Sabich, Jewish Food Society; the modern filled pita is not claimed to be ancient.",
+          "note_he": "מגש חצילים וביצים חומות של שבת אצל יהודי עיראק עומד בבסיס הסביח. מקור: תמי שם טוב, Sabich, JFS; אין טענה שהכריך המודרני עתיק."
+        },
+        {
+          "text": "Kompot",
+          "tier": "uncommon",
+          "aliases": [
+            "קומפוט",
+            "Compote",
+            "fruit compote",
+            "stewed fruit",
+            "apple plum compote",
+            "לפתן",
+            "לפתן פירות"
+          ],
+          "note": "An Ashkenazi Shabbos dessert of cooked fruit. Source: Carol Ungar, Jewish Soul Food, Friday Night: Apple and Plum Compote; not raw fruit generically.",
+          "note_he": "קינוח שבת אשכנזי של פירות מבושלים. מקור: קרול אונגר, Jewish Soul Food, Friday Night: Apple and Plum Compote; לא פירות נאים באופן כללי."
+        },
+        {
+          "text": "Borsht",
+          "tier": "uncommon",
+          "aliases": [
+            "בורשט",
+            "Borscht",
+            "Borsch",
+            "beet soup",
+            "cabbage borscht",
+            "בורש",
+            "בורשט סלק",
+            "מרק סלק"
+          ],
+          "note": "Beet and cabbage borscht preparations appear in an Ashkenazi family's Shabbos soup repertoire. Source: Barbara Kirshenblatt-Gimblett's account, A Soup From Poland Travels Thousands of Miles, Jewish Food Society.",
+          "note_he": "מרקי בורשט מסלק וכרוב מתוארים ברפרטואר השבת של משפחה אשכנזית. מקור: סיפור ברברה קירשנבלט-גימבלט, A Soup From Poland, Jewish Food Society."
+        },
+        {
+          "text": "Babka",
+          "tier": "familiar",
+          "aliases": [
+            "בבקה",
+            "Babka cake",
+            "chocolate babka",
+            "cinnamon babka",
+            "krantz cake",
+            "Krantz",
+            "קראנץ",
+            "עוגת שמרים",
+            "בבקה שוקולד"
+          ],
+          "note": "Ashkenazi filled yeast cake, included as Shabbos dessert in Hillel/Gefilteria's Mastering the Art of Shabbat Gathering. Chocolate and cinnamon versions count together.",
+          "note_he": "עוגת שמרים ממולאת אשכנזית, המוצעת כקינוח שבת ב-Mastering the Art of Shabbat Gathering של Hillel/Gefilteria. שוקולד וקינמון מאוחדים."
+        },
+        {
+          "text": "Rugelach",
+          "tier": "familiar",
+          "aliases": [
+            "רוגלך",
+            "Rugalah",
+            "Rugelakh",
+            "Rugelach pastries",
+            "Ruggelech",
+            "רוגלאך",
+            "רוגעלך",
+            "רוגלעך",
+            "chocolate rugelach"
+          ],
+          "note": "Rolled filled pastries in Ashkenazi Shabbos entertaining. Source: Hillel/Gefilteria, Mastering the Art of Shabbat Gathering, Three Ingredient Rugelach; dairy versions must not accompany a meat meal.",
+          "note_he": "מאפים מגולגלים ממולאים באירוח שבת אשכנזי. מקור: Hillel/Gefilteria, Mastering the Art of Shabbat Gathering, רוגלך משלושה מרכיבים; גרסה חלבית אינה לצד בשר."
+        },
+        {
+          "text": "Pastel De Choclo",
+          "tier": "obscure",
+          "aliases": [
+            "פסטל דה צ׳וקלו",
+            "Pastel del choclo",
+            "corn beef casserole",
+            "Peruvian corn casserole",
+            "פסטל דה צוקלו",
+            "פשטידת תירס ובשר"
+          ],
+          "note": "South American corn-and-beef casserole in a Jewish family's inherited Shabbos repertoire. Source: Vivian Wecselman-Fishman, Pastel de Choclo, Jewish Food Society, 2023. Kosher versions use non-dairy fat/liquid.",
+          "note_he": "מאפה דרום אמריקאי של תירס ובשר במסורת שבת משפחתית יהודית. מקור: ויויאן וקסלמן-פישמן, Pastel de Choclo, JFS, 2023; בגרסה כשרה משתמשים בתחליפי חלב ושומן."
+        },
+        {
+          "text": "Tzli Keves",
+          "tier": "uncommon",
+          "aliases": [
+            "צלי כבש",
+            "roasted lamb",
+            "lamb roast",
+            "roast lamb with vegetables",
+            "כבש צלוי",
+            "כתף כבש בתנור"
+          ],
+          "note": "Roast lamb with vegetable sauce is a transmitted Shabbos main in Remi Attia's Egyptian-Italian family. Source: Jewish Food Society, This Grandmother's Shabbat Table Brought Together Egypt, Italy, and California, 2024.",
+          "note_he": "צלי כבש ברוטב ירקות במסורת שבת של משפחת רמי עטיה המצרית-איטלקית. מקור: Jewish Food Society, This Grandmother's Shabbat Table... Egypt, Italy, and California, 2024."
+        },
+        {
+          "text": "Marak Teimani",
+          "tier": "uncommon",
+          "aliases": [
+            "מרק תימני",
+            "Yemenite soup",
+            "Yemenite chicken soup",
+            "Yemenite beef soup",
+            "Marak Temani",
+            "Hawaij soup",
+            "מרק עוף תימני",
+            "מרק בשר תימני"
+          ],
+          "note": "Hawaij-spiced Yemenite soup, with chicken or beef, is grouped separately from plain Ashkenazi chicken soup. Source: Hilla Segev's inherited Shabbos soup in Jewish Food Society's cozy Shabbos dinner collection.",
+          "note_he": "מרק תימני בחוואיג׳, מעוף או מבשר, מובחן ממרק העוף האשכנזי. מקור: מרק השבת של משפחת הילה שגב באוסף שבת הסתיו של Jewish Food Society."
+        },
+        {
+          "text": "Chrein",
+          "tier": "familiar",
+          "aliases": [
+            "חריין",
+            "Chrain",
+            "Khreyn",
+            "horseradish relish",
+            "prepared horseradish",
+            "חזרת",
+            "חזרת אדומה",
+            "כריין"
+          ],
+          "note": "Prepared horseradish relish, often with beet, traditionally accompanies Shabbos gefilte fish. Source: Carol Ungar, Jewish Soul Food, Friday Night: Homemade Chrain Made Easy.",
+          "note_he": "חזרת מוכנה, לעיתים עם סלק, לצד דג השבת האשכנזי. מקור: קרול אונגר, Jewish Soul Food, Friday Night: Homemade Chrain Made Easy."
+        },
+        {
+          "text": "Salat Agvaniyot Merusakot",
+          "tier": "uncommon",
+          "aliases": [
+            "סלט עגבניות מרוסקות",
+            "grated tomato dip",
+            "Yemenite grated tomatoes",
+            "grated tomatoes",
+            "resek agvaniyot",
+            "רסק עגבניות טרי",
+            "עגבניות מגורדות",
+            "מטבל עגבניות תימני"
+          ],
+          "note": "Fresh grated tomato dip served with Yemenite Shabbos breads. Source: Carol Ungar, Jewish Soul Food, Shabbat Morning Breakfast: Yemenite Grated Tomato Dip; not a whole raw tomato.",
+          "note_he": "מטבל עגבניות מגורדות טריות לצד לחמי שבת תימניים. מקור: קרול אונגר, Jewish Soul Food, Shabbat Morning Breakfast: Yemenite Grated Tomato Dip; לא עגבנייה שלמה."
+        },
+        {
+          "text": "Tzimmes",
+          "tier": "familiar",
+          "aliases": [
+            "צימעס",
+            "Tsimmes",
+            "Tzimis",
+            "carrot tzimmes",
+            "sweet carrot stew",
+            "צימס",
+            "תבשיל גזר מתוק"
+          ],
+          "note": "An Ashkenazi sweet carrot/root-vegetable dish, also served on Shabbos. Source: Norene Gilletz, Eating Memories with Terraces of Baycrest Recipe Book, Canadian Jewish News, 2017, Shabbat table column.",
+          "note_he": "תבשיל גזר וירקות שורש מתוק במסורת אשכנז, המוגש גם בשבת. מקור: נורין גילץ, Eating Memories with Terraces of Baycrest Recipe Book, Canadian Jewish News, 2017."
+        },
+        {
+          "text": "Holishkes",
+          "tier": "familiar",
+          "aliases": [
+            "הולישקעס",
+            "Holishkas",
+            "Holoptzes",
+            "Holopches",
+            "Galupki",
+            "Galuptzi",
+            "Prakas",
+            "stuffed cabbage",
+            "cabbage rolls",
+            "כרוב ממולא",
+            "הוליפצס",
+            "גולובצי"
+          ],
+          "note": "Meat-stuffed cabbage rolls, separately named from other stuffed vegetables. Source: Norene Gilletz's Shabbat table column, Eating Memories with Terraces of Baycrest Recipe Book, CJN, 2017. Not exclusive to Shabbos.",
+          "note_he": "עלי כרוב ממולאי בשר, מנה בעלת שם נפרד משאר הממולאים. מקור: מדור שולחן שבת של נורין גילץ, Eating Memories with Terraces of Baycrest Recipe Book, CJN, 2017."
+        },
+        {
+          "text": "Osban",
+          "tier": "obscure",
+          "aliases": [
+            "עוסבאן",
+            "Osbane",
+            "Osbana",
+            "Usban",
+            "Ousban",
+            "North African stuffed sausage",
+            "עוסבן",
+            "אוסבן",
+            "אוסבאן",
+            "מעי ממולא צפון אפריקאי"
+          ],
+          "note": "North African stuffed casing/sausage added to Shabbos pkaila. Source: Leah Koenig, Tfina Pkaila Is the Ultimate Tunisian Jewish Comfort Food, The Nosher, 2021. Distinct culinary tradition from Ashkenazi kishke.",
+          "note_he": "מעי ממולא צפון אפריקאי המתווסף לפקיילה של שבת. מקור: לאה קניג, Tfina Pkaila Is the Ultimate Tunisian Jewish Comfort Food, The Nosher, 2021; מובחן מקישקע אשכנזי."
+        },
+        {
+          "text": "Chummus",
+          "tier": "familiar",
+          "aliases": [
+            "חומוס",
+            "Hummus",
+            "Hummous",
+            "Humus",
+            "chickpea dip",
+            "Chumus",
+            "ממרח חומוס",
+            "סלט חומוס"
+          ],
+          "note": "Prepared chickpea dip on an Iraqi Jewish Shabbos breakfast table. Source: Sharon Gomperts and Rachel Sheff, Everything You Need to Make My Grandmother's Iraqi Shabbat Breakfast, The Nosher, 2023.",
+          "note_he": "ממרח חומוס מוכן בשולחן ארוחת שבת עיראקית. מקור: שרון גומפרטס ורייצ׳ל שף, Everything You Need to Make My Grandmother's Iraqi Shabbat Breakfast, The Nosher, 2023."
+        },
+        {
+          "text": "Techinah",
+          "tier": "familiar",
+          "aliases": [
+            "טחינה",
+            "Tahini",
+            "Tehina",
+            "Tahina",
+            "Techina",
+            "tahini sauce",
+            "טחינה מוכנה",
+            "רוטב טחינה"
+          ],
+          "note": "Prepared sesame sauce, not raw sesame paste alone, in an Iraqi Jewish Shabbos breakfast. Source: Gomperts and Sheff, My Grandmother's Iraqi Shabbat Breakfast, The Nosher, 2023.",
+          "note_he": "רוטב שומשום מוכן, לא טחינה גולמית בלבד, בארוחת שבת עיראקית. מקור: גומפרטס ושף, My Grandmother's Iraqi Shabbat Breakfast, The Nosher, 2023."
+        },
+        {
+          "text": "Zchug",
+          "tier": "uncommon",
+          "aliases": [
+            "סחוג",
+            "Zhug",
+            "Schug",
+            "Skhug",
+            "S'hug",
+            "Zkhug",
+            "סחוק",
+            "זחוג",
+            "סחוג ירוק",
+            "סחוג אדום",
+            "Yemenite chili relish"
+          ],
+          "note": "Yemenite chili relish documented as a condiment at an Iraqi Jewish Shabbos breakfast. Source: Gomperts and Sheff, My Grandmother's Iraqi Shabbat Breakfast, The Nosher, 2023.",
+          "note_he": "מטבל פלפלים תימני המתועד גם לצד ארוחת שבת עיראקית. מקור: גומפרטס ושף, My Grandmother's Iraqi Shabbat Breakfast, The Nosher, 2023."
+        },
+        {
+          "text": "Amba",
+          "tier": "uncommon",
+          "aliases": [
+            "עמבה",
+            "Ambah",
+            "mango pickle sauce",
+            "pickled mango sauce",
+            "עמבא",
+            "רוטב עמבה"
+          ],
+          "note": "Prepared pickled-mango condiment on the traditional Iraqi Shabbos breakfast table. Source: Gomperts and Sheff, My Grandmother's Iraqi Shabbat Breakfast, The Nosher, 2023.",
+          "note_he": "מטבל מנגו כבוש בשולחן ארוחת שבת עיראקית מסורתית. מקור: גומפרטס ושף, My Grandmother's Iraqi Shabbat Breakfast, The Nosher, 2023."
+        },
+        {
+          "text": "Turshi",
+          "tier": "uncommon",
+          "aliases": [
+            "טורשי",
+            "Torshi",
+            "Tursi",
+            "Iraqi pickled vegetables",
+            "curried vegetable pickles",
+            "טורשי עיראקי",
+            "ירקות מוחמצים",
+            "חמוצים עיראקיים"
+          ],
+          "note": "Spiced mixed-vegetable pickles served for Iraqi Shabbos breakfast. Source: Gomperts and Sheff, My Grandmother's Iraqi Shabbat Breakfast, The Nosher, 2023; not every raw vegetable counts.",
+          "note_he": "ירקות מעורבים מוחמצים בתבלינים לארוחת שבת עיראקית. מקור: גומפרטס ושף, My Grandmother's Iraqi Shabbat Breakfast, The Nosher, 2023; לא ירק נא."
+        },
+        {
+          "text": "Salat Yerekot",
+          "tier": "familiar",
+          "aliases": [
+            "סלט ירקות",
+            "Israeli salad",
+            "chopped salad",
+            "Zlata",
+            "Iraqi chopped salad",
+            "סלט קצוץ",
+            "סלט ישראלי",
+            "זלטה"
+          ],
+          "note": "Dressed chopped tomato-cucumber-onion salad in the Iraqi Shabbos breakfast tradition. Source: Gomperts and Sheff, My Grandmother's Iraqi Shabbat Breakfast, The Nosher, 2023.",
+          "note_he": "סלט מתובל מעגבנייה, מלפפון ובצל במסורת שבת עיראקית. מקור: גומפרטס ושף, My Grandmother's Iraqi Shabbat Breakfast, The Nosher, 2023."
+        },
+        {
+          "text": "Pitah",
+          "tier": "familiar",
+          "aliases": [
+            "פיתה",
+            "Pita",
+            "pitta",
+            "pita bread",
+            "laffa",
+            "Iraqi flatbread",
+            "פיתות",
+            "לאפה",
+            "פיתה עיראקית"
+          ],
+          "note": "Prepared flatbreads used for the Iraqi Shabbos breakfast spread; pita/laffa variants are grouped here. Source: Gomperts and Sheff, My Grandmother's Iraqi Shabbat Breakfast, The Nosher, 2023.",
+          "note_he": "לחמים שטוחים לארוחת שבת עיראקית; פיתה ולאפה מאוחדות כאן. מקור: גומפרטס ושף, My Grandmother's Iraqi Shabbat Breakfast, The Nosher, 2023."
+        },
+        {
+          "text": "Chatzil Metugan",
+          "tier": "uncommon",
+          "aliases": [
+            "חציל מטוגן",
+            "fried eggplant",
+            "fried aubergine",
+            "fried eggplant slices",
+            "Chatzilim Metuganim",
+            "חצילים מטוגנים"
+          ],
+          "note": "Fried eggplant is an independently served prepared dish in Iraqi Shabbos breakfast, distinct from eggplant dips or the assembled sabich. Source: Gomperts and Sheff, My Grandmother's Iraqi Shabbat Breakfast, The Nosher, 2023.",
+          "note_he": "חציל מטוגן מוגש כמנה עצמאית בשבת בעיראק, בנפרד מסלט חצילים או מסביח מורכב. מקור: גומפרטס ושף, My Grandmother's Iraqi Shabbat Breakfast, The Nosher, 2023."
+        },
+        {
+          "text": "Dlaat Metugenet",
+          "tier": "obscure",
+          "aliases": [
+            "דלעת מטוגנת",
+            "fried pumpkin",
+            "fried squash",
+            "fried butternut squash",
+            "Dela'at Metugenet",
+            "דלורית מטוגנת"
+          ],
+          "note": "Crisp fried pumpkin/squash, called ka'ra in the family account, is part of traditional Iraqi Shabbos breakfast. Source: Gomperts and Sheff, My Grandmother's Iraqi Shabbat Breakfast, The Nosher, 2023.",
+          "note_he": "דלעת או דלורית מטוגנת, הקרויה קרא בעדות המשפחתית, בארוחת שבת עיראקית מסורתית. מקור: גומפרטס ושף, My Grandmother's Iraqi Shabbat Breakfast, The Nosher, 2023."
+        },
+        {
+          "text": "Chapati",
+          "tier": "uncommon",
+          "aliases": [
+            "צ׳פאטי",
+            "Chapatti",
+            "Chapathi",
+            "Chapati bread",
+            "roti",
+            "צפאטי",
+            "צ׳פתי",
+            "רוטי",
+            "Indian chapati bread"
+          ],
+          "note": "Indian Jewish round flatbread used at the Shabbos table, including for the bread blessing. Source: Aryeh Genger, Spices and Stories: The Rich Tapestry of Indian Jewish Cuisine, Aish, Indian Shabbat and Holidays section.",
+          "note_he": "לחם הודי שטוח ועגול המשמש בשולחן השבת היהודי, לרבות ברכת הלחם. מקור: אריה גנגר, Spices and Stories: The Rich Tapestry of Indian Jewish Cuisine, Aish, פרק שבת וחג."
+        }
+      ]
+    }
+  ]
+}
