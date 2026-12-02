@@ -2,6 +2,156 @@
   "version": 1,
   "packs": [
     {
+      "file": "jewish-trivia-30.json",
+      "title": "Jewllion - Pack 30",
+      "description": "22 Kislev 5787",
+      "questions": 7
+    },
+    {
+      "file": "jewish-trivia-29.json",
+      "title": "Jewllion - Pack 29",
+      "description": "20 Kislev 5787",
+      "questions": 7
+    },
+    {
+      "file": "jewish-trivia-28.json",
+      "title": "Jewllion - Pack 28",
+      "description": "20 Kislev 5787",
+      "questions": 7
+    },
+    {
+      "file": "jewish-trivia-26.json",
+      "title": "Jewllion - Pack 26",
+      "description": "16 Kislev 5787",
+      "questions": 7
+    },
+    {
+      "file": "jewish-trivia-25.json",
+      "title": "Jewllion - Pack 25",
+      "description": "16 Kislev 5787",
+      "questions": 7
+    },
+    {
+      "file": "jewish-trivia-24.json",
+      "title": "Jewllion - Pack 24",
+      "description": "15 Kislev 5787",
+      "questions": 7
+    },
+    {
+      "file": "jewish-trivia-23.json",
+      "title": "Jewllion - Pack 23",
+      "description": "14 Kislev 5787",
+      "questions": 7
+    },
+    {
+      "file": "jewish-trivia-22.json",
+      "title": "Jewllion - Pack 22",
+      "description": "12 Kislev 5787",
+      "questions": 7
+    },
+    {
+      "file": "jewish-trivia-21.json",
+      "title": "Jewllion - Pack 21",
+      "description": "9 Kislev 5787",
+      "questions": 7
+    },
+    {
+      "file": "jewish-trivia-20.json",
+      "title": "Jewllion - Pack 20",
+      "description": "9 Kislev 5787",
+      "questions": 7
+    },
+    {
+      "file": "jewish-trivia-19.json",
+      "title": "Jewllion - Pack 19",
+      "description": "7 Kislev 5787",
+      "questions": 7
+    },
+    {
+      "file": "jewish-trivia-18.json",
+      "title": "Jewllion - Pack 18",
+      "description": "6 Kislev 5787",
+      "questions": 7
+    },
+    {
+      "file": "jewish-trivia-17.json",
+      "title": "Jewllion - Pack 17",
+      "description": "5 Kislev 5787",
+      "questions": 7
+    },
+    {
+      "file": "jewish-trivia-16.json",
+      "title": "Jewllion - Pack 16",
+      "description": "3 Kislev 5787",
+      "questions": 7
+    },
+    {
+      "file": "jewish-trivia-15.json",
+      "title": "Jewllion - Pack 15",
+      "description": "1 Kislev 5787",
+      "questions": 7
+    },
+    {
+      "file": "jewish-trivia-14.json",
+      "title": "Jewllion - Pack 14",
+      "description": "1 Kislev 5787",
+      "questions": 7
+    },
+    {
+      "file": "jewish-trivia-13.json",
+      "title": "Jewllion - Pack 13",
+      "description": "30 Cheshvan 5787",
+      "questions": 7
+    },
+    {
+      "file": "jewish-trivia-12.json",
+      "title": "Jewllion - Pack 12",
+      "description": "29 Cheshvan 5787",
+      "questions": 7
+    },
+    {
+      "file": "jewish-trivia-11.json",
+      "title": "Jewllion - Pack 11",
+      "description": "25 Cheshvan 5787",
+      "questions": 7
+    },
+    {
+      "file": "jewish-trivia-10.json",
+      "title": "Jewllion - Pack 10",
+      "description": "24 Cheshvan 5787",
+      "questions": 7
+    },
+    {
+      "file": "jewish-trivia-09.json",
+      "title": "Jewllion - Pack 09",
+      "description": "23 Cheshvan 5787",
+      "questions": 7
+    },
+    {
+      "file": "jewish-trivia-08.json",
+      "title": "Jewllion - Pack 08",
+      "description": "23 Cheshvan 5787",
+      "questions": 7
+    },
+    {
+      "file": "jewish-trivia-07.json",
+      "title": "Jewllion — Chayei Sarah, Mighty Men and Priestly Gifts",
+      "description": "Bilingual AI draft. Open-ended banks are not exhaustive; review facts, accepted phrasings and editorial rarity estimates before use.",
+      "questions": 7
+    },
+    {
+      "file": "jewish-trivia-06.json",
+      "title": "Jewllion — Vayeira, Shared Figures and Daily Praise",
+      "description": "Curated bilingual AI draft. Open-ended banks are not exhaustive; review facts, accepted phrasings and editorial rarity estimates before use.",
+      "questions": 7
+    },
+    {
+      "file": "jewish-trivia-05.json",
+      "title": "Jewish trivia - Pack 05",
+      "description": "",
+      "questions": 7
+    },
+    {
       "file": "jewish-trivia-04.json",
       "title": "Jewish trivia - Pack 04",
       "description": "",
